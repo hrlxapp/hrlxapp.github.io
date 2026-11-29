@@ -942,6 +942,10 @@
       if(typeof v === 'string') el.textContent = v;
     });
     renderProductBar();
+    document.querySelectorAll('a[href]').forEach(a=>{
+      const m=a.getAttribute('href').match(/^\/preview\/launch-preparation\/(photo-care|media-converter)\/(?:en\/)?$/);
+      if(m)a.setAttribute('href','/preview/launch-preparation/'+m[1]+'/'+(lang==='en'?'en/':''));
+    });
   }
 
   document.getElementById('btnAr').addEventListener('click', ()=>{ lang='ar'; saveLang(); applyLang(); });
