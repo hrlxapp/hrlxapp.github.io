@@ -577,6 +577,26 @@
     .section-head{margin-bottom:25px}
     .section-head h2{font-size:clamp(27px,7.5vw,33px)}
   }
+  /* Published application catalog: existing HRLX tokens, real product identities. */
+  .published-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:960px;margin-inline:auto}
+  .app-card{display:flex;flex-direction:column;gap:19px;padding:27px;background:var(--surface);border:1px solid var(--border-strong);border-radius:var(--radius-lg);min-width:0}
+  .app-card-head{display:flex;align-items:center;gap:16px}
+  .app-icon-frame{width:72px;height:72px;border-radius:17px;flex-shrink:0;overflow:hidden;background:var(--row-soft);display:grid;place-items:center}
+  .app-icon-image{width:100%;height:100%;object-fit:cover}
+  .app-monogram{font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:700;color:var(--row-accent)}
+  .app-card-name{min-width:0}
+  .app-card-name h3{font-family:'Space Grotesk',sans-serif;font-size:20px;line-height:1.25;margin:5px 0;overflow-wrap:anywhere;text-align:start}
+  [dir=rtl] .app-card-name h3{text-align:right}
+  .app-tag{font-size:13px;font-weight:700;color:var(--row-accent)}
+  .app-platform{font:12px 'Inter',sans-serif;color:var(--text-2)}
+  .app-card p{margin:0;line-height:1.75;font-size:15px;color:var(--text-2);flex:1}
+  .app-card-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .app-store-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid rgba(255,255,255,.3);background:#08090B;color:#fff;border-radius:11px;padding:9px 14px;min-height:46px;font:600 15px 'Inter',sans-serif}
+  .app-store-link svg{width:22px;height:22px}
+  .app-store-link:hover{background:#1c1d21}
+  .app-details-link{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--border-strong);border-radius:11px;font-size:14px;font-weight:700}
+  .app-details-link:hover{border-color:var(--row-accent)}
+  @media(max-width:760px){.published-grid{grid-template-columns:1fr;gap:12px}.app-card{padding:21px;gap:16px;border-radius:22px}.app-card-name h3{font-size:19px}.app-icon-frame{width:64px;height:64px}}
 </style>
 </head>
 <body>
@@ -586,7 +606,7 @@
   <div class="wrap nav-global-inner">
     <a href="#top" class="brand-mark"><span class="brand-icon"><img class="icon-a" src="assets/images/brand/hrlx-purple.png" alt="HRLX"><img class="icon-b" src="assets/images/brand/hrlx-blue.png" alt="" style="opacity:0"></span>HRLX</a>
     <nav class="nav-links">
-      <a href="#products" data-product-nav hidden data-i18n="nav.products">Products</a>
+      <a href="#products" data-product-nav data-i18n="nav.products">Products</a>
       <a href="#about" data-i18n="nav.features">About</a>
       <a href="/support/" data-i18n="nav.support">Support</a>
     </nav>
@@ -595,7 +615,7 @@
         <button id="btnAr" class="active" lang="ar" aria-label="العربية">AR</button>
         <button id="btnEn" lang="en" aria-label="English">EN</button>
       </div>
-      <a href="#products" data-product-nav hidden class="btn-nav-cta" data-i18n="nav.cta">Explore products</a>
+      <a href="#products" data-product-nav class="btn-nav-cta" data-i18n="nav.cta">Explore products</a>
       <button class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -606,7 +626,7 @@
     <span class="menu-title" data-i18n="nav.menu">القائمة</span>
     <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close">&times;</button>
   </div>
-  <a href="#products" data-product-nav hidden data-i18n="nav.products">Products</a>
+  <a href="#products" data-product-nav data-i18n="nav.products">Products</a>
   <a href="#about" data-i18n="nav.features">About</a>
   <a href="/support/" data-i18n="nav.support">Support</a>
 </div>
@@ -627,24 +647,28 @@
       <p class="tagline" data-i18n="hero.tagline">One brand. Focused products.</p>
       <p class="desc" data-i18n="hero.desc">HRLX builds independent apps, each with a clear purpose and careful attention to detail.</p>
       <div class="hero-actions">
-        <a href="#products" data-product-nav hidden class="btn-primary" data-i18n="hero.cta1">Explore products</a>
+        <a href="#products" data-product-nav class="btn-primary" data-i18n="hero.cta1">Explore products</a>
         <a href="#about" class="btn-secondary" data-i18n="hero.cta2">About HRLX</a>
       </div>
     </div>
   </section>
 
   <!-- ============ PRODUCT FAMILY ============ -->
-  <section class="section featured" id="products" hidden>
+  <section class="section featured" id="products">
     <div class="ambient-blob" style="background-image:radial-gradient(ellipse 880px 560px, rgba(var(--hrlx-accent-rgb),.16), transparent 66%),radial-gradient(ellipse 700px 450px, rgba(var(--hrlx-accent-rgb),.16), transparent 71%)"></div>
     <div class="ambient-blob" style="background-image:radial-gradient(ellipse 580px 340px, rgba(var(--hrlx-accent-rgb),.16), transparent 68%)"></div>
     <div class="wrap featured-inner">
       <div class="section-head reveal">
-        <div class="section-eyebrow" data-i18n="products.eyebrow">HRLX PRODUCTS</div>
-        <h2 data-i18n="products.title">One brand. Focused products.</h2>
-        <p data-i18n="products.desc">Each HRLX product is built for one purpose, with the same shared design language and care.</p>
+        <div class="section-eyebrow" data-i18n="products.eyebrow">تطبيقات HRLX</div>
+        <h2 data-i18n="products.title">استكشف تطبيقاتنا</h2>
+        <p data-i18n="products.desc">تطبيقات مستقلة، لكل منها غرض واضح في يومك.</p>
       </div>
 
-      <div class="product-list">
+      <div class="published-grid">
+<article class="app-card reveal" data-product="photo-care" style="--row-accent:#A79AF8;--row-soft:rgba(167,154,248,.14)"><div class="app-card-head"><div class="app-icon-frame"><span class="app-monogram" aria-hidden="true">PC</span></div><div class="app-card-name"><span class="app-tag" data-i18n="products.app0.tag">تنظيم الصور</span><h3 dir="ltr">HRLX Photo Care</h3><span class="app-platform" dir="ltr">iPhone · iPad</span></div></div><p data-i18n="products.app0.desc">راجع الصور المتشابهة والفيديوهات ونظّم مكتبتك، مع بقاء قرار الحذف بيدك.</p><div class="app-card-actions"><a class="app-store-link" href="https://apps.apple.com/app/id6818301422" dir="ltr" aria-label="HRLX Photo Care on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.7 12.6c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.5-1.7-3-1.7-1.3-.1-2.6.8-3.3.8-.7 0-1.8-.8-2.9-.8-1.5 0-2.9.9-3.7 2.2-1.6 2.8-.4 6.9 1.1 9.2.8 1.1 1.7 2.3 2.9 2.2 1.2-.1 1.6-.7 3.1-.7s1.8.7 3.1.7 2.1-1.2 2.8-2.3c.9-1.3 1.3-2.6 1.3-2.7-.1 0-3.2-1.2-3.2-3.7zM16.7 6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="app-details-link" href="/photo-care/" data-i18n="products.details">التفاصيل</a></div></article>
+<article class="app-card reveal" data-product="media-converter" style="--row-accent:#85B9C9;--row-soft:rgba(133,185,201,.14)"><div class="app-card-head"><div class="app-icon-frame"><img class="app-icon-image" src="https://raw.githubusercontent.com/hrlxapp/media-converter-legal/main/assets/media-converter-icon.png" alt="" width="72" height="72" decoding="async"></div><div class="app-card-name"><span class="app-tag" data-i18n="products.app1.tag">تحويل الوسائط</span><h3 dir="ltr">Media Converter: FormatFlow</h3><span class="app-platform" dir="ltr">iPhone · iPad</span></div></div><p data-i18n="products.app1.desc">حوّل الصور والفيديوهات واستخرج الصوت من الفيديو، واحفظ نتائجك أو شاركها.</p><div class="app-card-actions"><a class="app-store-link" href="https://apps.apple.com/app/id6835342845" dir="ltr" aria-label="Media Converter: FormatFlow on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.7 12.6c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.5-1.7-3-1.7-1.3-.1-2.6.8-3.3.8-.7 0-1.8-.8-2.9-.8-1.5 0-2.9.9-3.7 2.2-1.6 2.8-.4 6.9 1.1 9.2.8 1.1 1.7 2.3 2.9 2.2 1.2-.1 1.6-.7 3.1-.7s1.8.7 3.1.7 2.1-1.2 2.8-2.3c.9-1.3 1.3-2.6 1.3-2.7-.1 0-3.2-1.2-3.2-3.7zM16.7 6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="app-details-link" href="/media-converter/" data-i18n="products.details">التفاصيل</a></div></article>
+</div>
+      <div class="product-list" id="legacyProductList" hidden>
         <a href="/subscriptions/" data-product="subscriptions" hidden class="product-row reveal" style="--row-accent:#8B7CFA;--row-soft:rgba(139,124,250,.14)">
           <span class="pr-index">01</span>
           <span class="pr-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5a4.6 4.6 0 014.6 4.6v2.8a4.6 4.6 0 01-9.2 0V7.1A4.6 4.6 0 0112 2.5z" stroke="currentColor" stroke-width="1.7"/><path d="M5.6 20.5c1.3-4 3.9-6 6.4-6s5.1 2 6.4 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
@@ -743,8 +767,10 @@
       </div>
 
       <div class="footer-groups">
-        <div class="footer-col" id="footerProducts" hidden>
-          <span class="footer-col-label" data-i18n="footer.productsLabel">Products</span>
+        <div class="footer-col" id="footerProducts">
+          <span class="footer-col-label" data-i18n="footer.productsLabel">التطبيقات</span>
+<a href="/photo-care/" data-product="photo-care">Photo Care</a>
+<a href="/media-converter/" data-product="media-converter">Media Converter</a>
           <a href="/subscriptions/" data-product="subscriptions" hidden data-i18n="footer.subs">HRLX Subscriptions</a>
           <a href="/haven/" data-product="haven" hidden data-i18n="footer.haven">HRLX Haven</a>
           <a href="/browser/" data-product="browser" hidden data-i18n="footer.browser">HRLX Browser</a>
@@ -773,6 +799,8 @@
      no redesign or markup changes needed.
   ------------------------------------------------------------------ */
   const PRODUCTS = [
+    { id:'photo-care', published:true, path:'/photo-care/', name:{en:'Photo Care',ar:'Photo Care'} },
+    { id:'media-converter', published:true, path:'/media-converter/', name:{en:'Media Converter',ar:'Media Converter'} },
     {
       id:'subscriptions',
       published:false,
@@ -809,9 +837,12 @@
         tagline:'One brand. Focused products.',
         desc:'HRLX builds independent apps, each with a clear purpose and careful attention to detail.',
         cta1:'Explore products', cta2:'About HRLX' },
-      products:{ eyebrow:'HRLX PRODUCTS',
-        title:'One brand. Focused products.',
-        desc:'Each HRLX product is built for one purpose, with the same shared design language and care.',
+      products:{ eyebrow:'HRLX APPS',
+        title:'Explore our apps',
+        desc:'Purposeful apps for your everyday life.',
+        details:'Details',
+        app0:{"tag":"Photo library","desc":"Review similar photos and videos, organize your library, and stay in control of every deletion."},
+        app1:{"tag":"Media conversion","desc":"Convert photos and videos, extract audio from video, and save or share your results."},
         subs:{ tag:'For business', desc:'Manage subscribers, subscriptions, renewals, and payments from one clear workspace.', cta:'Explore Subscriptions' },
         haven:{ tag:'Private space', desc:'A private, encrypted space for your photos, videos, and files — organized into calm collections, away from the noise of your day.', cta:'Explore Haven' },
         browser:{ tag:'Clearer browsing', desc:'A focused browser that gives you clearer control over what you see, faster and calmer browsing, and smarter media and download handling.', cta:'Explore Browser' } },
@@ -833,9 +864,12 @@
         tagline:'علامة واحدة. منتجات مركّزة.',
         desc:'تطوّر HRLX تطبيقات مستقلة، لكل منها غرض واضح واهتمام بالتفاصيل.',
         cta1:'استعرض المنتجات', cta2:'تعرّف على HRLX' },
-      products:{ eyebrow:'منتجات HRLX',
-        title:'علامة واحدة. منتجات مركّزة.',
-        desc:'كل منتج من HRLX مبني لهدف واحد بوضوح، ضمن نفس لغة التصميم والجودة.',
+      products:{ eyebrow:'تطبيقات HRLX',
+        title:'استكشف تطبيقاتنا',
+        desc:'تطبيقات مستقلة، لكل منها غرض واضح في يومك.',
+        details:'التفاصيل',
+        app0:{"tag":"تنظيم الصور","desc":"راجع الصور المتشابهة والفيديوهات ونظّم مكتبتك، مع بقاء قرار الحذف بيدك."},
+        app1:{"tag":"تحويل الوسائط","desc":"حوّل الصور والفيديوهات واستخرج الصوت من الفيديو، واحفظ نتائجك أو شاركها."},
         subs:{ tag:'لإدارة الأعمال', desc:'إدارة المشتركين والاشتراكات والتجديدات والمدفوعات من مساحة عمل واحدة واضحة.', cta:'استكشف Subscriptions' },
         haven:{ tag:'خاص ومشفّر', desc:'مساحة خاصة ومشفّرة لصورك وفيديوهاتك وملفاتك، منظّمة ضمن مجموعات هادئة بعيدًا عن يومك المزدحم.', cta:'استكشف Haven' },
         browser:{ tag:'تصفح أوضح', desc:'متصفح مركّز يمنحك تحكمًا أوضح في ما تراه، وتصفحًا أسرع وأهدأ، وتعاملًا أذكى مع الوسائط والتنزيلات.', cta:'استكشف Browser' } },
@@ -884,6 +918,8 @@
     const published = new Set(PRODUCTS.filter(p=>p.published).map(p=>p.id));
     document.querySelectorAll('[data-product]').forEach(el=>{ el.hidden = !published.has(el.dataset.product); });
     document.querySelectorAll('[data-product-nav], #products, #footerProducts').forEach(el=>{ el.hidden = published.size === 0; });
+    document.getElementById('legacyProductList').hidden = !document.querySelector('#legacyProductList [data-product]:not([hidden])');
+    document.querySelector('.published-grid').hidden = !document.querySelector('.published-grid [data-product]:not([hidden])');
     document.querySelectorAll('.product-row:not([hidden]) .pr-index').forEach((el,i)=>{el.textContent=String(i+1).padStart(2,'0');});
   }
   syncProductVisibility();
