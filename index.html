@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HRLX — One brand. Three focused products.</title>
-<meta name="description" content="HRLX builds focused, independent products — Subscriptions, Haven, and Browser — with one shared design language.">
+<title>HRLX — One brand. Focused products.</title>
+<meta name="description" content="HRLX builds focused, independent apps with one shared design language.">
 <link rel="canonical" href="https://hrlxapp.github.io/">
-<meta property="og:title" content="HRLX — One brand. Three focused products.">
-<meta property="og:description" content="Subscriptions, Haven, and Browser — focused HRLX products, one shared design language.">
+<meta property="og:title" content="HRLX — One brand. Focused products.">
+<meta property="og:description" content="Independent HRLX apps, one shared design language.">
 <meta property="og:url" content="https://hrlxapp.github.io/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="HRLX — One brand. Three focused products.">
-<meta name="twitter:description" content="Subscriptions, Haven, and Browser — focused HRLX products, one shared design language.">
+<meta name="twitter:title" content="HRLX — One brand. Focused products.">
+<meta name="twitter:description" content="Independent HRLX apps, one shared design language.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -160,7 +160,7 @@
   .pb-item.active{ color:var(--text); background:var(--surface-2); border:1px solid var(--border-strong); }
 
   /* ============ HERO ============ */
-  .hero{ position:relative; padding:130px 0 110px; overflow:hidden; }
+  .hero{ position:relative; padding:104px 0 84px; overflow:hidden; }
   .hero::before{
     content:'';
     position:absolute; inset:0; pointer-events:none;
@@ -457,7 +457,7 @@
     .lang-switch button{ padding:5px 10px; font-size:12px; }
     .hamburger{ padding:7px; }
 
-    .hero{ padding:78px 0 54px; }
+    .hero{ padding:60px 0 46px; }
     .hero-eyebrow{ margin-bottom:22px; padding:6px 14px; }
     .hero h1{ font-size:clamp(52px,15vw,64px); margin-bottom:16px; }
     .hero .tagline{ font-size:clamp(20px,6vw,25px); max-width:340px; margin-bottom:14px; line-height:1.35; }
@@ -516,6 +516,21 @@
       background-image:radial-gradient(ellipse 900px 580px, rgba(139,124,250,.12), transparent 68%) !important;
     }
   }
+  /* Launch preparation: preserve the existing HRLX visual system. */
+  [hidden]{display:none!important}
+  :focus-visible{outline:2px solid var(--brand);outline-offset:4px}
+  .lang-switch button,.hamburger,.mobile-menu-close{min-width:44px;min-height:44px}
+  .hamburger{justify-content:center;align-items:center}
+  .mobile-menu{inset:82px 18px auto;max-height:calc(100dvh - 100px);overflow:auto;visibility:hidden;padding:18px 22px;border:1px solid var(--border-strong);border-radius:var(--radius-lg);box-shadow:0 18px 60px rgba(0,0,0,.45)}
+  .mobile-menu.open{visibility:visible}
+  .mobile-menu-head{margin-bottom:4px}
+  .mobile-menu a{font-size:20px;padding:14px 0}
+  .mobile-menu-head .brand-mark{border:0;padding:0}
+  .reveal{opacity:1;transform:none}
+  .motion-ready .reveal:not(.in){opacity:0;transform:translateY(26px)}
+  @media(max-width:899px){.nav-product.visible{display:none} #products,#about{scroll-margin-top:88px}}
+  @media(max-width:600px) and (orientation:portrait){.mobile-menu{top:72px}.nav-right{gap:6px}.lang-switch button{padding:5px 8px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ambient-blob{animation:none!important}.reveal,.motion-ready .reveal:not(.in){opacity:1;transform:none;transition:none}.mobile-menu{transition:none}}
 </style>
 </head>
 <body>
@@ -525,7 +540,7 @@
   <div class="wrap nav-global-inner">
     <a href="#top" class="brand-mark"><span class="brand-icon"><img class="icon-a" src="assets/images/brand/hrlx-purple.png" alt="HRLX"><img class="icon-b" src="assets/images/brand/hrlx-blue.png" alt="" style="opacity:0"></span>HRLX</a>
     <nav class="nav-links">
-      <a href="#products" data-i18n="nav.products">Products</a>
+      <a href="#products" data-product-nav hidden data-i18n="nav.products">Products</a>
       <a href="#about" data-i18n="nav.features">About</a>
       <a href="/support/" data-i18n="nav.support">Support</a>
     </nav>
@@ -534,18 +549,18 @@
         <button id="btnAr" class="active">AR</button>
         <button id="btnEn">EN</button>
       </div>
-      <a href="#products" class="btn-nav-cta" data-i18n="nav.cta">Explore products</a>
+      <a href="#products" data-product-nav hidden class="btn-nav-cta" data-i18n="nav.cta">Explore products</a>
       <button class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
 
-<div class="mobile-menu" id="mobileMenu">
+<div class="mobile-menu" id="mobileMenu" inert aria-hidden="true">
   <div class="mobile-menu-head">
     <a href="#top" class="brand-mark"><span class="brand-icon"><img class="icon-a" src="assets/images/brand/hrlx-purple.png" alt="HRLX"><img class="icon-b" src="assets/images/brand/hrlx-blue.png" alt="" style="opacity:0"></span>HRLX</a>
     <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close">&times;</button>
   </div>
-  <a href="#products" data-i18n="nav.products">Products</a>
+  <a href="#products" data-product-nav hidden data-i18n="nav.products">Products</a>
   <a href="#about" data-i18n="nav.features">About</a>
   <a href="/support/" data-i18n="nav.support">Support</a>
 </div>
@@ -558,33 +573,33 @@
 <main id="top">
   <!-- ============ HERO ============ -->
   <section class="hero">
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 920px 620px, rgba(139,124,250,.18), transparent 65%),radial-gradient(ellipse 760px 480px, rgba(139,124,250,.18), transparent 70%)"></div>
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 620px 380px, rgba(139,124,250,.18), transparent 72%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 920px 620px, rgba(139,124,250,.14), transparent 65%),radial-gradient(ellipse 760px 480px, rgba(139,124,250,.14), transparent 70%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 620px 380px, rgba(139,124,250,.14), transparent 72%)"></div>
     <div class="wrap hero-inner">
-      <span class="hero-eyebrow"><span class="d"></span><span data-i18n="hero.eyebrow">HRLX</span></span>
+      <span class="hero-eyebrow"><span class="d"></span><span data-i18n="hero.eyebrow">تطبيقات مستقلة</span></span>
       <h1 class="disp">HRLX</h1>
       <p class="tagline" data-i18n="hero.tagline">One brand. Focused products.</p>
-      <p class="desc" data-i18n="hero.desc">HRLX builds independent, focused products — from managing subscriptions, to a private space of your own, to clearer browsing — under one shared design language.</p>
+      <p class="desc" data-i18n="hero.desc">HRLX builds independent apps, each with a clear purpose and careful attention to detail.</p>
       <div class="hero-actions">
-        <a href="#products" class="btn-primary" data-i18n="hero.cta1">Explore products</a>
+        <a href="#products" data-product-nav hidden class="btn-primary" data-i18n="hero.cta1">Explore products</a>
         <a href="#about" class="btn-secondary" data-i18n="hero.cta2">About HRLX</a>
       </div>
     </div>
   </section>
 
   <!-- ============ PRODUCT FAMILY ============ -->
-  <section class="section featured" id="products">
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 880px 560px, rgba(139,124,250,.18), transparent 66%),radial-gradient(ellipse 700px 450px, rgba(139,124,250,.18), transparent 71%)"></div>
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 580px 340px, rgba(139,124,250,.18), transparent 68%)"></div>
+  <section class="section featured" id="products" hidden>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 880px 560px, rgba(139,124,250,.14), transparent 66%),radial-gradient(ellipse 700px 450px, rgba(139,124,250,.14), transparent 71%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 580px 340px, rgba(139,124,250,.14), transparent 68%)"></div>
     <div class="wrap featured-inner">
       <div class="section-head reveal">
         <div class="section-eyebrow" data-i18n="products.eyebrow">HRLX PRODUCTS</div>
-        <h2 data-i18n="products.title">One brand. Three focused products.</h2>
+        <h2 data-i18n="products.title">One brand. Focused products.</h2>
         <p data-i18n="products.desc">Each HRLX product is built for one purpose, with the same shared design language and care.</p>
       </div>
 
       <div class="product-list">
-        <a href="/subscriptions/" class="product-row reveal" style="--row-accent:#8B7CFA;--row-soft:rgba(139,124,250,.14)">
+        <a href="/subscriptions/" data-product="subscriptions" hidden class="product-row reveal" style="--row-accent:#8B7CFA;--row-soft:rgba(139,124,250,.14)">
           <span class="pr-index">01</span>
           <span class="pr-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5a4.6 4.6 0 014.6 4.6v2.8a4.6 4.6 0 01-9.2 0V7.1A4.6 4.6 0 0112 2.5z" stroke="currentColor" stroke-width="1.7"/><path d="M5.6 20.5c1.3-4 3.9-6 6.4-6s5.1 2 6.4 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
           <span class="pr-body">
@@ -594,7 +609,7 @@
           <span class="pr-cta"><span data-i18n="products.subs.cta">Explore Subscriptions</span><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
 
-        <a href="/haven/" class="product-row reveal" style="--row-accent:#5B8DEF;--row-soft:rgba(91,141,239,.14)">
+        <a href="/haven/" data-product="haven" hidden class="product-row reveal" style="--row-accent:#5B8DEF;--row-soft:rgba(91,141,239,.14)">
           <span class="pr-index">02</span>
           <span class="pr-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="13" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="13" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.6"/></svg></span>
           <span class="pr-body">
@@ -604,7 +619,7 @@
           <span class="pr-cta"><span data-i18n="products.haven.cta">Explore Haven</span><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
 
-        <a href="/browser/" class="product-row reveal" style="--row-accent:#34D399;--row-soft:rgba(52,211,153,.14)">
+        <a href="/browser/" data-product="browser" hidden class="product-row reveal" style="--row-accent:#34D399;--row-soft:rgba(52,211,153,.14)">
           <span class="pr-index">03</span>
           <span class="pr-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M15.2 8.8l-1.6 4.8-4.8 1.6 1.6-4.8 4.8-1.6z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
           <span class="pr-body">
@@ -619,8 +634,8 @@
 
   <!-- ============ USER BENEFITS ============ -->
   <section class="benefits" id="about">
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 900px 580px, rgba(139,124,250,.18), transparent 64%),radial-gradient(ellipse 720px 420px, rgba(139,124,250,.18), transparent 72%)"></div>
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 650px 380px, rgba(139,124,250,.18), transparent 70%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 900px 580px, rgba(139,124,250,.14), transparent 64%),radial-gradient(ellipse 720px 420px, rgba(139,124,250,.14), transparent 72%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 650px 380px, rgba(139,124,250,.14), transparent 70%)"></div>
     <div class="wrap">
       <div class="section-head reveal">
         <div class="section-eyebrow" data-i18n="benefits.eyebrow">Why HRLX</div>
@@ -657,16 +672,16 @@
   </section>
 
   <!-- ============ CTA ============ -->
-  <section class="cta-final">
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 680px 380px, rgba(139,124,250,.18), transparent 64%),radial-gradient(ellipse 540px 300px, rgba(139,124,250,.18), transparent 71%)"></div>
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 420px 240px, rgba(139,124,250,.18), transparent 68%)"></div>
+  <section class="cta-final" hidden>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 680px 380px, rgba(139,124,250,.14), transparent 64%),radial-gradient(ellipse 540px 300px, rgba(139,124,250,.14), transparent 71%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 420px 240px, rgba(139,124,250,.14), transparent 68%)"></div>
     <div class="wrap">
       <h2 class="disp reveal" data-i18n="cta.title">Which HRLX product fits you today?</h2>
       <p class="reveal" data-i18n="cta.desc">Explore Subscriptions to run your business, Haven for a private space of your own, or Browser for clearer browsing.</p>
       <div class="hero-actions reveal">
-        <a href="/subscriptions/" class="btn-secondary">HRLX Subscriptions</a>
-        <a href="/haven/" class="btn-secondary">HRLX Haven</a>
-        <a href="/browser/" class="btn-secondary">HRLX Browser</a>
+        <a href="/subscriptions/" data-product="subscriptions" hidden class="btn-secondary">HRLX Subscriptions</a>
+        <a href="/haven/" data-product="haven" hidden class="btn-secondary">HRLX Haven</a>
+        <a href="/browser/" data-product="browser" hidden class="btn-secondary">HRLX Browser</a>
       </div>
     </div>
   </section>
@@ -682,11 +697,11 @@
       </div>
 
       <div class="footer-groups">
-        <div class="footer-col">
+        <div class="footer-col" id="footerProducts" hidden>
           <span class="footer-col-label" data-i18n="footer.productsLabel">Products</span>
-          <a href="/subscriptions/" data-i18n="footer.subs">HRLX Subscriptions</a>
-          <a href="/haven/" data-i18n="footer.haven">HRLX Haven</a>
-          <a href="/browser/" data-i18n="footer.browser">HRLX Browser</a>
+          <a href="/subscriptions/" data-product="subscriptions" hidden data-i18n="footer.subs">HRLX Subscriptions</a>
+          <a href="/haven/" data-product="haven" hidden data-i18n="footer.haven">HRLX Haven</a>
+          <a href="/browser/" data-product="browser" hidden data-i18n="footer.browser">HRLX Browser</a>
         </div>
         <div class="footer-col">
           <span class="footer-col-label" data-i18n="footer.companyLabel">Company</span>
@@ -714,6 +729,7 @@
   const PRODUCTS = [
     {
       id:'subscriptions',
+      published:false,
       path:'/subscriptions/',
       accent:'#8B7CFA',
       soft:'rgba(139,124,250,.14)',
@@ -722,6 +738,7 @@
     },
     {
       id:'haven',
+      published:false,
       path:'/haven/',
       accent:'#5B8DEF',
       soft:'rgba(91,141,239,.14)',
@@ -730,6 +747,7 @@
     },
     {
       id:'browser',
+      published:false,
       path:'/browser/',
       accent:'#34D399',
       soft:'rgba(52,211,153,.14)',
@@ -741,12 +759,12 @@
   const CONTENT = {
     en:{ dir:'ltr',
       nav:{ products:'Products', features:'About', support:'Support', cta:'Explore products', overview:'Overview' },
-      hero:{ eyebrow:'HRLX',
+      hero:{ eyebrow:'Independent apps',
         tagline:'One brand. Focused products.',
-        desc:'HRLX builds independent, focused products — from managing subscriptions, to a private space of your own, to clearer browsing — under one shared design language.',
+        desc:'HRLX builds independent apps, each with a clear purpose and careful attention to detail.',
         cta1:'Explore products', cta2:'About HRLX' },
       products:{ eyebrow:'HRLX PRODUCTS',
-        title:'One brand. Three focused products.',
+        title:'One brand. Focused products.',
         desc:'Each HRLX product is built for one purpose, with the same shared design language and care.',
         subs:{ tag:'For business', desc:'Manage subscribers, subscriptions, renewals, and payments from one clear workspace.', cta:'Explore Subscriptions' },
         haven:{ tag:'Private space', desc:'A private, encrypted space for your photos, videos, and files — organized into calm collections, away from the noise of your day.', cta:'Explore Haven' },
@@ -765,12 +783,12 @@
     },
     ar:{ dir:'rtl',
       nav:{ products:'المنتجات', features:'عن HRLX', support:'الدعم', cta:'استعرض المنتجات', overview:'نظرة عامة' },
-      hero:{ eyebrow:'HRLX',
+      hero:{ eyebrow:'تطبيقات مستقلة',
         tagline:'علامة واحدة. منتجات مركّزة.',
-        desc:'تبني HRLX منتجات مستقلة ومركّزة — من إدارة الاشتراكات، إلى مساحتك الخاصة، إلى تصفح أوضح للويب — ضمن لغة تصميم واحدة.',
+        desc:'تطوّر HRLX تطبيقات مستقلة، لكل منها غرض واضح واهتمام بالتفاصيل.',
         cta1:'استعرض المنتجات', cta2:'تعرّف على HRLX' },
       products:{ eyebrow:'منتجات HRLX',
-        title:'علامة واحدة. ثلاثة منتجات مركّزة.',
+        title:'علامة واحدة. منتجات مركّزة.',
         desc:'كل منتج من HRLX مبني لهدف واحد بوضوح، ضمن نفس لغة التصميم والجودة.',
         subs:{ tag:'لإدارة الأعمال', desc:'إدارة المشتركين والاشتراكات والتجديدات والمدفوعات من مساحة عمل واحدة واضحة.', cta:'استكشف Subscriptions' },
         haven:{ tag:'خاص ومشفّر', desc:'مساحة خاصة ومشفّرة لصورك وفيديوهاتك وملفاتك، منظّمة ضمن مجموعات هادئة بعيدًا عن يومك المزدحم.', cta:'استكشف Haven' },
@@ -789,14 +807,17 @@
     }
   };
 
-  let lang = localStorage.getItem('hrlx-lang') || 'ar';
+  let lang = 'ar';
+  try { const stored = localStorage.getItem('hrlx-lang'); if(stored==='ar'||stored==='en') lang=stored; } catch(_) {}
+  function saveLang(){try{localStorage.setItem('hrlx-lang',lang);}catch(_){}}
   const root = document.documentElement;
 
   /* product bar only exists when there is more than one product to switch between */
   function renderProductBar(){
     const barWrap = document.getElementById('navProduct');
     const bar = document.getElementById('productBar');
-    if(PRODUCTS.length < 2){ barWrap.classList.remove('visible'); return; }
+    const publicProducts = PRODUCTS.filter(p=>p.published);
+    if(publicProducts.length < 2){ barWrap.classList.remove('visible'); bar.replaceChildren(); return; }
     barWrap.classList.add('visible');
     bar.innerHTML = '';
     const overview = document.createElement('a');
@@ -804,7 +825,7 @@
     overview.className = 'pb-item active';
     overview.textContent = CONTENT[lang].nav.overview;
     bar.appendChild(overview);
-    PRODUCTS.forEach(p=>{
+    publicProducts.forEach(p=>{
       const a = document.createElement('a');
       a.href = p.path;
       a.className = 'pb-item';
@@ -813,12 +834,23 @@
     });
   }
 
+  function syncProductVisibility(){
+    const published = new Set(PRODUCTS.filter(p=>p.published).map(p=>p.id));
+    document.querySelectorAll('[data-product]').forEach(el=>{ el.hidden = !published.has(el.dataset.product); });
+    document.querySelectorAll('[data-product-nav], #products, #footerProducts').forEach(el=>{ el.hidden = published.size === 0; });
+    document.querySelectorAll('.product-row:not([hidden]) .pr-index').forEach((el,i)=>{el.textContent=String(i+1).padStart(2,'0');});
+  }
+  syncProductVisibility();
   function applyLang(){
     const data = CONTENT[lang];
     root.setAttribute('lang', lang);
     root.setAttribute('dir', data.dir);
     document.getElementById('btnAr').classList.toggle('active', lang==='ar');
     document.getElementById('btnEn').classList.toggle('active', lang==='en');
+    document.getElementById('btnAr').setAttribute('aria-pressed',String(lang==='ar'));
+    document.getElementById('btnEn').setAttribute('aria-pressed',String(lang==='en'));
+    document.getElementById('hamburgerBtn').setAttribute('aria-label',lang==='ar'?'القائمة':'Menu');
+    document.getElementById('mobileMenuClose').setAttribute('aria-label',lang==='ar'?'إغلاق القائمة':'Close menu');
     document.querySelectorAll('[data-i18n]').forEach(el=>{
       let v = data;
       el.getAttribute('data-i18n').split('.').forEach(k=> v = v && v[k]);
@@ -827,14 +859,27 @@
     renderProductBar();
   }
 
-  document.getElementById('btnAr').addEventListener('click', ()=>{ lang='ar'; localStorage.setItem('hrlx-lang', lang); applyLang(); });
-  document.getElementById('btnEn').addEventListener('click', ()=>{ lang='en'; localStorage.setItem('hrlx-lang', lang); applyLang(); });
+  document.getElementById('btnAr').addEventListener('click', ()=>{ lang='ar'; saveLang(); applyLang(); });
+  document.getElementById('btnEn').addEventListener('click', ()=>{ lang='en'; saveLang(); applyLang(); });
   applyLang();
 
   const mm = document.getElementById('mobileMenu');
-  document.getElementById('hamburgerBtn').addEventListener('click', ()=>{ mm.classList.add('open'); document.getElementById('hamburgerBtn').setAttribute('aria-expanded','true'); });
-  document.getElementById('mobileMenuClose').addEventListener('click', ()=>{ mm.classList.remove('open'); document.getElementById('hamburgerBtn').setAttribute('aria-expanded','false'); });
-  mm.querySelectorAll('a').forEach(a=> a.addEventListener('click', ()=>{ mm.classList.remove('open'); document.getElementById('hamburgerBtn').setAttribute('aria-expanded','false'); }));
+  const menuButton = document.getElementById('hamburgerBtn');
+  const menuClose = document.getElementById('mobileMenuClose');
+  function setMenu(open, restoreFocus=true){
+    mm.inert = !open;
+    mm.setAttribute('aria-hidden', String(!open));
+    mm.classList.toggle('open',open);
+    menuButton.setAttribute('aria-expanded',String(open));
+    if(open) menuClose.focus();
+    else if(restoreFocus) menuButton.focus();
+  }
+  menuButton.addEventListener('click',()=>setMenu(!mm.classList.contains('open')));
+  menuClose.addEventListener('click',()=>setMenu(false));
+  mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false,false)));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mm.classList.contains('open'))setMenu(false);});
+  document.addEventListener('pointerdown',e=>{if(mm.classList.contains('open')&&!mm.contains(e.target)&&!menuButton.contains(e.target))setMenu(false,false);});
+  window.matchMedia('(min-width:900px)').addEventListener('change',e=>{if(e.matches)setMenu(false,false);});
 
   /* ============ MASTER HRLX COLOR ENGINE ============
      ONE source of truth: currentColorIndex, nextColorIndex, transitionProgress.
@@ -880,7 +925,7 @@
     const [r,g,b] = interpolateRGB(current.rgb, next.rgb, hrlxProgress);
 
     /* Persistent blobs: only the color changes, position/animation untouched */
-    const blobColor = `rgba(${r},${g},${b},.18)`;
+    const blobColor = `rgba(${r},${g},${b},.14)`;
     hrlxAmbientBlobs.forEach(blob=>{
       const bgImage = blob.getAttribute('style').match(/background-image:[^;]+/)[0];
       const updated = bgImage.replace(/rgba\([^)]+\)/g, blobColor);
@@ -939,10 +984,13 @@
     });
   }
 
+  if('IntersectionObserver' in window && !prefersReducedMotion){
   const io = new IntersectionObserver(entries=>{
     entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { threshold:.14 });
   document.querySelectorAll('.reveal').forEach(el=> io.observe(el));
+  root.classList.add('motion-ready');
+  }
 })();
 </script>
 </body>
