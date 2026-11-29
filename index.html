@@ -3,16 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HRLX — One brand. Three focused products.</title>
-<meta name="description" content="HRLX builds focused, independent products — Subscriptions, Haven, and Browser — with one shared design language.">
+<title>HRLX — One brand. Focused products.</title>
+<meta name="description" content="Explore HRLX Photo Care and Media Converter: FormatFlow, independent apps for iPhone and iPad.">
 <link rel="canonical" href="https://hrlxapp.github.io/">
-<meta property="og:title" content="HRLX — One brand. Three focused products.">
-<meta property="og:description" content="Subscriptions, Haven, and Browser — focused HRLX products, one shared design language.">
+<meta property="og:title" content="HRLX — One brand. Focused products.">
+<meta property="og:description" content="Explore Photo Care and Media Converter, independent HRLX apps for iPhone and iPad.">
 <meta property="og:url" content="https://hrlxapp.github.io/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://hrlxapp.github.io/assets/images/brand/hrlx-purple.png">
+<meta name="theme-color" content="#0A0B0D">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="HRLX — One brand. Three focused products.">
-<meta name="twitter:description" content="Subscriptions, Haven, and Browser — focused HRLX products, one shared design language.">
+<meta name="twitter:title" content="HRLX — One brand. Focused products.">
+<meta name="twitter:description" content="Explore Photo Care and Media Converter, independent HRLX apps for iPhone and iPad.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -25,8 +27,8 @@
     --border:rgba(255,255,255,.08);
     --border-strong:rgba(255,255,255,.14);
     --text:#F2F2F0;
-    --text-2:#9A9B9F;
-    --text-3:#6B6C70;
+    --text-2:#B7B8BC;
+    --text-3:#96979B;
     --brand:#E8C77D;
     --brand-soft:rgba(232,199,125,.14);
     /* product accent — set per product, keeps brand chrome neutral */
@@ -160,7 +162,7 @@
   .pb-item.active{ color:var(--text); background:var(--surface-2); border:1px solid var(--border-strong); }
 
   /* ============ HERO ============ */
-  .hero{ position:relative; padding:130px 0 110px; overflow:hidden; }
+  .hero{ position:relative; padding:104px 0 84px; overflow:hidden; }
   .hero::before{
     content:'';
     position:absolute; inset:0; pointer-events:none;
@@ -457,7 +459,7 @@
     .lang-switch button{ padding:5px 10px; font-size:12px; }
     .hamburger{ padding:7px; }
 
-    .hero{ padding:78px 0 54px; }
+    .hero{ padding:60px 0 46px; }
     .hero-eyebrow{ margin-bottom:22px; padding:6px 14px; }
     .hero h1{ font-size:clamp(52px,15vw,64px); margin-bottom:16px; }
     .hero .tagline{ font-size:clamp(20px,6vw,25px); max-width:340px; margin-bottom:14px; line-height:1.35; }
@@ -516,6 +518,87 @@
       background-image:radial-gradient(ellipse 900px 580px, rgba(139,124,250,.12), transparent 68%) !important;
     }
   }
+  /* Launch preparation: preserve the existing HRLX visual system. */
+  [hidden]{display:none!important}
+  :focus-visible{outline:2px solid var(--brand);outline-offset:4px}
+  .lang-switch button,.hamburger,.mobile-menu-close{min-width:44px;min-height:44px}
+  .hamburger{justify-content:center;align-items:center}
+  .mobile-menu{inset:82px 18px auto;max-height:calc(100dvh - 100px);overflow:auto;visibility:hidden;padding:18px 22px;border:1px solid var(--border-strong);border-radius:var(--radius-lg);box-shadow:0 18px 60px rgba(0,0,0,.45)}
+  .mobile-menu.open{visibility:visible}
+  .mobile-menu-head{margin-bottom:4px}
+  .mobile-menu a{font-size:20px;padding:14px 0}
+  .mobile-menu-head .brand-mark{border:0;padding:0}
+  .reveal{opacity:1;transform:none}
+  .motion-ready .reveal:not(.in){opacity:0;transform:translateY(26px)}
+  @media(max-width:899px){.nav-product.visible{display:none} #products,#about{scroll-margin-top:88px}}
+  @media(max-width:600px) and (orientation:portrait){.mobile-menu{top:72px}.nav-right{gap:6px}.lang-switch button{padding:5px 8px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ambient-blob{animation:none!important}.reveal,.motion-ready .reveal:not(.in){opacity:1;transform:none;transition:none}.mobile-menu{transition:none}}
+  /* Refinement 02: restrained ambient light, compact rhythm, clearer reading. */
+  .hero::before{opacity:.35}
+  .ambient-blob{opacity:.75;will-change:auto}
+  .hero .ambient-blob:nth-child(1),.featured .ambient-blob:nth-child(1),.benefits .ambient-blob:nth-child(1),.cta-final .ambient-blob:nth-child(1){opacity:.76}
+  .hero .ambient-blob:nth-child(2),.featured .ambient-blob:nth-child(2),.benefits .ambient-blob:nth-child(2),.cta-final .ambient-blob:nth-child(2){opacity:.54}
+  .benefits{padding:64px 0 64px}
+  .benefit{min-height:0;padding:24px 22px;gap:0}
+  .benefit p{flex-grow:0;font-size:15px;line-height:1.65}
+  .benefit-icon{margin-bottom:14px}
+  .section-head p{max-width:570px;margin-inline:auto}
+  .menu-title{font-size:14px;font-weight:700;color:var(--text-2)}
+  .mobile-menu-head{margin-bottom:0;height:44px}
+  .mobile-menu{padding:12px 20px 8px;background:rgba(13,14,17,.97)}
+  .mobile-menu>a:last-child{border-bottom:0}
+  .mobile-menu>a{min-height:48px;display:flex;align-items:center;font-size:17px}
+  .footer-brand p{color:var(--text-2);font-size:14px}
+  .footer-col a{min-height:44px;display:flex;align-items:center}
+  .footer-col{gap:2px}
+  .footer-col-label{margin-bottom:6px}
+  .footer-bottom{color:var(--text-3)}
+  .hero-actions .btn-secondary{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+  .btn-secondary:hover{border-color:var(--text-3)}
+  .nav-global{background:rgba(10,11,13,.85)}
+  @media(max-width:760px){
+    .benefits{padding:44px 0 42px}
+    .benefits-grid{gap:10px}
+    .benefit{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:13px;row-gap:5px;align-items:start;padding:19px 17px}
+    .benefit-icon{grid-column:1;grid-row:1/span 2;margin:0}
+    .benefit h3{grid-column:2;margin:0;font-size:17px}
+    .benefit p{grid-column:2;font-size:15px;margin:0}
+    .footer-top{display:grid;grid-template-columns:1fr;gap:22px;margin-bottom:22px}
+    .footer-brand .brand-mark{margin-bottom:8px}
+    .footer-groups{display:block}
+    .footer-col:not([hidden]){display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:0 20px}
+    .footer-col-label{flex-basis:100%;margin:0}
+    .footer-col a{font-size:15px}
+    .footer-bottom{padding-top:16px}
+  }
+  @media(max-width:600px) and (orientation:portrait){
+    .hero{padding:54px 0 42px}
+    .hero-eyebrow{margin-bottom:18px}
+    .hero .desc{margin-bottom:22px}
+    .hero h1{font-size:clamp(55px,15vw,68px)}
+    .section-head{margin-bottom:25px}
+    .section-head h2{font-size:clamp(27px,7.5vw,33px)}
+  }
+  /* Published application catalog: existing HRLX tokens, real product identities. */
+  .published-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:960px;margin-inline:auto}
+  .app-card{display:flex;flex-direction:column;gap:19px;padding:27px;background:var(--surface);border:1px solid var(--border-strong);border-radius:var(--radius-lg);min-width:0}
+  .app-card-head{display:flex;align-items:center;gap:16px}
+  .app-icon-frame{width:72px;height:72px;border-radius:17px;flex-shrink:0;overflow:hidden;background:var(--row-soft);display:grid;place-items:center}
+  .app-icon-image{width:100%;height:100%;object-fit:cover}
+  .app-monogram{font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:700;color:var(--row-accent)}
+  .app-card-name{min-width:0}
+  .app-card-name h3{font-family:'Space Grotesk',sans-serif;font-size:20px;line-height:1.25;margin:5px 0;overflow-wrap:anywhere;text-align:start}
+  [dir=rtl] .app-card-name h3{text-align:right}
+  .app-tag{font-size:13px;font-weight:700;color:var(--row-accent)}
+  .app-platform{font:12px 'Inter',sans-serif;color:var(--text-2)}
+  .app-card p{margin:0;line-height:1.75;font-size:15px;color:var(--text-2);flex:1}
+  .app-card-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .app-store-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid rgba(255,255,255,.3);background:#08090B;color:#fff;border-radius:11px;padding:9px 14px;min-height:46px;font:600 15px 'Inter',sans-serif}
+  .app-store-link svg{width:22px;height:22px}
+  .app-store-link:hover{background:#1c1d21}
+  .app-details-link{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--border-strong);border-radius:11px;font-size:14px;font-weight:700}
+  .app-details-link:hover{border-color:var(--row-accent)}
+  @media(max-width:760px){.published-grid{grid-template-columns:1fr;gap:12px}.app-card{padding:21px;gap:16px;border-radius:22px}.app-card-name h3{font-size:19px}.app-icon-frame{width:64px;height:64px}}
 </style>
 </head>
 <body>
@@ -525,27 +608,27 @@
   <div class="wrap nav-global-inner">
     <a href="#top" class="brand-mark"><span class="brand-icon"><img class="icon-a" src="assets/images/brand/hrlx-purple.png" alt="HRLX"><img class="icon-b" src="assets/images/brand/hrlx-blue.png" alt="" style="opacity:0"></span>HRLX</a>
     <nav class="nav-links">
-      <a href="#products" data-i18n="nav.products">Products</a>
+      <a href="#products" data-product-nav data-i18n="nav.products">Products</a>
       <a href="#about" data-i18n="nav.features">About</a>
       <a href="/support/" data-i18n="nav.support">Support</a>
     </nav>
     <div class="nav-right">
       <div class="lang-switch">
-        <button id="btnAr" class="active">AR</button>
-        <button id="btnEn">EN</button>
+        <button id="btnAr" class="active" lang="ar" aria-label="العربية">AR</button>
+        <button id="btnEn" lang="en" aria-label="English">EN</button>
       </div>
-      <a href="#products" class="btn-nav-cta" data-i18n="nav.cta">Explore products</a>
+      <a href="#products" data-product-nav class="btn-nav-cta" data-i18n="nav.cta">Explore products</a>
       <button class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
 
-<div class="mobile-menu" id="mobileMenu">
+<div class="mobile-menu" id="mobileMenu" inert aria-hidden="true">
   <div class="mobile-menu-head">
-    <a href="#top" class="brand-mark"><span class="brand-icon"><img class="icon-a" src="assets/images/brand/hrlx-purple.png" alt="HRLX"><img class="icon-b" src="assets/images/brand/hrlx-blue.png" alt="" style="opacity:0"></span>HRLX</a>
+    <span class="menu-title" data-i18n="nav.menu">القائمة</span>
     <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close">&times;</button>
   </div>
-  <a href="#products" data-i18n="nav.products">Products</a>
+  <a href="#products" data-product-nav data-i18n="nav.products">Products</a>
   <a href="#about" data-i18n="nav.features">About</a>
   <a href="/support/" data-i18n="nav.support">Support</a>
 </div>
@@ -558,15 +641,15 @@
 <main id="top">
   <!-- ============ HERO ============ -->
   <section class="hero">
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 920px 620px, rgba(139,124,250,.18), transparent 65%),radial-gradient(ellipse 760px 480px, rgba(139,124,250,.18), transparent 70%)"></div>
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 620px 380px, rgba(139,124,250,.18), transparent 72%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 920px 620px, rgba(var(--hrlx-accent-rgb),.16), transparent 65%),radial-gradient(ellipse 760px 480px, rgba(var(--hrlx-accent-rgb),.16), transparent 70%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 620px 380px, rgba(var(--hrlx-accent-rgb),.16), transparent 72%)"></div>
     <div class="wrap hero-inner">
-      <span class="hero-eyebrow"><span class="d"></span><span data-i18n="hero.eyebrow">HRLX</span></span>
+      <span class="hero-eyebrow"><span class="d"></span><span data-i18n="hero.eyebrow">تطبيقات مستقلة</span></span>
       <h1 class="disp">HRLX</h1>
       <p class="tagline" data-i18n="hero.tagline">One brand. Focused products.</p>
-      <p class="desc" data-i18n="hero.desc">HRLX builds independent, focused products — from managing subscriptions, to a private space of your own, to clearer browsing — under one shared design language.</p>
+      <p class="desc" data-i18n="hero.desc">HRLX builds independent apps, each with a clear purpose and careful attention to detail.</p>
       <div class="hero-actions">
-        <a href="#products" class="btn-primary" data-i18n="hero.cta1">Explore products</a>
+        <a href="#products" data-product-nav class="btn-primary" data-i18n="hero.cta1">Explore products</a>
         <a href="#about" class="btn-secondary" data-i18n="hero.cta2">About HRLX</a>
       </div>
     </div>
@@ -574,17 +657,21 @@
 
   <!-- ============ PRODUCT FAMILY ============ -->
   <section class="section featured" id="products">
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 880px 560px, rgba(139,124,250,.18), transparent 66%),radial-gradient(ellipse 700px 450px, rgba(139,124,250,.18), transparent 71%)"></div>
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 580px 340px, rgba(139,124,250,.18), transparent 68%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 880px 560px, rgba(var(--hrlx-accent-rgb),.16), transparent 66%),radial-gradient(ellipse 700px 450px, rgba(var(--hrlx-accent-rgb),.16), transparent 71%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 580px 340px, rgba(var(--hrlx-accent-rgb),.16), transparent 68%)"></div>
     <div class="wrap featured-inner">
       <div class="section-head reveal">
-        <div class="section-eyebrow" data-i18n="products.eyebrow">HRLX PRODUCTS</div>
-        <h2 data-i18n="products.title">One brand. Three focused products.</h2>
-        <p data-i18n="products.desc">Each HRLX product is built for one purpose, with the same shared design language and care.</p>
+        <div class="section-eyebrow" data-i18n="products.eyebrow">تطبيقات HRLX</div>
+        <h2 data-i18n="products.title">استكشف تطبيقاتنا</h2>
+        <p data-i18n="products.desc">تطبيقات مستقلة، لكل منها غرض واضح في يومك.</p>
       </div>
 
-      <div class="product-list">
-        <a href="/subscriptions/" class="product-row reveal" style="--row-accent:#8B7CFA;--row-soft:rgba(139,124,250,.14)">
+      <div class="published-grid">
+<article class="app-card reveal" data-product="photo-care" style="--row-accent:#A79AF8;--row-soft:rgba(167,154,248,.14)"><div class="app-card-head"><div class="app-icon-frame"><img class="app-icon-image" src="/assets/images/apps/photo-care-build137.webp" alt="" width="72" height="72" decoding="async"></div><div class="app-card-name"><span class="app-tag" data-i18n="products.app0.tag">تنظيم الصور</span><h3 dir="ltr">HRLX Photo Care</h3><span class="app-platform" dir="ltr">iPhone · iPad</span></div></div><p data-i18n="products.app0.desc">راجع الصور المتشابهة والفيديوهات ونظّم مكتبتك، مع بقاء قرار الحذف بيدك.</p><div class="app-card-actions"><a class="app-store-link" href="https://apps.apple.com/us/app/hrlx-photo-care/id6818301422" dir="ltr" aria-label="HRLX Photo Care on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.7 12.6c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.5-1.7-3-1.7-1.3-.1-2.6.8-3.3.8-.7 0-1.8-.8-2.9-.8-1.5 0-2.9.9-3.7 2.2-1.6 2.8-.4 6.9 1.1 9.2.8 1.1 1.7 2.3 2.9 2.2 1.2-.1 1.6-.7 3.1-.7s1.8.7 3.1.7 2.1-1.2 2.8-2.3c.9-1.3 1.3-2.6 1.3-2.7-.1 0-3.2-1.2-3.2-3.7zM16.7 6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="app-details-link" href="/photo-care/" data-i18n="products.details">التفاصيل</a></div></article>
+<article class="app-card reveal" data-product="media-converter" style="--row-accent:#85B9C9;--row-soft:rgba(133,185,201,.14)"><div class="app-card-head"><div class="app-icon-frame"><img class="app-icon-image" src="/assets/images/apps/formatflow-build47.png" alt="" width="72" height="72" decoding="async"></div><div class="app-card-name"><span class="app-tag" data-i18n="products.app1.tag">تحويل الوسائط</span><h3 dir="ltr">Media Converter: FormatFlow</h3><span class="app-platform" dir="ltr">iPhone · iPad</span></div></div><p data-i18n="products.app1.desc">حوّل الصور والفيديوهات واستخرج الصوت من الفيديو، واحفظ نتائجك أو شاركها.</p><div class="app-card-actions"><a class="app-store-link" href="https://apps.apple.com/bh/app/media-converter-formatflow/id6835342845?l=ar" dir="ltr" aria-label="Media Converter: FormatFlow on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.7 12.6c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.5-1.7-3-1.7-1.3-.1-2.6.8-3.3.8-.7 0-1.8-.8-2.9-.8-1.5 0-2.9.9-3.7 2.2-1.6 2.8-.4 6.9 1.1 9.2.8 1.1 1.7 2.3 2.9 2.2 1.2-.1 1.6-.7 3.1-.7s1.8.7 3.1.7 2.1-1.2 2.8-2.3c.9-1.3 1.3-2.6 1.3-2.7-.1 0-3.2-1.2-3.2-3.7zM16.7 6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="app-details-link" href="/media-converter/" data-i18n="products.details">التفاصيل</a></div></article>
+</div>
+      <div class="product-list" id="legacyProductList" hidden>
+        <a href="/subscriptions/" data-product="subscriptions" hidden class="product-row reveal" style="--row-accent:#8B7CFA;--row-soft:rgba(139,124,250,.14)">
           <span class="pr-index">01</span>
           <span class="pr-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5a4.6 4.6 0 014.6 4.6v2.8a4.6 4.6 0 01-9.2 0V7.1A4.6 4.6 0 0112 2.5z" stroke="currentColor" stroke-width="1.7"/><path d="M5.6 20.5c1.3-4 3.9-6 6.4-6s5.1 2 6.4 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
           <span class="pr-body">
@@ -594,7 +681,7 @@
           <span class="pr-cta"><span data-i18n="products.subs.cta">Explore Subscriptions</span><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
 
-        <a href="/haven/" class="product-row reveal" style="--row-accent:#5B8DEF;--row-soft:rgba(91,141,239,.14)">
+        <a href="/haven/" data-product="haven" hidden class="product-row reveal" style="--row-accent:#5B8DEF;--row-soft:rgba(91,141,239,.14)">
           <span class="pr-index">02</span>
           <span class="pr-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="13" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="13" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.6"/></svg></span>
           <span class="pr-body">
@@ -604,7 +691,7 @@
           <span class="pr-cta"><span data-i18n="products.haven.cta">Explore Haven</span><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
 
-        <a href="/browser/" class="product-row reveal" style="--row-accent:#34D399;--row-soft:rgba(52,211,153,.14)">
+        <a href="/browser/" data-product="browser" hidden class="product-row reveal" style="--row-accent:#34D399;--row-soft:rgba(52,211,153,.14)">
           <span class="pr-index">03</span>
           <span class="pr-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M15.2 8.8l-1.6 4.8-4.8 1.6 1.6-4.8 4.8-1.6z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
           <span class="pr-body">
@@ -619,8 +706,8 @@
 
   <!-- ============ USER BENEFITS ============ -->
   <section class="benefits" id="about">
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 900px 580px, rgba(139,124,250,.18), transparent 64%),radial-gradient(ellipse 720px 420px, rgba(139,124,250,.18), transparent 72%)"></div>
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 650px 380px, rgba(139,124,250,.18), transparent 70%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 900px 580px, rgba(var(--hrlx-accent-rgb),.16), transparent 64%),radial-gradient(ellipse 720px 420px, rgba(var(--hrlx-accent-rgb),.16), transparent 72%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 650px 380px, rgba(var(--hrlx-accent-rgb),.16), transparent 70%)"></div>
     <div class="wrap">
       <div class="section-head reveal">
         <div class="section-eyebrow" data-i18n="benefits.eyebrow">Why HRLX</div>
@@ -657,16 +744,16 @@
   </section>
 
   <!-- ============ CTA ============ -->
-  <section class="cta-final">
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 680px 380px, rgba(139,124,250,.18), transparent 64%),radial-gradient(ellipse 540px 300px, rgba(139,124,250,.18), transparent 71%)"></div>
-    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 420px 240px, rgba(139,124,250,.18), transparent 68%)"></div>
+  <section class="cta-final" hidden>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 680px 380px, rgba(var(--hrlx-accent-rgb),.16), transparent 64%),radial-gradient(ellipse 540px 300px, rgba(var(--hrlx-accent-rgb),.16), transparent 71%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 420px 240px, rgba(var(--hrlx-accent-rgb),.16), transparent 68%)"></div>
     <div class="wrap">
       <h2 class="disp reveal" data-i18n="cta.title">Which HRLX product fits you today?</h2>
       <p class="reveal" data-i18n="cta.desc">Explore Subscriptions to run your business, Haven for a private space of your own, or Browser for clearer browsing.</p>
       <div class="hero-actions reveal">
-        <a href="/subscriptions/" class="btn-secondary">HRLX Subscriptions</a>
-        <a href="/haven/" class="btn-secondary">HRLX Haven</a>
-        <a href="/browser/" class="btn-secondary">HRLX Browser</a>
+        <a href="/subscriptions/" data-product="subscriptions" hidden class="btn-secondary">HRLX Subscriptions</a>
+        <a href="/haven/" data-product="haven" hidden class="btn-secondary">HRLX Haven</a>
+        <a href="/browser/" data-product="browser" hidden class="btn-secondary">HRLX Browser</a>
       </div>
     </div>
   </section>
@@ -682,11 +769,13 @@
       </div>
 
       <div class="footer-groups">
-        <div class="footer-col">
-          <span class="footer-col-label" data-i18n="footer.productsLabel">Products</span>
-          <a href="/subscriptions/" data-i18n="footer.subs">HRLX Subscriptions</a>
-          <a href="/haven/" data-i18n="footer.haven">HRLX Haven</a>
-          <a href="/browser/" data-i18n="footer.browser">HRLX Browser</a>
+        <div class="footer-col" id="footerProducts">
+          <span class="footer-col-label" data-i18n="footer.productsLabel">التطبيقات</span>
+<a href="/photo-care/" data-product="photo-care">Photo Care</a>
+<a href="/media-converter/" data-product="media-converter">Media Converter</a>
+          <a href="/subscriptions/" data-product="subscriptions" hidden data-i18n="footer.subs">HRLX Subscriptions</a>
+          <a href="/haven/" data-product="haven" hidden data-i18n="footer.haven">HRLX Haven</a>
+          <a href="/browser/" data-product="browser" hidden data-i18n="footer.browser">HRLX Browser</a>
         </div>
         <div class="footer-col">
           <span class="footer-col-label" data-i18n="footer.companyLabel">Company</span>
@@ -712,8 +801,11 @@
      no redesign or markup changes needed.
   ------------------------------------------------------------------ */
   const PRODUCTS = [
+    { id:'photo-care', published:true, path:'/photo-care/', name:{en:'Photo Care',ar:'Photo Care'} },
+    { id:'media-converter', published:true, path:'/media-converter/', name:{en:'Media Converter',ar:'Media Converter'} },
     {
       id:'subscriptions',
+      published:false,
       path:'/subscriptions/',
       accent:'#8B7CFA',
       soft:'rgba(139,124,250,.14)',
@@ -722,6 +814,7 @@
     },
     {
       id:'haven',
+      published:false,
       path:'/haven/',
       accent:'#5B8DEF',
       soft:'rgba(91,141,239,.14)',
@@ -730,6 +823,7 @@
     },
     {
       id:'browser',
+      published:false,
       path:'/browser/',
       accent:'#34D399',
       soft:'rgba(52,211,153,.14)',
@@ -740,14 +834,17 @@
 
   const CONTENT = {
     en:{ dir:'ltr',
-      nav:{ products:'Products', features:'About', support:'Support', cta:'Explore products', overview:'Overview' },
-      hero:{ eyebrow:'HRLX',
+      nav:{ menu:'Menu', products:'Products', features:'About', support:'Support', cta:'Explore products', overview:'Overview' },
+      hero:{ eyebrow:'Independent apps',
         tagline:'One brand. Focused products.',
-        desc:'HRLX builds independent, focused products — from managing subscriptions, to a private space of your own, to clearer browsing — under one shared design language.',
+        desc:'HRLX builds independent apps, each with a clear purpose and careful attention to detail.',
         cta1:'Explore products', cta2:'About HRLX' },
-      products:{ eyebrow:'HRLX PRODUCTS',
-        title:'One brand. Three focused products.',
-        desc:'Each HRLX product is built for one purpose, with the same shared design language and care.',
+      products:{ eyebrow:'HRLX APPS',
+        title:'Explore our apps',
+        desc:'Purposeful apps for your everyday life.',
+        details:'Details',
+        app0:{"tag":"Photo library","desc":"Review similar photos and videos, organize your library, and stay in control of every deletion."},
+        app1:{"tag":"Media conversion","desc":"Convert photos and videos, extract audio from video, and save or share your results."},
         subs:{ tag:'For business', desc:'Manage subscribers, subscriptions, renewals, and payments from one clear workspace.', cta:'Explore Subscriptions' },
         haven:{ tag:'Private space', desc:'A private, encrypted space for your photos, videos, and files — organized into calm collections, away from the noise of your day.', cta:'Explore Haven' },
         browser:{ tag:'Clearer browsing', desc:'A focused browser that gives you clearer control over what you see, faster and calmer browsing, and smarter media and download handling.', cta:'Explore Browser' } },
@@ -764,14 +861,17 @@
         privacy:'Privacy', terms:'Terms', copy:'© 2026 HRLX' }
     },
     ar:{ dir:'rtl',
-      nav:{ products:'المنتجات', features:'عن HRLX', support:'الدعم', cta:'استعرض المنتجات', overview:'نظرة عامة' },
-      hero:{ eyebrow:'HRLX',
+      nav:{ menu:'القائمة', products:'المنتجات', features:'عن HRLX', support:'الدعم', cta:'استعرض المنتجات', overview:'نظرة عامة' },
+      hero:{ eyebrow:'تطبيقات مستقلة',
         tagline:'علامة واحدة. منتجات مركّزة.',
-        desc:'تبني HRLX منتجات مستقلة ومركّزة — من إدارة الاشتراكات، إلى مساحتك الخاصة، إلى تصفح أوضح للويب — ضمن لغة تصميم واحدة.',
+        desc:'تطوّر HRLX تطبيقات مستقلة، لكل منها غرض واضح واهتمام بالتفاصيل.',
         cta1:'استعرض المنتجات', cta2:'تعرّف على HRLX' },
-      products:{ eyebrow:'منتجات HRLX',
-        title:'علامة واحدة. ثلاثة منتجات مركّزة.',
-        desc:'كل منتج من HRLX مبني لهدف واحد بوضوح، ضمن نفس لغة التصميم والجودة.',
+      products:{ eyebrow:'تطبيقات HRLX',
+        title:'استكشف تطبيقاتنا',
+        desc:'تطبيقات مستقلة، لكل منها غرض واضح في يومك.',
+        details:'التفاصيل',
+        app0:{"tag":"تنظيم الصور","desc":"راجع الصور المتشابهة والفيديوهات ونظّم مكتبتك، مع بقاء قرار الحذف بيدك."},
+        app1:{"tag":"تحويل الوسائط","desc":"حوّل الصور والفيديوهات واستخرج الصوت من الفيديو، واحفظ نتائجك أو شاركها."},
         subs:{ tag:'لإدارة الأعمال', desc:'إدارة المشتركين والاشتراكات والتجديدات والمدفوعات من مساحة عمل واحدة واضحة.', cta:'استكشف Subscriptions' },
         haven:{ tag:'خاص ومشفّر', desc:'مساحة خاصة ومشفّرة لصورك وفيديوهاتك وملفاتك، منظّمة ضمن مجموعات هادئة بعيدًا عن يومك المزدحم.', cta:'استكشف Haven' },
         browser:{ tag:'تصفح أوضح', desc:'متصفح مركّز يمنحك تحكمًا أوضح في ما تراه، وتصفحًا أسرع وأهدأ، وتعاملًا أذكى مع الوسائط والتنزيلات.', cta:'استكشف Browser' } },
@@ -789,14 +889,17 @@
     }
   };
 
-  let lang = localStorage.getItem('hrlx-lang') || 'ar';
+  let lang = 'ar';
+  try { const stored = localStorage.getItem('hrlx-lang'); if(stored==='ar'||stored==='en') lang=stored; } catch(_) {}
+  function saveLang(){try{localStorage.setItem('hrlx-lang',lang);}catch(_){}}
   const root = document.documentElement;
 
   /* product bar only exists when there is more than one product to switch between */
   function renderProductBar(){
     const barWrap = document.getElementById('navProduct');
     const bar = document.getElementById('productBar');
-    if(PRODUCTS.length < 2){ barWrap.classList.remove('visible'); return; }
+    const publicProducts = PRODUCTS.filter(p=>p.published);
+    if(publicProducts.length < 2){ barWrap.classList.remove('visible'); bar.replaceChildren(); return; }
     barWrap.classList.add('visible');
     bar.innerHTML = '';
     const overview = document.createElement('a');
@@ -804,7 +907,7 @@
     overview.className = 'pb-item active';
     overview.textContent = CONTENT[lang].nav.overview;
     bar.appendChild(overview);
-    PRODUCTS.forEach(p=>{
+    publicProducts.forEach(p=>{
       const a = document.createElement('a');
       a.href = p.path;
       a.className = 'pb-item';
@@ -813,28 +916,58 @@
     });
   }
 
+  function syncProductVisibility(){
+    const published = new Set(PRODUCTS.filter(p=>p.published).map(p=>p.id));
+    document.querySelectorAll('[data-product]').forEach(el=>{ el.hidden = !published.has(el.dataset.product); });
+    document.querySelectorAll('[data-product-nav], #products, #footerProducts').forEach(el=>{ el.hidden = published.size === 0; });
+    document.getElementById('legacyProductList').hidden = !document.querySelector('#legacyProductList [data-product]:not([hidden])');
+    document.querySelector('.published-grid').hidden = !document.querySelector('.published-grid [data-product]:not([hidden])');
+    document.querySelectorAll('.product-row:not([hidden]) .pr-index').forEach((el,i)=>{el.textContent=String(i+1).padStart(2,'0');});
+  }
+  syncProductVisibility();
   function applyLang(){
     const data = CONTENT[lang];
     root.setAttribute('lang', lang);
     root.setAttribute('dir', data.dir);
     document.getElementById('btnAr').classList.toggle('active', lang==='ar');
     document.getElementById('btnEn').classList.toggle('active', lang==='en');
+    document.getElementById('btnAr').setAttribute('aria-pressed',String(lang==='ar'));
+    document.getElementById('btnEn').setAttribute('aria-pressed',String(lang==='en'));
+    document.getElementById('hamburgerBtn').setAttribute('aria-label',lang==='ar'?'القائمة':'Menu');
+    document.getElementById('mobileMenuClose').setAttribute('aria-label',lang==='ar'?'إغلاق القائمة':'Close menu');
     document.querySelectorAll('[data-i18n]').forEach(el=>{
       let v = data;
       el.getAttribute('data-i18n').split('.').forEach(k=> v = v && v[k]);
       if(typeof v === 'string') el.textContent = v;
     });
     renderProductBar();
+    document.querySelectorAll('a[href]').forEach(a=>{
+      const m=a.getAttribute('href').match(/^\/(photo-care|media-converter)\/(?:en\/)?$/);
+      if(m)a.setAttribute('href','/'+m[1]+'/'+(lang==='en'?'en/':''));
+    });
   }
 
-  document.getElementById('btnAr').addEventListener('click', ()=>{ lang='ar'; localStorage.setItem('hrlx-lang', lang); applyLang(); });
-  document.getElementById('btnEn').addEventListener('click', ()=>{ lang='en'; localStorage.setItem('hrlx-lang', lang); applyLang(); });
+  document.getElementById('btnAr').addEventListener('click', ()=>{ lang='ar'; saveLang(); applyLang(); });
+  document.getElementById('btnEn').addEventListener('click', ()=>{ lang='en'; saveLang(); applyLang(); });
   applyLang();
 
   const mm = document.getElementById('mobileMenu');
-  document.getElementById('hamburgerBtn').addEventListener('click', ()=>{ mm.classList.add('open'); document.getElementById('hamburgerBtn').setAttribute('aria-expanded','true'); });
-  document.getElementById('mobileMenuClose').addEventListener('click', ()=>{ mm.classList.remove('open'); document.getElementById('hamburgerBtn').setAttribute('aria-expanded','false'); });
-  mm.querySelectorAll('a').forEach(a=> a.addEventListener('click', ()=>{ mm.classList.remove('open'); document.getElementById('hamburgerBtn').setAttribute('aria-expanded','false'); }));
+  const menuButton = document.getElementById('hamburgerBtn');
+  const menuClose = document.getElementById('mobileMenuClose');
+  function setMenu(open, restoreFocus=true){
+    mm.inert = !open;
+    mm.setAttribute('aria-hidden', String(!open));
+    mm.classList.toggle('open',open);
+    menuButton.setAttribute('aria-expanded',String(open));
+    if(open) menuClose.focus();
+    else if(restoreFocus) menuButton.focus();
+  }
+  menuButton.addEventListener('click',()=>setMenu(!mm.classList.contains('open')));
+  menuClose.addEventListener('click',()=>setMenu(false));
+  mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false,false)));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mm.classList.contains('open'))setMenu(false);});
+  document.addEventListener('pointerdown',e=>{if(mm.classList.contains('open')&&!mm.contains(e.target)&&!menuButton.contains(e.target))setMenu(false,false);});
+  window.matchMedia('(min-width:900px)').addEventListener('change',e=>{if(e.matches)setMenu(false,false);});
 
   /* ============ MASTER HRLX COLOR ENGINE ============
      ONE source of truth: currentColorIndex, nextColorIndex, transitionProgress.
@@ -845,28 +978,49 @@
     { img:'assets/images/brand/hrlx-blue.png', rgb:[91,124,250] },
     { img:'assets/images/brand/hrlx-cyan.png', rgb:[77,191,250] },
     { img:'assets/images/brand/hrlx-green.png', rgb:[77,184,127] },
-    { img:'assets/images/brand/hrlx-pink.png', rgb:[250,77,216] },
-    { img:'assets/images/brand/hrlx-red.png', rgb:[250,77,77] },
+    { img:'assets/images/brand/hrlx-gold.png', rgb:[232,199,125] },
     { img:'assets/images/brand/hrlx-orange.png', rgb:[250,139,77] },
-    { img:'assets/images/brand/hrlx-gold.png', rgb:[232,199,125] }
+    { img:'assets/images/brand/hrlx-red.png', rgb:[250,77,77] },
+    { img:'assets/images/brand/hrlx-pink.png', rgb:[250,77,216] }
   ];
 
   HRLX_COLORS.forEach(c=>{ const img = new Image(); img.src = c.img; });
-
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function interpolateRGB(rgb1, rgb2, progress){
-    return [
-      Math.round(rgb1[0] + (rgb2[0] - rgb1[0]) * progress),
-      Math.round(rgb1[1] + (rgb2[1] - rgb1[1]) * progress),
-      Math.round(rgb1[2] + (rgb2[2] - rgb1[2]) * progress)
-    ];
+  function rgbToHSL(rgb){
+    const [r,g,b]=rgb.map(x=>x/255);
+    const hi=Math.max(r,g,b),lo=Math.min(r,g,b),d=hi-lo,l=(hi+lo)/2;
+    if(!d)return [0,0,l];
+    const sat=d/(1-Math.abs(2*l-1));
+    const h=hi===r?(g-b)/d:hi===g?(b-r)/d+2:(r-g)/d+4;
+    return [((h*60)%360+360)%360,sat,l];
+  }
+  function hslToRGB([h,s,l]){
+    const a=s*Math.min(l,1-l);
+    function channel(n){const k=(n+h/30)%12;return Math.round(255*(l-a*Math.max(-1,Math.min(k-3,9-k,1))));}
+    return [channel(0),channel(8),channel(4)];
+  }
+  HRLX_COLORS.forEach(c=>{c.hsl=rgbToHSL(c.rgb);});
+  function interpolateColor(current,next,t){
+    if(t<=0)return current.rgb;
+    if(t>=1)return next.rgb;
+    const [h1,s1,l1]=current.hsl,[h2,s2,l2]=next.hsl;
+    const delta=((h2-h1+540)%360)-180;
+    return hslToRGB([((h1+delta*t)%360+360)%360,s1+(s2-s1)*t,l1+(l2-l1)*t]);
   }
 
-  const HRLX_CYCLE_MS = 8500; /* duration of one color-to-color transition */
-  let hrlxCurrentIndex = 0;
-  let hrlxNextIndex = 1;
-  let hrlxProgress = 0;
+  const HRLX_HOLD_MS=2400;
+  const HRLX_TRANSITION_MS=1200;
+  const HRLX_CYCLE_MS=HRLX_HOLD_MS+HRLX_TRANSITION_MS;
+  function colorProgress(ms){
+    const t=Math.max(0,Math.min(1,(ms-HRLX_HOLD_MS)/HRLX_TRANSITION_MS));
+    return t*t*(3-2*t);
+  }
+  let hrlxCurrentIndex=0;
+  let hrlxNextIndex=1;
+  let hrlxProgress=0;
+  let renderedIndex=-1;
+  let renderedProgress=-1;
 
   const hrlxAmbientBlobs = document.querySelectorAll('.ambient-blob');
   const hrlxBrandIcons = document.querySelectorAll('.brand-icon');
@@ -877,15 +1031,9 @@
   function renderHRLXFrame(){
     const current = HRLX_COLORS[hrlxCurrentIndex];
     const next = HRLX_COLORS[hrlxNextIndex];
-    const [r,g,b] = interpolateRGB(current.rgb, next.rgb, hrlxProgress);
+    const [r,g,b] = interpolateColor(current, next, hrlxProgress);
 
-    /* Persistent blobs: only the color changes, position/animation untouched */
-    const blobColor = `rgba(${r},${g},${b},.18)`;
-    hrlxAmbientBlobs.forEach(blob=>{
-      const bgImage = blob.getAttribute('style').match(/background-image:[^;]+/)[0];
-      const updated = bgImage.replace(/rgba\([^)]+\)/g, blobColor);
-      blob.style.backgroundImage = updated.replace('background-image:', '');
-    });
+    /* Gradient colors inherit the master CSS variable; no per-blob style rewriting. */
 
     if(hrlxBadgeDot) hrlxBadgeDot.style.backgroundColor = `rgb(${r},${g},${b})`;
 
@@ -893,13 +1041,13 @@
     hrlxRoot.style.setProperty('--hrlx-accent-rgb', `${r},${g},${b}`);
     hrlxRoot.style.setProperty('--hrlx-accent-color', `rgb(${r},${g},${b})`);
 
-    /* Icon crossfade: current/next PNG opacity from the exact same progress value */
+    /* Overlay crossfade: preserve full base opacity and avoid dimming the logo. */
     hrlxBrandIcons.forEach(wrap=>{
       const imgA = wrap.querySelector('.icon-a');
       const imgB = wrap.querySelector('.icon-b');
       if(imgA.dataset.idx !== String(hrlxCurrentIndex)){ imgA.src = current.img; imgA.dataset.idx = hrlxCurrentIndex; }
       if(imgB.dataset.idx !== String(hrlxNextIndex)){ imgB.src = next.img; imgB.dataset.idx = hrlxNextIndex; }
-      imgA.style.opacity = 1 - hrlxProgress;
+      imgA.style.opacity = 1; // maintain a fully opaque base during the overlay transition
       imgB.style.opacity = hrlxProgress;
     });
   }
@@ -913,10 +1061,12 @@
 
     hrlxCurrentIndex = cycleCount % HRLX_COLORS.length;
     hrlxNextIndex = (hrlxCurrentIndex + 1) % HRLX_COLORS.length;
-    /* continuous eased progress 0→1, no hold+cut */
-    hrlxProgress = (1 - Math.cos(Math.PI * cyclePos / HRLX_CYCLE_MS)) / 2;
-
-    renderHRLXFrame();
+    hrlxProgress = colorProgress(cyclePos);
+    if(renderedIndex!==hrlxCurrentIndex || renderedProgress!==hrlxProgress){
+      renderHRLXFrame();
+      renderedIndex=hrlxCurrentIndex;
+      renderedProgress=hrlxProgress;
+    }
     requestAnimationFrame(hrlxMasterTick);
   }
 
@@ -939,10 +1089,13 @@
     });
   }
 
+  if('IntersectionObserver' in window && !prefersReducedMotion){
   const io = new IntersectionObserver(entries=>{
     entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { threshold:.14 });
   document.querySelectorAll('.reveal').forEach(el=> io.observe(el));
+  root.classList.add('motion-ready');
+  }
 })();
 </script>
 </body>

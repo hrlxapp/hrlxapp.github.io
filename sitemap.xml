@@ -4,15 +4,6 @@
     <loc>https://hrlxapp.github.io/</loc>
   </url>
   <url>
-    <loc>https://hrlxapp.github.io/subscriptions/</loc>
-  </url>
-  <url>
-    <loc>https://hrlxapp.github.io/haven/</loc>
-  </url>
-  <url>
-    <loc>https://hrlxapp.github.io/browser/</loc>
-  </url>
-  <url>
     <loc>https://hrlxapp.github.io/support/</loc>
   </url>
   <url>
@@ -21,4 +12,8 @@
   <url>
     <loc>https://hrlxapp.github.io/terms/</loc>
   </url>
+  <url><loc>https://hrlxapp.github.io/photo-care/</loc></url>
+  <url><loc>https://hrlxapp.github.io/media-converter/</loc></url>
+  <url><loc>https://hrlxapp.github.io/photo-care/en/</loc></url>
+  <url><loc>https://hrlxapp.github.io/media-converter/en/</loc></url>
 </urlset>
