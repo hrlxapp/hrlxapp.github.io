@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0A0B0D">
   <title>Support — HRLX</title>
-  <meta name="description" content="تواصل مع فريق دعم HRLX للمساعدة والأسئلة الشائعة حول منتجات Subscriptions وHaven وBrowser.">
+  <meta name="description" content="تواصل مع دعم HRLX للمساعدة والاستفسارات حول التطبيقات.">
   <link rel="canonical" href="https://hrlxapp.github.io/support/">
   <meta property="og:title" content="Support — HRLX">
-  <meta property="og:description" content="تواصل مع فريق دعم HRLX للمساعدة والأسئلة الشائعة حول منتجات Subscriptions وHaven وBrowser.">
+  <meta property="og:description" content="تواصل مع دعم HRLX للمساعدة والاستفسارات حول التطبيقات.">
   <meta property="og:url" content="https://hrlxapp.github.io/support/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Support — HRLX">
-  <meta name="twitter:description" content="تواصل مع فريق دعم HRLX للمساعدة والأسئلة الشائعة حول منتجات Subscriptions وHaven وBrowser.">
+  <meta name="twitter:description" content="تواصل مع دعم HRLX للمساعدة والاستفسارات حول التطبيقات.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -40,18 +40,38 @@
       display:inline-flex;margin-top:28px;padding:12px 18px;border-radius:999px;
       border:1px solid rgba(255,255,255,.12);color:#F2F2F0;text-decoration:none;
     }
+    .back{font:inherit;cursor:pointer;background:transparent;min-height:44px;align-items:center}
+    .email{background:#F2F2F0;color:#0A0B0D;margin-inline-end:10px;max-width:100%;overflow-wrap:anywhere}
+    :focus-visible{outline:2px solid #E8C77D;outline-offset:4px}
+    @media(max-width:600px){.wrap{padding:16px 0 48px}.card{margin-top:32px;padding:24px}h1{font-size:32px}}
   </style>
 </head>
 <body>
   <div class="wrap">
     <div class="top">
       <a class="brand" href="../">HRLX</a>
+      <button id="switchLang" class="back" type="button" style="margin:0" aria-label="English">EN</button>
     </div>
     <main class="card">
       <h1>دعم HRLX</h1>
-      <p>هذه الصفحة مخصّصة للدعم والمساعدة والأسئلة الشائعة ووسائل التواصل المتعلقة بمنتجات HRLX.</p>
-      <a class="back" href="../">العودة إلى HRLX</a>
+      <p id="intro">تحتاج مساعدة في أحد تطبيقات HRLX؟ راسلنا، واذكر اسم التطبيق وإصداره ووصف المشكلة.</p>
+      <a class="back email" href="mailto:hrlxapp@icloud.com" dir="ltr">hrlxapp@icloud.com</a>
+      <a class="back" id="backHome" href="../">العودة إلى HRLX</a>
     </main>
   </div>
+<script>
+(function(){
+ let lang='ar';try{if(localStorage.getItem('hrlx-lang')==='en')lang='en';}catch(_){}
+ const b=document.getElementById('switchLang');
+ function apply(){
+ const ar=lang==='ar';document.documentElement.lang=lang;document.documentElement.dir=ar?'rtl':'ltr';
+ document.querySelector('h1').textContent=ar?'دعم HRLX':'HRLX Support';
+ document.getElementById('intro').textContent=ar?'تحتاج مساعدة في أحد تطبيقات HRLX؟ راسلنا، واذكر اسم التطبيق وإصداره ووصف المشكلة.':'Need help with an HRLX app? Email us with the app name, version, and a description of the issue.';
+ document.getElementById('backHome').textContent=ar?'العودة إلى HRLX':'Back to HRLX';
+ b.textContent=ar?'EN':'AR';b.setAttribute('aria-label',ar?'English':'العربية');
+ }
+ b.addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';try{localStorage.setItem('hrlx-lang',lang);}catch(_){}apply();});apply();
+})();
+</script>
 </body>
 </html>
