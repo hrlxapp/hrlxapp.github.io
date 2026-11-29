@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HRLX — One brand. Focused products.</title>
+<meta name="description" content="HRLX builds focused, independent apps with one shared design language.">
+<link rel="canonical" href="https://hrlxapp.github.io/preview/launch-preparation/">
+<meta property="og:title" content="HRLX — One brand. Focused products.">
+<meta property="og:description" content="Independent HRLX apps, one shared design language.">
+<meta property="og:url" content="https://hrlxapp.github.io/preview/launch-preparation/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="HRLX — One brand. Focused products.">
+<meta name="twitter:description" content="Independent HRLX apps, one shared design language.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0A0B0D;
+    --bg-2:#0D0E11;
+    --surface:#131418;
+    --surface-2:#17181D;
+    --border:rgba(255,255,255,.08);
+    --border-strong:rgba(255,255,255,.14);
+    --text:#F2F2F0;
+    --text-2:#9A9B9F;
+    --text-3:#6B6C70;
+    --brand:#E8C77D;
+    --brand-soft:rgba(232,199,125,.14);
+    /* product accent — set per product, keeps brand chrome neutral */
+    --p-accent:#8B7CFA;
+    --p-soft:rgba(139,124,250,.14);
+    --p-glow:rgba(139,124,250,.35);
+    /* shared HRLX master accent — live-updated per frame by the color engine */
+    --hrlx-accent-rgb:139,124,250;
+    --hrlx-accent-color:rgb(139,124,250);
+    --radius-lg:28px;
+    --radius-md:16px;
+    --ease:cubic-bezier(.22,.8,.28,1);
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter','Tajawal',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  [dir="rtl"] body{ font-family:'Tajawal','Inter',sans-serif; }
+  .disp{ font-family:'Space Grotesk','Tajawal',sans-serif; }
+  [dir="rtl"] .disp{ font-family:'Tajawal',sans-serif; }
+  img,svg{ display:block; max-width:100%; }
+  a{ color:inherit; text-decoration:none; }
+  button{ font-family:inherit; cursor:pointer; }
+  ::selection{ background:var(--brand); color:#0A0B0D; }
+
+  .wrap{ max-width:1160px; margin:0 auto; padding-inline:28px; }
+  @media (max-width:640px){ .wrap{ padding-inline:20px; } }
+
+  /* ============ GLOBAL NAVBAR ============ */
+  .nav-global{
+    position:sticky; top:0; z-index:100;
+    background:rgba(10,11,13,.72);
+    backdrop-filter:blur(18px) saturate(140%);
+    -webkit-backdrop-filter:blur(18px) saturate(140%);
+    border-bottom:1px solid var(--border);
+  }
+  .nav-global-inner{ display:flex; align-items:center; justify-content:space-between; height:72px; }
+  .brand-mark{
+    display:flex; align-items:center; gap:8px;
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700; font-size:20px; letter-spacing:-.01em;
+  }
+  [dir="rtl"] .brand-mark{ font-family:'Tajawal',sans-serif; }
+  .brand-mark .dot{
+    width:9px; height:9px; border-radius:3px;
+    background:var(--brand);
+    box-shadow:0 0 12px rgba(232,199,125,.55);
+  }
+  .brand-icon{
+    position:relative; width:28px; height:28px; flex-shrink:0; display:inline-block;
+  }
+  .brand-icon img{
+    position:absolute; inset:0; width:100%; height:100%;
+    display:block; object-fit:contain;
+  }
+  .footer-brand .brand-icon{ width:24px; height:24px; opacity:.9; }
+  .nav-links{ display:flex; align-items:center; gap:34px; }
+  .nav-links a{ font-size:14.5px; font-weight:500; color:var(--text-2); transition:color .2s ease; }
+  .nav-links a:hover{ color:var(--text); }
+  .nav-right{ display:flex; align-items:center; gap:16px; }
+
+  .lang-switch{
+    display:flex; align-items:center; gap:2px;
+    background:var(--surface); border:1px solid var(--border);
+    border-radius:100px; padding:3px;
+  }
+  .lang-switch button{
+    border:none; background:none; color:var(--text-3);
+    font-size:12.5px; font-weight:600; padding:6px 12px;
+    border-radius:100px; transition:all .2s ease;
+  }
+  .lang-switch button.active{ background:#22242A; color:var(--text); }
+
+  .btn-nav-cta{
+    display:none;
+    background:var(--text); color:#0A0B0D;
+    font-size:13.5px; font-weight:700;
+    padding:10px 18px; border-radius:100px; border:none;
+    transition:background .2s ease;
+  }
+  .btn-nav-cta:hover{ background:var(--brand); }
+  @media (min-width:900px){ .btn-nav-cta{ display:inline-flex; } }
+
+  .hamburger{ display:flex; flex-direction:column; gap:5px; background:none; border:none; padding:8px; }
+  .hamburger span{ width:20px; height:1.5px; background:var(--text); border-radius:2px; }
+  @media (min-width:900px){ .hamburger{ display:none; } }
+  @media (max-width:899px){ .nav-links{ display:none; } }
+
+  .mobile-menu{
+    position:fixed; inset:0; z-index:200;
+    background:rgba(8,9,11,.98);
+    backdrop-filter:blur(20px);
+    display:flex; flex-direction:column; padding:24px 28px;
+    opacity:0; pointer-events:none; transform:translateY(-8px);
+    transition:opacity .28s var(--ease), transform .28s var(--ease);
+  }
+  .mobile-menu.open{ opacity:1; pointer-events:auto; transform:translateY(0); }
+  .mobile-menu-head{ display:flex; align-items:center; justify-content:space-between; height:48px; margin-bottom:22px; }
+  .mobile-menu-close{ background:none; border:none; color:var(--text); font-size:28px; line-height:1; padding:6px; }
+  .mobile-menu a{
+    font-size:26px; font-weight:600; padding:18px 0;
+    border-bottom:1px solid var(--border);
+    font-family:'Space Grotesk',sans-serif;
+  }
+  [dir="rtl"] .mobile-menu a{ font-family:'Tajawal',sans-serif; }
+
+  /* ============ PRODUCT BAR (architecturally ready — renders only with 2+ products) ============ */
+  .nav-product{
+    position:sticky; top:72px; z-index:90;
+    background:rgba(13,14,17,.85);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--border);
+    display:none;
+  }
+  .nav-product.visible{ display:block; }
+  .product-bar-inner{ display:flex; align-items:center; gap:6px; height:52px; overflow-x:auto; scrollbar-width:none; }
+  .product-bar-inner::-webkit-scrollbar{ display:none; }
+  .pb-item{
+    flex-shrink:0; display:flex; align-items:center; gap:7px;
+    font-size:13.5px; font-weight:500; color:var(--text-2);
+    padding:8px 14px; border-radius:100px; white-space:nowrap;
+    transition:all .22s var(--ease);
+  }
+  .pb-item:hover{ color:var(--text); }
+  .pb-item.active{ color:var(--text); background:var(--surface-2); border:1px solid var(--border-strong); }
+
+  /* ============ HERO ============ */
+  .hero{ position:relative; padding:104px 0 84px; overflow:hidden; }
+  .hero::before{
+    content:'';
+    position:absolute; inset:0; pointer-events:none;
+    background:
+      radial-gradient(ellipse 820px 480px at 50% -8%, rgba(232,199,125,.09), transparent 62%),
+      radial-gradient(ellipse 620px 420px at 82% 40%, rgba(139,124,250,.05), transparent 62%);
+  }
+  .hero-inner{ position:relative; text-align:center; }
+  .hero-eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:12.5px; font-weight:600; color:var(--text-2); letter-spacing:.05em;
+    padding:7px 16px; border-radius:100px;
+    border:1px solid var(--border); background:var(--surface);
+    margin-bottom:30px;
+  }
+  .hero-eyebrow .d{ width:6px; height:6px; border-radius:50%; background:var(--brand); }
+  .hero h1{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:clamp(60px,10vw,120px);
+    font-weight:700; letter-spacing:-.035em; line-height:.92;
+    margin:0 0 22px;
+    background:linear-gradient(180deg,#fff,#c4c5c9 150%);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  [dir="rtl"] .hero h1{ font-family:'Tajawal',sans-serif; font-weight:800; letter-spacing:-.025em; }
+  .hero .tagline{
+    font-size:clamp(21px,3.2vw,30px); font-weight:600; color:var(--text);
+    margin:0 auto 20px; max-width:620px; letter-spacing:-.015em; line-height:1.3;
+  }
+  [dir="rtl"] .hero .tagline{ line-height:1.4; }
+  .hero .desc{
+    font-size:16px; line-height:1.75; color:var(--text-2);
+    max-width:540px; margin:0 auto 42px;
+  }
+  [dir="rtl"] .hero .desc{ line-height:1.8; }
+  .hero-actions{ display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap; }
+  .btn-primary{
+    background:var(--text); color:#0A0B0D;
+    font-size:14.5px; font-weight:700;
+    padding:15px 28px; border-radius:100px; border:none;
+    transition:background .2s ease, transform .15s ease;
+  }
+  .btn-primary:hover{ background:var(--brand); transform:translateY(-1px); }
+  .btn-secondary{
+    background:transparent; color:var(--text);
+    font-size:14.5px; font-weight:600;
+    padding:14px 26px; border-radius:100px;
+    border:1px solid var(--border-strong);
+    transition:background .2s ease, border-color .2s ease;
+  }
+  .btn-secondary:hover{ background:var(--surface-2); border-color:var(--text-3); }
+
+  /* brand strip under hero */
+  .brand-strip{
+    margin-top:96px; padding-top:34px;
+    border-top:1px solid var(--border);
+    display:grid; grid-template-columns:repeat(3,1fr); gap:32px;
+    text-align:start;
+  }
+  @media (max-width:720px){ .brand-strip{ grid-template-columns:1fr; gap:26px; margin-top:64px; } }
+  .strip-item .k{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:11.5px; font-weight:700; letter-spacing:.12em; text-transform:uppercase;
+    color:var(--brand); margin-bottom:10px;
+  }
+  .strip-item p{ font-size:14.5px; line-height:1.65; color:var(--text-2); margin:0; }
+
+  /* ============ SECTIONS ============ */
+  .section{ padding:85px 0; }
+  #products, #about{ scroll-margin-top:132px; }
+  .section-head{ max-width:640px; margin:0 auto 50px; text-align:center; }
+  .section-eyebrow{
+    font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase;
+    color:var(--brand); margin-bottom:14px;
+  }
+  .section-head h2{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:clamp(32px,4.6vw,46px); font-weight:700; letter-spacing:-.025em;
+    margin:0 0 14px; line-height:1.15;
+  }
+  [dir="rtl"] .section-head h2{ font-family:'Tajawal',sans-serif; font-weight:700; letter-spacing:-.015em; line-height:1.25; }
+  .section-head p{ font-size:16px; color:var(--text-2); line-height:1.7; margin:0; }
+  [dir="rtl"] .section-head p{ line-height:1.75; }
+
+  .reveal{ opacity:0; transform:translateY(26px); transition:opacity .75s var(--ease), transform .75s var(--ease); }
+  .reveal.in{ opacity:1; transform:translateY(0); }
+
+  /* ============ FEATURED PRODUCT ============ */
+  .featured{ background:var(--bg-2); border-top:1px solid var(--border); border-bottom:1px solid var(--border); position:relative; overflow:hidden; }
+  .featured::before{
+    content:''; position:absolute; inset:0; pointer-events:none;
+    background:radial-gradient(ellipse 700px 460px at 78% 30%, var(--p-glow), transparent 62%);
+    opacity:.35;
+  }
+  .featured-inner{ position:relative; }
+
+  .product-list{ margin-top:8px; }
+  .product-row{
+    display:grid; grid-template-columns:40px 60px 1fr auto; align-items:center; gap:22px;
+    padding:34px 6px; border-bottom:1px solid var(--border);
+    transition:background .3s ease;
+  }
+  .product-row:first-child{ border-top:1px solid var(--border); }
+  .product-row:hover{ background:var(--row-soft); }
+  .pr-index{
+    font-family:'Space Grotesk',sans-serif; font-size:13px; font-weight:700;
+    color:var(--text-3); letter-spacing:.02em;
+  }
+  .pr-icon{
+    width:56px; height:56px; border-radius:17px; flex-shrink:0;
+    background:var(--row-soft); color:var(--row-accent);
+    display:flex; align-items:center; justify-content:center;
+    transition:transform .3s var(--ease);
+  }
+  .product-row:hover .pr-icon{ transform:scale(1.06); }
+  .pr-icon svg{ width:26px; height:26px; }
+  .pr-body{ min-width:0; }
+  .pr-name-line{ display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:9px; }
+  .pr-name{
+    font-family:'Space Grotesk',sans-serif; font-size:clamp(19px,2.4vw,25px);
+    font-weight:700; letter-spacing:-.01em;
+  }
+  [dir="rtl"] .pr-name{ font-family:'Tajawal',sans-serif; font-weight:700; }
+  .pr-tag{
+    font-size:11.5px; font-weight:700; letter-spacing:.03em;
+    color:var(--row-accent); background:var(--row-soft);
+    padding:5px 12px; border-radius:100px; white-space:nowrap;
+  }
+  .pr-desc{ display:block; font-size:14.5px; line-height:1.7; color:var(--text-2); max-width:560px; }
+  [dir="rtl"] .pr-desc{ line-height:1.8; }
+  .pr-cta{
+    display:flex; align-items:center; gap:8px; font-size:14px; font-weight:700;
+    color:var(--text); white-space:nowrap; padding:10px;
+  }
+  .pr-cta svg{ width:15px; height:15px; color:var(--row-accent); transition:transform .25s ease; }
+  [dir="rtl"] .pr-cta svg{ transform:scaleX(-1); }
+  .product-row:hover .pr-cta svg{ transform:translateX(4px); }
+  [dir="rtl"] .product-row:hover .pr-cta svg{ transform:scaleX(-1) translateX(4px); }
+
+  @media (max-width:760px){
+    .product-row{
+      grid-template-columns:52px 1fr; column-gap:16px; row-gap:12px; padding:26px 4px;
+    }
+    .pr-index{ display:none; }
+    .pr-icon{ grid-column:1; grid-row:1; width:48px; height:48px; }
+    .pr-body{ grid-column:2; grid-row:1; }
+    .pr-cta{ grid-column:1/-1; grid-row:2; padding-inline-start:64px; padding-top:0; }
+  }
+
+  /* ============ USER BENEFITS ============ */
+  .benefits{
+    padding:70px 0 25px;
+  }
+  .benefits-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:16px;
+    max-width:960px; margin:0 auto;
+  }
+  .benefit{
+    background:var(--surface); border:1px solid var(--border);
+    border-radius:var(--radius-md); padding:28px 26px;
+    transition:border-color .3s ease, transform .3s ease;
+    display:flex; flex-direction:column; min-height:220px;
+  }
+  .benefit:hover{ border-color:var(--border-strong); transform:translateY(-2px); }
+  .benefit-icon{
+    width:40px; height:40px; border-radius:13px;
+    display:flex; align-items:center; justify-content:center;
+    color:var(--hrlx-accent-color); background:rgba(var(--hrlx-accent-rgb),.14);
+    margin-bottom:18px; flex-shrink:0;
+  }
+  .benefit-icon svg{ width:21px; height:21px; }
+  .benefit h3{ font-size:17px; font-weight:700; margin:0 0 9px; letter-spacing:-.01em; line-height:1.35; }
+  .benefit p{ font-size:14px; line-height:1.7; color:var(--text-2); margin:0; flex-grow:1; }
+  [dir="rtl"] .benefit h3{ line-height:1.4; }
+  @media (max-width:760px){ .benefits-grid{ grid-template-columns:1fr; } }
+
+  /* ============ CTA ============ */
+  .cta-final{ text-align:center; padding:100px 0; position:relative; overflow:hidden; }
+  .cta-final h2{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:clamp(30px,4.6vw,48px); font-weight:700; letter-spacing:-.025em;
+    margin:0 0 16px; position:relative;
+  }
+  [dir="rtl"] .cta-final h2{ font-family:'Tajawal',sans-serif; font-weight:700; letter-spacing:-.015em; line-height:1.2; }
+  .cta-final p{ font-size:16px; color:var(--text-2); margin:0 0 36px; position:relative; }
+  [dir="rtl"] .cta-final p{ line-height:1.75; }
+  .cta-final .hero-actions{ position:relative; }
+  .cta-final > .wrap{ position:relative; z-index:1; }
+
+  /* ============ FOOTER ============ */
+  footer{ border-top:1px solid var(--border); padding:70px 0 34px; }
+  .footer-top{
+    display:flex; align-items:flex-start; justify-content:space-between;
+    gap:36px; margin-bottom:44px; flex-wrap:wrap;
+  }
+  .footer-brand .brand-mark{ margin-bottom:12px; }
+  .footer-brand p{ font-size:13.5px; color:var(--text-3); line-height:1.7; max-width:310px; margin:0; }
+  .footer-links{
+    display:flex; align-items:center; gap:22px; flex-wrap:wrap;
+  }
+  .footer-links a{
+    font-size:14px; color:var(--text-2); padding:7px 0;
+    transition:color .2s ease;
+  }
+  .footer-links a:hover{ color:var(--text); }
+  .footer-groups{ display:flex; gap:56px; flex-wrap:wrap; }
+  .footer-col{ display:flex; flex-direction:column; gap:12px; min-width:130px; }
+  .footer-col-label{ font-size:11.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--text-3); }
+  [dir="rtl"] .footer-col-label{ letter-spacing:0; }
+  .footer-col a{ font-size:14px; color:var(--text-2); transition:color .2s ease; }
+  .footer-col a:hover{ color:var(--text); }
+  .footer-bottom{
+    display:flex; align-items:center; justify-content:space-between;
+    padding-top:26px; border-top:1px solid var(--border);
+    font-size:12.5px; color:var(--text-3); flex-wrap:wrap; gap:12px;
+  }
+  .footer-bottom .copyright{ display:inline-block; }
+  .footer-bottom .fb-links{ display:flex; gap:20px; }
+
+  /* ============ LIQUID GLASS AMBIENT BACKGROUNDS ============ */
+  @keyframes drift-1{
+    0%{ background-position:0% 0%; }
+    25%{ background-position:40% 30%; }
+    50%{ background-position:30% 60%; }
+    75%{ background-position:-20% 40%; }
+    100%{ background-position:0% 0%; }
+  }
+  @keyframes drift-2{
+    0%{ background-position:100% 100%; }
+    25%{ background-position:50% 70%; }
+    50%{ background-position:60% 20%; }
+    75%{ background-position:110% 50%; }
+    100%{ background-position:100% 100%; }
+  }
+  @keyframes drift-3{
+    0%{ background-position:50% 50%; }
+    25%{ background-position:20% 80%; }
+    50%{ background-position:80% 40%; }
+    75%{ background-position:30% 10%; }
+    100%{ background-position:50% 50%; }
+  }
+
+  /* Persistent ambient blob elements for continuous spatial motion + color interpolation */
+  .ambient-blob{
+    position:absolute; inset:0; pointer-events:none; z-index:0;
+    background-size:200% 200%;
+    will-change:background-color;
+  }
+
+  .hero, .featured, .benefits, .cta-final{ position:relative; }
+  .hero-inner, .featured-inner, .benefits > .wrap, .cta-final > .wrap{ position:relative; z-index:1; }
+
+  /* Hero section blobs */
+  .hero .ambient-blob:nth-child(1){
+    animation:drift-1 23s ease-in-out infinite;
+  }
+  .hero .ambient-blob:nth-child(2){
+    animation:drift-2 31s ease-in-out infinite;
+  }
+
+  /* Featured section blobs */
+  .featured .ambient-blob:nth-child(1){
+    animation:drift-2 27s ease-in-out infinite;
+  }
+  .featured .ambient-blob:nth-child(2){
+    animation:drift-3 37s ease-in-out infinite;
+  }
+
+  /* Benefits section blobs */
+  .benefits .ambient-blob:nth-child(1){
+    animation:drift-3 29s ease-in-out infinite;
+  }
+  .benefits .ambient-blob:nth-child(2){
+    animation:drift-1 25s ease-in-out infinite;
+  }
+
+  /* CTA section blobs */
+  .cta-final .ambient-blob:nth-child(1){
+    animation:drift-1 26s ease-in-out infinite;
+  }
+  .cta-final .ambient-blob:nth-child(2){
+    animation:drift-3 34s ease-in-out infinite;
+  }
+
+  /* ============ IPHONE PORTRAIT REFINEMENTS ============ */
+  @media (max-width:600px) and (orientation:portrait){
+    .wrap{ padding-inline:18px; }
+
+    .nav-global-inner{ height:62px; }
+    .brand-mark{ gap:7px; font-size:19px; }
+    .brand-icon{ width:26px; height:26px; }
+    .nav-right{ gap:8px; }
+    .lang-switch{ padding:2px; }
+    .lang-switch button{ padding:5px 10px; font-size:12px; }
+    .hamburger{ padding:7px; }
+
+    .hero{ padding:60px 0 46px; }
+    .hero-eyebrow{ margin-bottom:22px; padding:6px 14px; }
+    .hero h1{ font-size:clamp(52px,15vw,64px); margin-bottom:16px; }
+    .hero .tagline{ font-size:clamp(20px,6vw,25px); max-width:340px; margin-bottom:14px; line-height:1.35; }
+    .hero .desc{ font-size:15px; line-height:1.7; max-width:330px; margin-bottom:30px; }
+    [dir="rtl"] .hero .desc{ line-height:1.8; }
+    .hero-actions{ gap:10px; }
+    .btn-primary{ padding:13px 20px; font-size:14px; }
+    .btn-secondary{ padding:12px 19px; font-size:14px; }
+
+    .section{ padding:60px 0; }
+    .featured.section{ padding:44px 0 50px; }
+    .product-row{ padding:22px 2px; gap:12px; }
+    .pr-icon{ width:44px; height:44px; border-radius:14px; }
+    .pr-icon svg{ width:22px; height:22px; }
+    .pr-name{ font-size:19px; }
+    .pr-desc{ max-width:none; }
+    .pr-cta{ padding-inline-start:56px; font-size:13.5px; }
+
+    .benefits{ padding:54px 0 18px; }
+    .section-head{ margin-bottom:34px; }
+    .section-head h2{ font-size:clamp(29px,8vw,35px); margin-bottom:11px; }
+    .section-head p{ font-size:15px; line-height:1.65; }
+    [dir="rtl"] .section-head p{ line-height:1.75; }
+    .benefits-grid{ gap:12px; }
+    .benefit{ min-height:0; padding:22px 20px; }
+    .benefit-icon{ margin-bottom:13px; }
+    .benefit h3{ margin-bottom:6px; }
+    .benefit p{ line-height:1.65; }
+
+    .cta-final{ padding:68px 0; }
+    .cta-final h2{ font-size:clamp(29px,8vw,36px); margin-bottom:12px; }
+    .cta-final p{ font-size:15px; line-height:1.65; margin:0 auto 27px; max-width:320px; }
+    [dir="rtl"] .cta-final p{ line-height:1.75; }
+
+    footer{ padding:40px 0 22px; }
+    .footer-top{ gap:22px; margin-bottom:28px; }
+    .footer-brand .brand-mark{ margin-bottom:0; }
+    .footer-links{ gap:8px 18px; }
+    .footer-links a{ padding:4px 0; }
+    .footer-bottom{ padding-top:18px; }
+
+    .ambient-blob{ background-size:148% 148%; }
+    .hero .ambient-blob:nth-child(1), .featured .ambient-blob:nth-child(1), .benefits .ambient-blob:nth-child(1), .cta-final .ambient-blob:nth-child(1){
+      background-size:136% 136%; opacity:.7;
+    }
+    .hero .ambient-blob:nth-child(2), .featured .ambient-blob:nth-child(2), .benefits .ambient-blob:nth-child(2), .cta-final .ambient-blob:nth-child(2){
+      opacity:.56;
+    }
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    html{ scroll-behavior:auto; }
+    .reveal{ transition:none; opacity:1; transform:none; }
+    .ambient-blob{
+      animation:none;
+      background-image:radial-gradient(ellipse 900px 580px, rgba(139,124,250,.12), transparent 68%) !important;
+    }
+  }
+  /* Launch preparation: preserve the existing HRLX visual system. */
+  [hidden]{display:none!important}
+  :focus-visible{outline:2px solid var(--brand);outline-offset:4px}
+  .lang-switch button,.hamburger,.mobile-menu-close{min-width:44px;min-height:44px}
+  .hamburger{justify-content:center;align-items:center}
+  .mobile-menu{inset:82px 18px auto;max-height:calc(100dvh - 100px);overflow:auto;visibility:hidden;padding:18px 22px;border:1px solid var(--border-strong);border-radius:var(--radius-lg);box-shadow:0 18px 60px rgba(0,0,0,.45)}
+  .mobile-menu.open{visibility:visible}
+  .mobile-menu-head{margin-bottom:4px}
+  .mobile-menu a{font-size:20px;padding:14px 0}
+  .mobile-menu-head .brand-mark{border:0;padding:0}
+  .reveal{opacity:1;transform:none}
+  .motion-ready .reveal:not(.in){opacity:0;transform:translateY(26px)}
+  @media(max-width:899px){.nav-product.visible{display:none} #products,#about{scroll-margin-top:88px}}
+  @media(max-width:600px) and (orientation:portrait){.mobile-menu{top:72px}.nav-right{gap:6px}.lang-switch button{padding:5px 8px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ambient-blob{animation:none!important}.reveal,.motion-ready .reveal:not(.in){opacity:1;transform:none;transition:none}.mobile-menu{transition:none}}
+</style>
+</head>
+<body>
+
+<!-- ============ GLOBAL NAVBAR ============ -->
+<header class="nav-global">
+  <div class="wrap nav-global-inner">
+    <a href="#top" class="brand-mark"><span class="brand-icon"><img class="icon-a" src="/assets/images/brand/hrlx-purple.png" alt="HRLX"><img class="icon-b" src="/assets/images/brand/hrlx-blue.png" alt="" style="opacity:0"></span>HRLX</a>
+    <nav class="nav-links">
+      <a href="#products" data-product-nav hidden data-i18n="nav.products">Products</a>
+      <a href="#about" data-i18n="nav.features">About</a>
+      <a href="/preview/launch-preparation/support/" data-i18n="nav.support">Support</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang-switch">
+        <button id="btnAr" class="active">AR</button>
+        <button id="btnEn">EN</button>
+      </div>
+      <a href="#products" data-product-nav hidden class="btn-nav-cta" data-i18n="nav.cta">Explore products</a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" inert aria-hidden="true">
+  <div class="mobile-menu-head">
+    <a href="#top" class="brand-mark"><span class="brand-icon"><img class="icon-a" src="/assets/images/brand/hrlx-purple.png" alt="HRLX"><img class="icon-b" src="/assets/images/brand/hrlx-blue.png" alt="" style="opacity:0"></span>HRLX</a>
+    <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close">&times;</button>
+  </div>
+  <a href="#products" data-product-nav hidden data-i18n="nav.products">Products</a>
+  <a href="#about" data-i18n="nav.features">About</a>
+  <a href="/preview/launch-preparation/support/" data-i18n="nav.support">Support</a>
+</div>
+
+<!-- Product bar: renders automatically once PRODUCTS holds more than one entry -->
+<div class="nav-product" id="navProduct">
+  <div class="wrap product-bar-inner" id="productBar"></div>
+</div>
+
+<main id="top">
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 920px 620px, rgba(139,124,250,.14), transparent 65%),radial-gradient(ellipse 760px 480px, rgba(139,124,250,.14), transparent 70%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 620px 380px, rgba(139,124,250,.14), transparent 72%)"></div>
+    <div class="wrap hero-inner">
+      <span class="hero-eyebrow"><span class="d"></span><span data-i18n="hero.eyebrow">تطبيقات مستقلة</span></span>
+      <h1 class="disp">HRLX</h1>
+      <p class="tagline" data-i18n="hero.tagline">One brand. Focused products.</p>
+      <p class="desc" data-i18n="hero.desc">HRLX builds independent apps, each with a clear purpose and careful attention to detail.</p>
+      <div class="hero-actions">
+        <a href="#products" data-product-nav hidden class="btn-primary" data-i18n="hero.cta1">Explore products</a>
+        <a href="#about" class="btn-secondary" data-i18n="hero.cta2">About HRLX</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCT FAMILY ============ -->
+  <section class="section featured" id="products" hidden>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 880px 560px, rgba(139,124,250,.14), transparent 66%),radial-gradient(ellipse 700px 450px, rgba(139,124,250,.14), transparent 71%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 580px 340px, rgba(139,124,250,.14), transparent 68%)"></div>
+    <div class="wrap featured-inner">
+      <div class="section-head reveal">
+        <div class="section-eyebrow" data-i18n="products.eyebrow">HRLX PRODUCTS</div>
+        <h2 data-i18n="products.title">One brand. Focused products.</h2>
+        <p data-i18n="products.desc">Each HRLX product is built for one purpose, with the same shared design language and care.</p>
+      </div>
+
+      <div class="product-list">
+        <a href="/subscriptions/" data-product="subscriptions" hidden class="product-row reveal" style="--row-accent:#8B7CFA;--row-soft:rgba(139,124,250,.14)">
+          <span class="pr-index">01</span>
+          <span class="pr-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5a4.6 4.6 0 014.6 4.6v2.8a4.6 4.6 0 01-9.2 0V7.1A4.6 4.6 0 0112 2.5z" stroke="currentColor" stroke-width="1.7"/><path d="M5.6 20.5c1.3-4 3.9-6 6.4-6s5.1 2 6.4 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <span class="pr-body">
+            <span class="pr-name-line"><span class="pr-name disp">HRLX Subscriptions</span><span class="pr-tag" data-i18n="products.subs.tag">For business</span></span>
+            <span class="pr-desc" data-i18n="products.subs.desc">Manage subscribers, subscriptions, renewals, and payments from one clear workspace.</span>
+          </span>
+          <span class="pr-cta"><span data-i18n="products.subs.cta">Explore Subscriptions</span><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+
+        <a href="/haven/" data-product="haven" hidden class="product-row reveal" style="--row-accent:#5B8DEF;--row-soft:rgba(91,141,239,.14)">
+          <span class="pr-index">02</span>
+          <span class="pr-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="13" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="13" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.6"/></svg></span>
+          <span class="pr-body">
+            <span class="pr-name-line"><span class="pr-name disp">HRLX Haven</span><span class="pr-tag" data-i18n="products.haven.tag">Private space</span></span>
+            <span class="pr-desc" data-i18n="products.haven.desc">A private, encrypted space for your photos, videos, and files — organized into calm collections, away from the noise of your day.</span>
+          </span>
+          <span class="pr-cta"><span data-i18n="products.haven.cta">Explore Haven</span><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+
+        <a href="/browser/" data-product="browser" hidden class="product-row reveal" style="--row-accent:#34D399;--row-soft:rgba(52,211,153,.14)">
+          <span class="pr-index">03</span>
+          <span class="pr-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M15.2 8.8l-1.6 4.8-4.8 1.6 1.6-4.8 4.8-1.6z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
+          <span class="pr-body">
+            <span class="pr-name-line"><span class="pr-name disp">HRLX Browser</span><span class="pr-tag" data-i18n="products.browser.tag">Clearer browsing</span></span>
+            <span class="pr-desc" data-i18n="products.browser.desc">A focused browser that gives you clearer control over what you see, faster and calmer browsing, and smarter media and download handling.</span>
+          </span>
+          <span class="pr-cta"><span data-i18n="products.browser.cta">Explore Browser</span><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ USER BENEFITS ============ -->
+  <section class="benefits" id="about">
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 900px 580px, rgba(139,124,250,.14), transparent 64%),radial-gradient(ellipse 720px 420px, rgba(139,124,250,.14), transparent 72%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 650px 380px, rgba(139,124,250,.14), transparent 70%)"></div>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-eyebrow" data-i18n="benefits.eyebrow">Why HRLX</div>
+        <h2 data-i18n="benefits.title">One design language. Each product its own purpose.</h2>
+        <p data-i18n="benefits.desc">Whichever product you use, you get the same clarity, speed, and attention to detail.</p>
+      </div>
+
+      <div class="benefits-grid">
+        <div class="benefit reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 12h16M12 4v16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <h3 data-i18n="benefits.t1">One product, one purpose</h3>
+          <p data-i18n="benefits.d1">Every HRLX app is built to do one thing well, instead of everything at once.</p>
+        </div>
+
+        <div class="benefit reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v4l2.5 1.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 data-i18n="benefits.t2">The same design language</h3>
+          <p data-i18n="benefits.d2">A calm interface and refined dark identity carries across every HRLX product, so it always feels like the same family.</p>
+        </div>
+
+        <div class="benefit reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4 4L19 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 data-i18n="benefits.t3">Clear, uncluttered interface</h3>
+          <p data-i18n="benefits.d3">Only the controls you use, only the information you need, nothing more.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta-final" hidden>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 680px 380px, rgba(139,124,250,.14), transparent 64%),radial-gradient(ellipse 540px 300px, rgba(139,124,250,.14), transparent 71%)"></div>
+    <div class="ambient-blob" style="background-image:radial-gradient(ellipse 420px 240px, rgba(139,124,250,.14), transparent 68%)"></div>
+    <div class="wrap">
+      <h2 class="disp reveal" data-i18n="cta.title">Which HRLX product fits you today?</h2>
+      <p class="reveal" data-i18n="cta.desc">Explore Subscriptions to run your business, Haven for a private space of your own, or Browser for clearer browsing.</p>
+      <div class="hero-actions reveal">
+        <a href="/subscriptions/" data-product="subscriptions" hidden class="btn-secondary">HRLX Subscriptions</a>
+        <a href="/haven/" data-product="haven" hidden class="btn-secondary">HRLX Haven</a>
+        <a href="/browser/" data-product="browser" hidden class="btn-secondary">HRLX Browser</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer id="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand-mark"><span class="brand-icon"><img class="icon-a" src="/assets/images/brand/hrlx-purple.png" alt="HRLX"><img class="icon-b" src="/assets/images/brand/hrlx-blue.png" alt="" style="opacity:0"></span>HRLX</div>
+        <p data-i18n="footer.blurb">One brand. Focused products for every part of your day.</p>
+      </div>
+
+      <div class="footer-groups">
+        <div class="footer-col" id="footerProducts" hidden>
+          <span class="footer-col-label" data-i18n="footer.productsLabel">Products</span>
+          <a href="/subscriptions/" data-product="subscriptions" hidden data-i18n="footer.subs">HRLX Subscriptions</a>
+          <a href="/haven/" data-product="haven" hidden data-i18n="footer.haven">HRLX Haven</a>
+          <a href="/browser/" data-product="browser" hidden data-i18n="footer.browser">HRLX Browser</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-label" data-i18n="footer.companyLabel">Company</span>
+          <a href="/preview/launch-preparation/support/" data-i18n="nav.support">Support</a>
+          <a href="/privacy/" data-i18n="footer.privacy">Privacy</a>
+          <a href="/terms/" data-i18n="footer.terms">Terms</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="copyright" dir="ltr" data-i18n="footer.copy">© 2026 HRLX</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* ------------------------------------------------------------------
+     PRODUCT REGISTRY
+     Single source of truth for HRLX products.
+     Keep only products that are actually ready to be shown publicly.
+     Add a second public product here and the product bar appears automatically —
+     no redesign or markup changes needed.
+  ------------------------------------------------------------------ */
+  const PRODUCTS = [
+    {
+      id:'subscriptions',
+      published:false,
+      path:'/subscriptions/',
+      accent:'#8B7CFA',
+      soft:'rgba(139,124,250,.14)',
+      glow:'rgba(139,124,250,.35)',
+      name:{ en:'Subscriptions', ar:'الاشتراكات' }
+    },
+    {
+      id:'haven',
+      published:false,
+      path:'/haven/',
+      accent:'#5B8DEF',
+      soft:'rgba(91,141,239,.14)',
+      glow:'rgba(91,141,239,.35)',
+      name:{ en:'Haven', ar:'Haven' }
+    },
+    {
+      id:'browser',
+      published:false,
+      path:'/browser/',
+      accent:'#34D399',
+      soft:'rgba(52,211,153,.14)',
+      glow:'rgba(52,211,153,.35)',
+      name:{ en:'Browser', ar:'Browser' }
+    }
+  ];
+
+  const CONTENT = {
+    en:{ dir:'ltr',
+      nav:{ products:'Products', features:'About', support:'Support', cta:'Explore products', overview:'Overview' },
+      hero:{ eyebrow:'Independent apps',
+        tagline:'One brand. Focused products.',
+        desc:'HRLX builds independent apps, each with a clear purpose and careful attention to detail.',
+        cta1:'Explore products', cta2:'About HRLX' },
+      products:{ eyebrow:'HRLX PRODUCTS',
+        title:'One brand. Focused products.',
+        desc:'Each HRLX product is built for one purpose, with the same shared design language and care.',
+        subs:{ tag:'For business', desc:'Manage subscribers, subscriptions, renewals, and payments from one clear workspace.', cta:'Explore Subscriptions' },
+        haven:{ tag:'Private space', desc:'A private, encrypted space for your photos, videos, and files — organized into calm collections, away from the noise of your day.', cta:'Explore Haven' },
+        browser:{ tag:'Clearer browsing', desc:'A focused browser that gives you clearer control over what you see, faster and calmer browsing, and smarter media and download handling.', cta:'Explore Browser' } },
+      benefits:{ eyebrow:'Why HRLX',
+        title:'One design language. Each product its own purpose.',
+        desc:'Whichever product you use, you get the same clarity, speed, and attention to detail.',
+        t1:'One product, one purpose', d1:'Every HRLX app is built to do one thing well, instead of everything at once.',
+        t2:'The same design language', d2:'A calm interface and refined dark identity carries across every HRLX product, so it always feels like the same family.',
+        t3:'Clear, uncluttered interface', d3:'Only the controls you use, only the information you need, nothing more.' },
+      cta:{ title:'Which HRLX product fits you today?', desc:'Explore Subscriptions to run your business, Haven for a private space of your own, or Browser for clearer browsing.' },
+      footer:{ blurb:'One brand. Focused products for every part of your day.',
+        productsLabel:'Products', companyLabel:'Company',
+        subs:'HRLX Subscriptions', haven:'HRLX Haven', browser:'HRLX Browser',
+        privacy:'Privacy', terms:'Terms', copy:'© 2026 HRLX' }
+    },
+    ar:{ dir:'rtl',
+      nav:{ products:'المنتجات', features:'عن HRLX', support:'الدعم', cta:'استعرض المنتجات', overview:'نظرة عامة' },
+      hero:{ eyebrow:'تطبيقات مستقلة',
+        tagline:'علامة واحدة. منتجات مركّزة.',
+        desc:'تطوّر HRLX تطبيقات مستقلة، لكل منها غرض واضح واهتمام بالتفاصيل.',
+        cta1:'استعرض المنتجات', cta2:'تعرّف على HRLX' },
+      products:{ eyebrow:'منتجات HRLX',
+        title:'علامة واحدة. منتجات مركّزة.',
+        desc:'كل منتج من HRLX مبني لهدف واحد بوضوح، ضمن نفس لغة التصميم والجودة.',
+        subs:{ tag:'لإدارة الأعمال', desc:'إدارة المشتركين والاشتراكات والتجديدات والمدفوعات من مساحة عمل واحدة واضحة.', cta:'استكشف Subscriptions' },
+        haven:{ tag:'خاص ومشفّر', desc:'مساحة خاصة ومشفّرة لصورك وفيديوهاتك وملفاتك، منظّمة ضمن مجموعات هادئة بعيدًا عن يومك المزدحم.', cta:'استكشف Haven' },
+        browser:{ tag:'تصفح أوضح', desc:'متصفح مركّز يمنحك تحكمًا أوضح في ما تراه، وتصفحًا أسرع وأهدأ، وتعاملًا أذكى مع الوسائط والتنزيلات.', cta:'استكشف Browser' } },
+      benefits:{ eyebrow:'لماذا HRLX',
+        title:'لغة تصميم واحدة، لكل منتج غرضه.',
+        desc:'مهما كان المنتج الذي تستخدمه، تحصل على نفس الوضوح والسرعة والاهتمام بالتفاصيل.',
+        t1:'منتج واحد لكل غرض', d1:'كل تطبيق من HRLX مبني ليقوم بشيء واحد بإتقان، بدل حشر كل شيء في مكان واحد.',
+        t2:'نفس لغة التصميم', d2:'واجهة هادئة وهوية داكنة أنيقة تتكرر عبر كل منتجات HRLX، فتشعر أنك في العائلة نفسها أينما ذهبت.',
+        t3:'واجهة واضحة وغير مزدحمة', d3:'فقط الأزرار التي تستخدمها، فقط المعلومات التي تحتاجها، لا أكثر.' },
+      cta:{ title:'أيّ منتج HRLX يناسبك اليوم؟', desc:'استكشف Subscriptions لإدارة عملك، أو Haven لمساحتك الخاصة، أو Browser لتصفح أوضح.' },
+      footer:{ blurb:'علامة واحدة، منتجات مركّزة لكل جانب من يومك.',
+        productsLabel:'المنتجات', companyLabel:'الشركة',
+        subs:'HRLX Subscriptions', haven:'HRLX Haven', browser:'HRLX Browser',
+        privacy:'الخصوصية', terms:'الشروط', copy:'© 2026 HRLX' }
+    }
+  };
+
+  let lang = 'ar';
+  try { const stored = localStorage.getItem('hrlx-lang'); if(stored==='ar'||stored==='en') lang=stored; } catch(_) {}
+  function saveLang(){try{localStorage.setItem('hrlx-lang',lang);}catch(_){}}
+  const root = document.documentElement;
+
+  /* product bar only exists when there is more than one product to switch between */
+  function renderProductBar(){
+    const barWrap = document.getElementById('navProduct');
+    const bar = document.getElementById('productBar');
+    const publicProducts = PRODUCTS.filter(p=>p.published);
+    if(publicProducts.length < 2){ barWrap.classList.remove('visible'); bar.replaceChildren(); return; }
+    barWrap.classList.add('visible');
+    bar.innerHTML = '';
+    const overview = document.createElement('a');
+    overview.href = '/preview/launch-preparation/';
+    overview.className = 'pb-item active';
+    overview.textContent = CONTENT[lang].nav.overview;
+    bar.appendChild(overview);
+    publicProducts.forEach(p=>{
+      const a = document.createElement('a');
+      a.href = p.path;
+      a.className = 'pb-item';
+      a.textContent = p.name[lang];
+      bar.appendChild(a);
+    });
+  }
+
+  function syncProductVisibility(){
+    const published = new Set(PRODUCTS.filter(p=>p.published).map(p=>p.id));
+    document.querySelectorAll('[data-product]').forEach(el=>{ el.hidden = !published.has(el.dataset.product); });
+    document.querySelectorAll('[data-product-nav], #products, #footerProducts').forEach(el=>{ el.hidden = published.size === 0; });
+    document.querySelectorAll('.product-row:not([hidden]) .pr-index').forEach((el,i)=>{el.textContent=String(i+1).padStart(2,'0');});
+  }
+  syncProductVisibility();
+  function applyLang(){
+    const data = CONTENT[lang];
+    root.setAttribute('lang', lang);
+    root.setAttribute('dir', data.dir);
+    document.getElementById('btnAr').classList.toggle('active', lang==='ar');
+    document.getElementById('btnEn').classList.toggle('active', lang==='en');
+    document.getElementById('btnAr').setAttribute('aria-pressed',String(lang==='ar'));
+    document.getElementById('btnEn').setAttribute('aria-pressed',String(lang==='en'));
+    document.getElementById('hamburgerBtn').setAttribute('aria-label',lang==='ar'?'القائمة':'Menu');
+    document.getElementById('mobileMenuClose').setAttribute('aria-label',lang==='ar'?'إغلاق القائمة':'Close menu');
+    document.querySelectorAll('[data-i18n]').forEach(el=>{
+      let v = data;
+      el.getAttribute('data-i18n').split('.').forEach(k=> v = v && v[k]);
+      if(typeof v === 'string') el.textContent = v;
+    });
+    renderProductBar();
+  }
+
+  document.getElementById('btnAr').addEventListener('click', ()=>{ lang='ar'; saveLang(); applyLang(); });
+  document.getElementById('btnEn').addEventListener('click', ()=>{ lang='en'; saveLang(); applyLang(); });
+  applyLang();
+
+  const mm = document.getElementById('mobileMenu');
+  const menuButton = document.getElementById('hamburgerBtn');
+  const menuClose = document.getElementById('mobileMenuClose');
+  function setMenu(open, restoreFocus=true){
+    mm.inert = !open;
+    mm.setAttribute('aria-hidden', String(!open));
+    mm.classList.toggle('open',open);
+    menuButton.setAttribute('aria-expanded',String(open));
+    if(open) menuClose.focus();
+    else if(restoreFocus) menuButton.focus();
+  }
+  menuButton.addEventListener('click',()=>setMenu(!mm.classList.contains('open')));
+  menuClose.addEventListener('click',()=>setMenu(false));
+  mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false,false)));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mm.classList.contains('open'))setMenu(false);});
+  document.addEventListener('pointerdown',e=>{if(mm.classList.contains('open')&&!mm.contains(e.target)&&!menuButton.contains(e.target))setMenu(false,false);});
+  window.matchMedia('(min-width:900px)').addEventListener('change',e=>{if(e.matches)setMenu(false,false);});
+
+  /* ============ MASTER HRLX COLOR ENGINE ============
+     ONE source of truth: currentColorIndex, nextColorIndex, transitionProgress.
+     Icon crossfade, badge dot, and ambient blobs all read these same values
+     on every animation frame. No independent timers, no discrete color swaps. */
+  const HRLX_COLORS = [
+    { img:'/assets/images/brand/hrlx-purple.png', rgb:[139,124,250] },
+    { img:'/assets/images/brand/hrlx-blue.png', rgb:[91,124,250] },
+    { img:'/assets/images/brand/hrlx-cyan.png', rgb:[77,191,250] },
+    { img:'/assets/images/brand/hrlx-green.png', rgb:[77,184,127] },
+    { img:'/assets/images/brand/hrlx-pink.png', rgb:[250,77,216] },
+    { img:'/assets/images/brand/hrlx-red.png', rgb:[250,77,77] },
+    { img:'/assets/images/brand/hrlx-orange.png', rgb:[250,139,77] },
+    { img:'/assets/images/brand/hrlx-gold.png', rgb:[232,199,125] }
+  ];
+
+  HRLX_COLORS.forEach(c=>{ const img = new Image(); img.src = c.img; });
+
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function interpolateRGB(rgb1, rgb2, progress){
+    return [
+      Math.round(rgb1[0] + (rgb2[0] - rgb1[0]) * progress),
+      Math.round(rgb1[1] + (rgb2[1] - rgb1[1]) * progress),
+      Math.round(rgb1[2] + (rgb2[2] - rgb1[2]) * progress)
+    ];
+  }
+
+  const HRLX_CYCLE_MS = 8500; /* duration of one color-to-color transition */
+  let hrlxCurrentIndex = 0;
+  let hrlxNextIndex = 1;
+  let hrlxProgress = 0;
+
+  const hrlxAmbientBlobs = document.querySelectorAll('.ambient-blob');
+  const hrlxBrandIcons = document.querySelectorAll('.brand-icon');
+  const hrlxBadgeDot = document.querySelector('.hero-eyebrow .d');
+  const hrlxRoot = document.documentElement;
+
+  /* Single render function driven purely by the master state above */
+  function renderHRLXFrame(){
+    const current = HRLX_COLORS[hrlxCurrentIndex];
+    const next = HRLX_COLORS[hrlxNextIndex];
+    const [r,g,b] = interpolateRGB(current.rgb, next.rgb, hrlxProgress);
+
+    /* Persistent blobs: only the color changes, position/animation untouched */
+    const blobColor = `rgba(${r},${g},${b},.14)`;
+    hrlxAmbientBlobs.forEach(blob=>{
+      const bgImage = blob.getAttribute('style').match(/background-image:[^;]+/)[0];
+      const updated = bgImage.replace(/rgba\([^)]+\)/g, blobColor);
+      blob.style.backgroundImage = updated.replace('background-image:', '');
+    });
+
+    if(hrlxBadgeDot) hrlxBadgeDot.style.backgroundColor = `rgb(${r},${g},${b})`;
+
+    /* Shared accent exposed as CSS vars for the selected accent icons (fp-icon, fp-feature .fi, benefit-icon) */
+    hrlxRoot.style.setProperty('--hrlx-accent-rgb', `${r},${g},${b}`);
+    hrlxRoot.style.setProperty('--hrlx-accent-color', `rgb(${r},${g},${b})`);
+
+    /* Icon crossfade: current/next PNG opacity from the exact same progress value */
+    hrlxBrandIcons.forEach(wrap=>{
+      const imgA = wrap.querySelector('.icon-a');
+      const imgB = wrap.querySelector('.icon-b');
+      if(imgA.dataset.idx !== String(hrlxCurrentIndex)){ imgA.src = current.img; imgA.dataset.idx = hrlxCurrentIndex; }
+      if(imgB.dataset.idx !== String(hrlxNextIndex)){ imgB.src = next.img; imgB.dataset.idx = hrlxNextIndex; }
+      imgA.style.opacity = 1 - hrlxProgress;
+      imgB.style.opacity = hrlxProgress;
+    });
+  }
+
+  /* Single continuous animation clock anchored to wall-clock time so every
+     page/tab renders the exact same color phase; no setInterval/setTimeout chains */
+  function hrlxMasterTick(){
+    const elapsed = Date.now();
+    const cycleCount = Math.floor(elapsed / HRLX_CYCLE_MS);
+    const cyclePos = elapsed - cycleCount * HRLX_CYCLE_MS;
+
+    hrlxCurrentIndex = cycleCount % HRLX_COLORS.length;
+    hrlxNextIndex = (hrlxCurrentIndex + 1) % HRLX_COLORS.length;
+    /* continuous eased progress 0→1, no hold+cut */
+    hrlxProgress = (1 - Math.cos(Math.PI * cyclePos / HRLX_CYCLE_MS)) / 2;
+
+    renderHRLXFrame();
+    requestAnimationFrame(hrlxMasterTick);
+  }
+
+  if(!prefersReducedMotion){
+    requestAnimationFrame(hrlxMasterTick);
+  } else {
+    /* reduced motion: static default purple, no spatial motion, no color progression */
+    const purple = HRLX_COLORS[0];
+    hrlxAmbientBlobs.forEach(blob=>{
+      blob.style.background = 'radial-gradient(ellipse 900px 580px, rgba(139,124,250,.12), transparent 68%)';
+    });
+    if(hrlxBadgeDot) hrlxBadgeDot.style.backgroundColor = `rgb(${purple.rgb[0]},${purple.rgb[1]},${purple.rgb[2]})`;
+    hrlxRoot.style.setProperty('--hrlx-accent-rgb', purple.rgb.join(','));
+    hrlxRoot.style.setProperty('--hrlx-accent-color', `rgb(${purple.rgb[0]},${purple.rgb[1]},${purple.rgb[2]})`);
+    hrlxBrandIcons.forEach(wrap=>{
+      const imgA = wrap.querySelector('.icon-a');
+      const imgB = wrap.querySelector('.icon-b');
+      imgA.src = purple.img; imgA.style.opacity = 1;
+      imgB.style.opacity = 0;
+    });
+  }
+
+  if('IntersectionObserver' in window && !prefersReducedMotion){
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold:.14 });
+  document.querySelectorAll('.reveal').forEach(el=> io.observe(el));
+  root.classList.add('motion-ready');
+  }
+})();
+</script>
+</body>
+</html>
