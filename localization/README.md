@@ -35,3 +35,7 @@ Both published app detail pages now have French and German drafts. Product local
 ## Phase 5d — Italian and Dutch product locales
 
 Both published app detail pages now have Italian and Dutch drafts. Product locale coverage: 14 of 44. Expected preview count: 204 locale pages, excluding landing. No production changes.
+
+## Phase 5e — Russian, Ukrainian and Polish product locales
+
+Both published app detail pages now have Russian, Ukrainian and Polish drafts. Product locale coverage: 17 of 44. Expected preview count: 210 locale pages, excluding landing. No production changes.
