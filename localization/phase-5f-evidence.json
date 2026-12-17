@@ -1,0 +1,260 @@
+{
+  "phase": "5f",
+  "base": "317abc19568f9f199088563043f8a29ab05bcfe7",
+  "newLocales": [
+    "sv",
+    "nb",
+    "da",
+    "fi"
+  ],
+  "newTranslationValues": 800,
+  "productTranslationValues": 3800,
+  "totalCatalogValues": 5824,
+  "productLocales": [
+    "ar",
+    "en",
+    "fi",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant",
+    "fr",
+    "de",
+    "es-ES",
+    "es-419",
+    "pt-PT",
+    "pt-BR",
+    "it",
+    "nl",
+    "pl",
+    "ru",
+    "uk",
+    "sv",
+    "nb",
+    "da"
+  ],
+  "productPreviewsRendered": [
+    {
+      "page": "photo-care",
+      "locale": "ar",
+      "keys": 0
+    },
+    {
+      "page": "photo-care",
+      "locale": "en",
+      "keys": 0
+    },
+    {
+      "page": "photo-care",
+      "locale": "fi",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "ja",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "ko",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "zh-Hans",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "zh-Hant",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "fr",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "de",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "es-ES",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "es-419",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "pt-PT",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "pt-BR",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "it",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "nl",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "pl",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "ru",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "uk",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "sv",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "nb",
+      "keys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "da",
+      "keys": 98
+    },
+    {
+      "page": "media-converter",
+      "locale": "ar",
+      "keys": 0
+    },
+    {
+      "page": "media-converter",
+      "locale": "en",
+      "keys": 0
+    },
+    {
+      "page": "media-converter",
+      "locale": "fi",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "ja",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "ko",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "zh-Hans",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "zh-Hant",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "fr",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "de",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "es-ES",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "es-419",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "pt-PT",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "pt-BR",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "it",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "nl",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "pl",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "ru",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "uk",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "sv",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "nb",
+      "keys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "da",
+      "keys": 102
+    }
+  ],
+  "expectedTotalPreviewPages": 218,
+  "checks": [
+    "exact catalog keys and nonempty values",
+    "all available product pages rendered in memory",
+    "language menu links, language direction, asset reference, noindex"
+  ],
+  "limitations": [
+    "23 locale pairs remain for product detail pages",
+    "native-speaker review and actual CLI build or browser/SVG layout QA outstanding",
+    "guides and underlying legal texts unchanged",
+    "no deployment"
+  ]
+}
