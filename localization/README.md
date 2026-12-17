@@ -11,3 +11,7 @@ Outstanding: detail pages, guides, actual legal documents in their separate repo
 ## Phase 3 — product detail pages, batch 1
 
 Japanese and Korean full text drafts for both existing product pages, including accessibility labels and SVG illustration labels, are stored in `product-catalog.json`. The original Arabic and English versions are reused for the preview. The builder creates 8 detail pages; locale menus expose only available product locales, while the other homepage languages still link to the original English detail pages. App guide and legal pages remain in their existing languages. Product pages are preview-only, with no canonical, hreflang header or production structured data until final routing is approved. Next: complete the remaining 18 locale pairs, validate layout/linguistic accuracy and add guides. Expected current count: 96 locale pages, excluding the preview landing page.
+
+## Phase 4a — scope expanded to 44 website locales
+
+The owner's language list defines scope independently of keyboard release status. 33 locales have homepage and hub catalogs, 11 further locales are registered in targetLocales but are not offered until translated. es-ES/es-419, pt-PT/pt-BR, nb (Bokmål), sr-Latn and fil are website-specific choices; the existing sr Cyrillic path is retained. No production changes. Current preview expectation: 140 locale pages, plus landing page. Product detail translations unchanged.

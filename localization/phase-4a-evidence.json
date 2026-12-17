@@ -1,0 +1,48 @@
+{
+  "phase": "4a",
+  "base": "bd6254ae9beb31068f802eba9d1470171ff3ddd3",
+  "targetLocales": 44,
+  "activeHomeHubLocales": 33,
+  "newLocales": [
+    "fa",
+    "tr",
+    "fr",
+    "de",
+    "es-ES",
+    "es-419",
+    "pt-PT",
+    "pt-BR",
+    "it",
+    "nl",
+    "pl"
+  ],
+  "pending": [
+    "ru",
+    "uk",
+    "sv",
+    "nb",
+    "da",
+    "cs",
+    "sk",
+    "ro",
+    "sr-Latn",
+    "id",
+    "fil"
+  ],
+  "newValues": 506,
+  "totalHomeHubValues": 1518,
+  "renderedHomeHubInMemory": 132,
+  "expectedTotalPreviewPages": 140,
+  "checks": [
+    "exact field counts",
+    "non-empty translations",
+    "unique locale codes and paths",
+    "all active locale menus",
+    "direction and noindex"
+  ],
+  "limitations": [
+    "product pages unchanged",
+    "no native-speaker QA, browser QA, CLI build or deployment",
+    "regional tags chosen for website, not app identifiers"
+  ]
+}
