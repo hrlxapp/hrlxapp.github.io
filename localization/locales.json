@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "stage": "hub-preview",
+  "stage": "home-and-hubs-preview",
   "productionReady": false,
   "locales": [
     {

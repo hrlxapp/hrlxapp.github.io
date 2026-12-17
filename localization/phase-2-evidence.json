@@ -1,0 +1,26 @@
+{
+  "phase": 2,
+  "base": "f007e5b38070bf48cd2b41c8b68a0606506326e6",
+  "locales": 22,
+  "homeKeysPerLocale": 29,
+  "homeTranslationValues": 638,
+  "hubTranslationValues": 374,
+  "homeRenderedInMemory": 22,
+  "totalPreviewLocalePages": 88,
+  "checks": [
+    "non-empty exact homepage catalog",
+    "all 22 language links on each homepage",
+    "locale and direction",
+    "local directory links",
+    "preserved color animation and menu source",
+    "unpublished product markup excluded from preview",
+    "noindex and no original canonical"
+  ],
+  "limitations": [
+    "CLI execution and real browser QA not performed",
+    "app detail pages, guides and underlying legal texts not translated yet",
+    "language switch is a static navigation, not yet client-side seamless",
+    "native-language review outstanding",
+    "no production deployment or SEO changes"
+  ]
+}

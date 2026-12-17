@@ -1,13 +1,9 @@
-# HRLX global localization — development phase 1
+# HRLX global localization — phase 2 (development only)
 
-This is a preview-only implementation. The original site, canonical URLs and sitemap are unchanged. Do not merge or publish this branch until the complete site is localized and reviewed.
+The original public HTML, sitemap and canonical URLs are untouched. The preview builder now renders the homepage plus support, privacy and terms directories for all 22 locales from centralized catalogs and original styles. Original product-specific pages remain available in Arabic or English; this is disclosed to users. The preview does not publish hidden products.
 
-- `locales.json`: single extensible registry (22 locales; Arabic and Urdu RTL).
-- `hub-catalog.json`: 17 strings per locale for the existing support, privacy and terms directory pages. These are directory pages, not translations of the underlying app-specific legal documents.
-- `scripts/build-preview.mjs`: derives static HTML from the existing hub templates and preserves their styles and links; language navigation works as ordinary links without JavaScript. The preview is marked noindex and excluded from the production sitemap.
-- Run `node localization/scripts/build-preview.mjs` from the repository root; serve `.localization-preview` locally, e.g. `python3 -m http.server 8000 --directory .localization-preview`; open `/en/support/`. Do not use this preview output as a production deployment.
-- To add a language, append its BCP 47 tag, label, direction and lowercase route in the registry; supply all keys in the catalog. The build refuses incomplete catalogs.
-- The linked app-specific pages remain the existing Arabic/English pages. The UI explicitly discloses this.
-- Future work: homepage and app pages, guides, legal texts, common route manifest, visual and linguistic QA, production URL/SEO mapping and progressive navigation. No production switch, analytics, DNS or email changes in this phase.
+Run `node localization/scripts/build-preview.mjs` then `python3 -m http.server 8000 --directory .localization-preview`. Open `/en/` or `/ar/`. The builder generates 88 locale pages plus a preview landing page. It requires Node with fs.cpSync support. All generated pages are noindex; do not deploy this preview to production.
 
-Review the evidence file for the current test scope; automated rendering is not a native-language or visual review.
+Add locales to locales.json and complete both home-catalog.json and hub-catalog.json. The build fails for missing keys. Home content includes public text only; unpublished products are explicitly excluded from the preview without changing their original source. Existing product branding, styles, menu and animation source are retained. Locale selection uses accessible native details and ordinary links; seamless client navigation remains future work.
+
+Outstanding: detail pages, guides, actual legal documents in their separate repositories, visual/linguistic QA, real CLI test, route and SEO migration, final approval. No DNS, email, analytics or production changes.
