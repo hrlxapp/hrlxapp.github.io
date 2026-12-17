@@ -27,3 +27,7 @@ Both product detail pages now include Simplified and Traditional Chinese drafts,
 ## Phase 5b — Iberian and Latin American product locales
 
 Both published app detail pages now have Spanish (Spain, Latin America) and Portuguese (Portugal, Brazil) drafts. Regional variants derive from the full European drafts with terminology adaptation and require linguistic review. Product locale coverage: 10 of 44. Expected preview count: 196 locale pages, excluding landing. No production changes.
+
+## Phase 5c — French and German product locales
+
+Both published app detail pages now have French and German drafts. Product locale coverage: 12 of 44. Expected preview count: 200 locale pages, excluding landing. No production changes.
