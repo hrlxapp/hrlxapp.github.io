@@ -47,3 +47,7 @@ Both published app detail pages now have Swedish, Norwegian Bokmål, Danish and 
 ## Phase 5g — Czech, Slovak, Hungarian and Romanian product locales
 
 Both published app detail pages now have Czech, Slovak, Hungarian and Romanian drafts. Product locale coverage: 25 of 44. Expected preview count: 226 locale pages, excluding landing. No production changes.
+
+## Phase 5h — Greek, Bulgarian, Croatian and Serbian product locales
+
+Both published app detail pages now have Greek, Bulgarian, Croatian and Serbian Cyrillic and Latin drafts. Serbian Latin is transliterated from the Serbian Cyrillic draft. Product locale coverage: 30 of 44. Expected preview count: 236 locale pages, excluding landing. No production changes.
