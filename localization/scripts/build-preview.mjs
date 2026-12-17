@@ -10,6 +10,8 @@ const homeCatalog=JSON.parse(fs.readFileSync(path.join(root,'localization/home-c
 const homeKeys=["menu","close","products","about","support","explore","overview","eyebrow","tagline","desc","aboutCta","appsTitle","appsDesc","details","photoTag","photoDesc","mediaTag","mediaDesc","why","distinct","benefitDesc","t1","d1","t2","d2","t3","d3","footerBlurb","company"];
 const productCatalog=JSON.parse(fs.readFileSync(path.join(root,'localization/product-catalog.json'),'utf8'));
 const productPages=['photo-care','media-converter'];
+// A new locale must match every source translation key, not just contain a catalog object.
+for(const p of productPages){const reference=Object.keys(productCatalog[p].ja.strings).sort();for(const [code,entry] of Object.entries(productCatalog[p])){const keys=Object.keys(entry.strings??{}).sort();if(!locales.some(l=>l.code===code)||JSON.stringify(keys)!==JSON.stringify(reference)||keys.some(k=>typeof entry.strings[k]!=='string'||!entry.strings[k].trim())||!entry.title?.trim()||!entry.description?.trim())throw Error('Incomplete product catalog '+p+' '+code);}}
 const productLocales=locales.filter(l=>['ar','en'].includes(l.code)||productPages.every(p=>productCatalog[p]?.[l.code]));
 const fields=["language","back","photo","media","supportTitle","supportIntro","supportAction","supportContact","privacyTitle","privacyIntro","privacyAction","privacyContact","termsTitle","termsIntro","termsAction","termsContact","externalNotice"];
 function render(template,page,locale,locales,catalog){

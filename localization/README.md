@@ -19,3 +19,7 @@ The owner's language list defines scope independently of keyboard release status
 ## Phase 4b — all 44 homepage and directory locales
 
 The remaining 11 locales are populated and active in the preview: Russian, Ukrainian, Swedish, Norwegian Bokmål, Danish, Czech, Slovak, Romanian, Serbian Latin, Indonesian and Filipino. Serbian Latin is transliterated from the existing Serbian Cyrillic drafts. All 44 languages now have complete homepage and directory catalog fields. The in-memory rendering test produced 176 pages for these four routes; product previews remain eight pages from the previous phase. Expected total: 184 locale pages plus landing page. No production publication. Full product, guide and legal translations and visual/linguistic/build QA remain open.
+
+## Phase 5a — Chinese product detail localization
+
+Both product detail pages now include Simplified and Traditional Chinese drafts, with localized terminology and SVG text. The six available product locales are ar, en, ja, ko, zh-Hans and zh-Hant. The preview builder has an exact-key guard for product catalogs. Expected total: 188 locale pages plus landing page. No production changes.

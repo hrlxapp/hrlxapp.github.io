@@ -1,0 +1,99 @@
+{
+  "phase": "5a",
+  "base": "980cacdaca896486a800c32c9aae57712900bcc0",
+  "scope": "Complete Chinese Simplified and Traditional product detail text drafts for both published apps",
+  "newLocales": [
+    "zh-Hans",
+    "zh-Hant"
+  ],
+  "newTranslationValues": 400,
+  "productTranslationValues": 800,
+  "totalCatalogValues": 2824,
+  "productLocales": [
+    "ar",
+    "en",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+  ],
+  "productPreviewsRendered": [
+    {
+      "page": "photo-care",
+      "locale": "ar",
+      "translationKeys": 0
+    },
+    {
+      "page": "photo-care",
+      "locale": "en",
+      "translationKeys": 0
+    },
+    {
+      "page": "photo-care",
+      "locale": "ja",
+      "translationKeys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "ko",
+      "translationKeys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "zh-Hans",
+      "translationKeys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "zh-Hant",
+      "translationKeys": 98
+    },
+    {
+      "page": "media-converter",
+      "locale": "ar",
+      "translationKeys": 0
+    },
+    {
+      "page": "media-converter",
+      "locale": "en",
+      "translationKeys": 0
+    },
+    {
+      "page": "media-converter",
+      "locale": "ja",
+      "translationKeys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "ko",
+      "translationKeys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "zh-Hans",
+      "translationKeys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "zh-Hant",
+      "translationKeys": 102
+    }
+  ],
+  "expectedTotalPreviewPages": 188,
+  "checks": [
+    "exact source key coverage",
+    "non-empty translations",
+    "visible source text and SVG labels replaced",
+    "localized accessibility attributes",
+    "all available locale links",
+    "relative asset routes and noindex",
+    "new exact-key guard in build script"
+  ],
+  "limitations": [
+    "38 locale pairs remain for product details",
+    "native speaker review and SVG layout QA not done",
+    "actual Node CLI build not executed",
+    "guides and legal documents unchanged",
+    "no deployment or indexing changes"
+  ]
+}
