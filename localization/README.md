@@ -23,3 +23,7 @@ The remaining 11 locales are populated and active in the preview: Russian, Ukrai
 ## Phase 5a — Chinese product detail localization
 
 Both product detail pages now include Simplified and Traditional Chinese drafts, with localized terminology and SVG text. The six available product locales are ar, en, ja, ko, zh-Hans and zh-Hant. The preview builder has an exact-key guard for product catalogs. Expected total: 188 locale pages plus landing page. No production changes.
+
+## Phase 5b — Iberian and Latin American product locales
+
+Both published app detail pages now have Spanish (Spain, Latin America) and Portuguese (Portugal, Brazil) drafts. Regional variants derive from the full European drafts with terminology adaptation and require linguistic review. Product locale coverage: 10 of 44. Expected preview count: 196 locale pages, excluding landing. No production changes.
