@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "stage": "expanded-locales-batch-1",
+  "stage": "44-locales-home-hubs-preview",
   "productionReady": false,
   "locales": [
     {
@@ -201,6 +201,72 @@
       "name": "Polski",
       "dir": "ltr",
       "path": "pl"
+    },
+    {
+      "code": "ru",
+      "name": "Русский",
+      "dir": "ltr",
+      "path": "ru"
+    },
+    {
+      "code": "uk",
+      "name": "Українська",
+      "dir": "ltr",
+      "path": "uk"
+    },
+    {
+      "code": "sv",
+      "name": "Svenska",
+      "dir": "ltr",
+      "path": "sv"
+    },
+    {
+      "code": "nb",
+      "name": "Norsk bokmål",
+      "dir": "ltr",
+      "path": "nb"
+    },
+    {
+      "code": "da",
+      "name": "Dansk",
+      "dir": "ltr",
+      "path": "da"
+    },
+    {
+      "code": "cs",
+      "name": "Čeština",
+      "dir": "ltr",
+      "path": "cs"
+    },
+    {
+      "code": "sk",
+      "name": "Slovenčina",
+      "dir": "ltr",
+      "path": "sk"
+    },
+    {
+      "code": "ro",
+      "name": "Română",
+      "dir": "ltr",
+      "path": "ro"
+    },
+    {
+      "code": "sr-Latn",
+      "name": "Srpski (latinica)",
+      "dir": "ltr",
+      "path": "sr-latn"
+    },
+    {
+      "code": "id",
+      "name": "Bahasa Indonesia",
+      "dir": "ltr",
+      "path": "id"
+    },
+    {
+      "code": "fil",
+      "name": "Filipino",
+      "dir": "ltr",
+      "path": "fil"
     }
   ],
   "notes": "Public locale URLs and sitemap integration are intentionally deferred until complete localized routes and domain migration are approved.",

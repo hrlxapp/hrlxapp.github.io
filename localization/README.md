@@ -15,3 +15,7 @@ Japanese and Korean full text drafts for both existing product pages, including 
 ## Phase 4a — scope expanded to 44 website locales
 
 The owner's language list defines scope independently of keyboard release status. 33 locales have homepage and hub catalogs, 11 further locales are registered in targetLocales but are not offered until translated. es-ES/es-419, pt-PT/pt-BR, nb (Bokmål), sr-Latn and fil are website-specific choices; the existing sr Cyrillic path is retained. No production changes. Current preview expectation: 140 locale pages, plus landing page. Product detail translations unchanged.
+
+## Phase 4b — all 44 homepage and directory locales
+
+The remaining 11 locales are populated and active in the preview: Russian, Ukrainian, Swedish, Norwegian Bokmål, Danish, Czech, Slovak, Romanian, Serbian Latin, Indonesian and Filipino. Serbian Latin is transliterated from the existing Serbian Cyrillic drafts. All 44 languages now have complete homepage and directory catalog fields. The in-memory rendering test produced 176 pages for these four routes; product previews remain eight pages from the previous phase. Expected total: 184 locale pages plus landing page. No production publication. Full product, guide and legal translations and visual/linguistic/build QA remain open.

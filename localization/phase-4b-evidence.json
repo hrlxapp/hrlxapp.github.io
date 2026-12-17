@@ -1,0 +1,37 @@
+{
+  "phase": "4b",
+  "base": "2d4d4479390c53d4572775107ac9c89df1fc9d16",
+  "scope": "All 44 requested website locales now populated in homepage and directory catalogs",
+  "activeLocales": 44,
+  "newLocales": [
+    "ru",
+    "uk",
+    "sv",
+    "nb",
+    "da",
+    "cs",
+    "sk",
+    "ro",
+    "sr-Latn",
+    "id",
+    "fil"
+  ],
+  "newValues": 506,
+  "totalHomeHubValues": 2024,
+  "productValues": 400,
+  "totalCatalogValues": 2424,
+  "renderedHomeHubInMemory": 176,
+  "expectedTotalPreviewPages": 184,
+  "checks": [
+    "non-empty exact catalog fields",
+    "44 language links per page",
+    "locale/dir/noindex",
+    "Serbian Latin transliteration with no remaining Cyrillic"
+  ],
+  "limitations": [
+    "app detail pages still 4 locales",
+    "guides and app-specific legal texts incomplete",
+    "no native-speaker QA, browser QA, CLI build or deployment",
+    "regional tags are chosen website policy"
+  ]
+}
