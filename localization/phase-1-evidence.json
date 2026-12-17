@@ -1,0 +1,28 @@
+{
+  "base": "e8a13e08e54a91d6c4a680191b666de96814c223",
+  "scope": [
+    "support directory",
+    "privacy policy directory",
+    "terms directory"
+  ],
+  "languages": 22,
+  "newLanguages": 20,
+  "keysPerLocale": 17,
+  "totalValues": 374,
+  "renderedPages": 66,
+  "checks": [
+    "catalog length and non-empty values",
+    "rendered locale/dir",
+    "22 valid language links per page",
+    "noindex preview and removed original canonical",
+    "original app policy/support links retained"
+  ],
+  "notTested": [
+    "native-speaker review",
+    "browser visual QA",
+    "full homepage, app detail pages, guides, and legal documents",
+    "production domain, SEO publication"
+  ],
+  "generatedIn": "connector script in-memory; Node CLI not executed in repository",
+  "publication": "none"
+}
