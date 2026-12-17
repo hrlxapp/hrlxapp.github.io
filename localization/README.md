@@ -51,3 +51,7 @@ Both published app detail pages now have Czech, Slovak, Hungarian and Romanian d
 ## Phase 5h — Greek, Bulgarian, Croatian and Serbian product locales
 
 Both published app detail pages now have Greek, Bulgarian, Croatian and Serbian Cyrillic and Latin drafts. Serbian Latin is transliterated from the Serbian Cyrillic draft. Product locale coverage: 30 of 44. Expected preview count: 236 locale pages, excluding landing. No production changes.
+
+## Phase 5i — Persian, Turkish and Urdu product locales
+
+Both published app detail pages now have Persian, Turkish and Urdu drafts. Persian and Urdu document direction is RTL; visual and bidirectional text QA remain pending. Product locale coverage: 33 of 44. Expected preview count: 242 locale pages, excluding landing. No production changes.

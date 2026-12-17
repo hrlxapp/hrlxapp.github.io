@@ -1,0 +1,459 @@
+{
+  "phase": "5i",
+  "base": "7dda0362ecaf637bfb094bc7c7a6532ef60f451b",
+  "newLocales": [
+    "fa",
+    "tr",
+    "ur"
+  ],
+  "newTranslationValues": 600,
+  "productTranslationValues": 6200,
+  "totalCatalogValues": 8224,
+  "productLocales": [
+    "ar",
+    "en",
+    "fi",
+    "el",
+    "hu",
+    "bg",
+    "hr",
+    "sr",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant",
+    "ur",
+    "fa",
+    "tr",
+    "fr",
+    "de",
+    "es-ES",
+    "es-419",
+    "pt-PT",
+    "pt-BR",
+    "it",
+    "nl",
+    "pl",
+    "ru",
+    "uk",
+    "sv",
+    "nb",
+    "da",
+    "cs",
+    "sk",
+    "ro",
+    "sr-Latn"
+  ],
+  "productPreviewsRendered": [
+    {
+      "page": "photo-care",
+      "locale": "ar",
+      "keys": 0,
+      "dir": "rtl"
+    },
+    {
+      "page": "photo-care",
+      "locale": "en",
+      "keys": 0,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "fi",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "el",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "hu",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "bg",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "hr",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "sr",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "ja",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "ko",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "zh-Hans",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "zh-Hant",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "ur",
+      "keys": 98,
+      "dir": "rtl"
+    },
+    {
+      "page": "photo-care",
+      "locale": "fa",
+      "keys": 98,
+      "dir": "rtl"
+    },
+    {
+      "page": "photo-care",
+      "locale": "tr",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "fr",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "de",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "es-ES",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "es-419",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "pt-PT",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "pt-BR",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "it",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "nl",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "pl",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "ru",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "uk",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "sv",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "nb",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "da",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "cs",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "sk",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "ro",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "sr-Latn",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "ar",
+      "keys": 0,
+      "dir": "rtl"
+    },
+    {
+      "page": "media-converter",
+      "locale": "en",
+      "keys": 0,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "fi",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "el",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "hu",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "bg",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "hr",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "sr",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "ja",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "ko",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "zh-Hans",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "zh-Hant",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "ur",
+      "keys": 102,
+      "dir": "rtl"
+    },
+    {
+      "page": "media-converter",
+      "locale": "fa",
+      "keys": 102,
+      "dir": "rtl"
+    },
+    {
+      "page": "media-converter",
+      "locale": "tr",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "fr",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "de",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "es-ES",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "es-419",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "pt-PT",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "pt-BR",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "it",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "nl",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "pl",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "ru",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "uk",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "sv",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "nb",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "da",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "cs",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "sk",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "ro",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "sr-Latn",
+      "keys": 102,
+      "dir": "ltr"
+    }
+  ],
+  "expectedTotalPreviewPages": 242,
+  "checks": [
+    "exact catalog keys and nonempty values",
+    "all available product pages rendered in memory",
+    "language menu links, language direction, asset reference, noindex",
+    "Persian and Urdu RTL document attributes"
+  ],
+  "limitations": [
+    "11 locale pairs remain for product detail pages",
+    "RTL visual layout, bidirectional mixed-format text and SVG require browser QA",
+    "native-speaker review and actual CLI build outstanding",
+    "guides and underlying legal texts unchanged",
+    "no deployment"
+  ]
+}
