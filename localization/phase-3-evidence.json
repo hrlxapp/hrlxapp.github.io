@@ -1,0 +1,64 @@
+{
+  "phase": 3,
+  "base": "7823e0c18476323e8947ea4827b61bc3d05cc090",
+  "scope": "Both published product detail pages, first complete draft translation batch",
+  "newlyTranslatedLocales": [
+    "ja",
+    "ko"
+  ],
+  "originalLocalesReused": [
+    "ar",
+    "en"
+  ],
+  "productPreviews": [
+    {
+      "page": "photo-care",
+      "locale": "ar",
+      "translatedKeys": 0
+    },
+    {
+      "page": "photo-care",
+      "locale": "en",
+      "translatedKeys": 0
+    },
+    {
+      "page": "photo-care",
+      "locale": "ja",
+      "translatedKeys": 98
+    },
+    {
+      "page": "photo-care",
+      "locale": "ko",
+      "translatedKeys": 98
+    },
+    {
+      "page": "media-converter",
+      "locale": "ar",
+      "translatedKeys": 0
+    },
+    {
+      "page": "media-converter",
+      "locale": "en",
+      "translatedKeys": 0
+    },
+    {
+      "page": "media-converter",
+      "locale": "ja",
+      "translatedKeys": 102
+    },
+    {
+      "page": "media-converter",
+      "locale": "ko",
+      "translatedKeys": 102
+    }
+  ],
+  "productTranslationValues": 400,
+  "totalLocalePreviewPages": 96,
+  "checked": "In-memory rendering with real source HTML; exact catalog matches, language menus, relative asset paths, animation source, noindex. All underlying guide and legal links remain original.",
+  "limitations": [
+    "18 new locales remain for detailed product pages",
+    "No native speaker review or browser layout/SVG fit verification",
+    "No real Node CLI build executed",
+    "No production, domain, SEO, or other repositories modified"
+  ]
+}

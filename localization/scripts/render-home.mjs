@@ -1,5 +1,5 @@
 export function escapeHTML(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");}
-export function renderHome(template,l,locales,homeCatalog,hub){
+export function renderHome(template,l,locales,homeCatalog,hub,productLocales=[]){
  const e=escapeHTML,t=homeCatalog[l.code],h=hub[l.code];const map={"nav.menu":t.menu,"nav.products":t.products,"nav.features":t.about,"nav.support":t.support,"nav.cta":t.explore,"hero.eyebrow":t.eyebrow,"hero.tagline":t.tagline,"hero.desc":t.desc,"hero.cta1":t.explore,"hero.cta2":t.aboutCta,"products.eyebrow":"HRLX · "+t.products,"products.title":t.appsTitle,"products.desc":t.appsDesc,"products.details":t.details,"products.app0.tag":t.photoTag,"products.app0.desc":t.photoDesc,"products.app1.tag":t.mediaTag,"products.app1.desc":t.mediaDesc,"benefits.eyebrow":t.why,"benefits.title":t.distinct,"benefits.desc":t.benefitDesc,"benefits.t1":t.t1,"benefits.d1":t.d1,"benefits.t2":t.t2,"benefits.d2":t.d2,"benefits.t3":t.t3,"benefits.d3":t.d3,"footer.blurb":t.footerBlurb,"footer.productsLabel":t.products,"footer.companyLabel":t.company,"footer.privacy":h.privacyAction,"footer.terms":h.termsAction,"footer.copy":"© 2026 HRLX"};
  const split=template.indexOf("<script>\n(function(){");if(split<0)throw Error("Home script changed");let html=template.slice(0,split),tail=template.slice(split); 
  // Preserve original visual engine and menu behavior, remove bilingual runtime and unpublished markup from the preview only.
@@ -13,7 +13,7 @@ export function renderHome(template,l,locales,homeCatalog,hub){
  html=html.replace(/<title>[\s\S]*?<\/title>/,`<title>${e(title)}</title>`).replace(/<meta name="description" content="[^"]*">/,`<meta name="description" content="${e(desc)}">`).replace(/<meta property="og:title" content="[^"]*">/,`<meta property="og:title" content="${e(title)}">`).replace(/<meta property="og:description" content="[^"]*">/,`<meta property="og:description" content="${e(desc)}">`).replace(/<meta name="twitter:title" content="[^"]*">/,`<meta name="twitter:title" content="${e(title)}">`).replace(/<meta name="twitter:description" content="[^"]*">/,`<meta name="twitter:description" content="${e(desc)}">`).replace(/<link rel="canonical" href="[^"]*">/,'<meta name="robots" content="noindex,nofollow">').replace(/<meta property="og:url" content="[^"]*">/,"");
  html=html.replace(/(data-i18n="([^"]+)">)[^<]*(<)/g,(_,a,k,b)=>{if(!(k in map))throw Error("Unmapped "+k);return a+e(map[k])+b;});
  html=html.replace(/(<button class="hamburger" id="hamburgerBtn" aria-label=")[^"]*"/,`$1${e(t.menu)}"`).replace(/(<button class="mobile-menu-close" id="mobileMenuClose" aria-label=")[^"]*"/,`$1${e(t.close)}"`);
- const appPath=p=>`https://hrlxapp.github.io/${p}/${l.code==="ar"?"":"en/"}`;
+ const appPath=p=>productLocales.some(x=>x.code===l.code)?`${p}/`:`https://hrlxapp.github.io/${p}/${l.code==="ar"?"":"en/"}`;
  html=html.replace(/href="\/(photo-care|media-converter)\/"/g,(_,p)=>`href="${appPath(p)}"`);
  html=html.replace(/href="\/(support|privacy|terms)\/"/g,(_,p)=>`href="${p}/"`);
  html=html.replace(/src="\/?assets\//g,'src="../assets/');

@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import {renderHome} from './render-home.mjs';
+import {renderProduct} from './render-product.mjs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
@@ -7,6 +8,9 @@ const locales=JSON.parse(fs.readFileSync(path.join(root,'localization/locales.js
 const catalog=JSON.parse(fs.readFileSync(path.join(root,'localization/hub-catalog.json'),'utf8'));
 const homeCatalog=JSON.parse(fs.readFileSync(path.join(root,'localization/home-catalog.json'),'utf8'));
 const homeKeys=["menu","close","products","about","support","explore","overview","eyebrow","tagline","desc","aboutCta","appsTitle","appsDesc","details","photoTag","photoDesc","mediaTag","mediaDesc","why","distinct","benefitDesc","t1","d1","t2","d2","t3","d3","footerBlurb","company"];
+const productCatalog=JSON.parse(fs.readFileSync(path.join(root,'localization/product-catalog.json'),'utf8'));
+const productPages=['photo-care','media-converter'];
+const productLocales=locales.filter(l=>['ar','en'].includes(l.code)||productPages.every(p=>productCatalog[p]?.[l.code]));
 const fields=["language","back","photo","media","supportTitle","supportIntro","supportAction","supportContact","privacyTitle","privacyIntro","privacyAction","privacyContact","termsTitle","termsIntro","termsAction","termsContact","externalNotice"];
 function render(template,page,locale,locales,catalog){
 const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
@@ -36,8 +40,10 @@ const output=path.join(root,'.localization-preview');
 let count=0;
 for(const page of pages){const template=fs.readFileSync(path.join(root,page,'index.html'),'utf8');for(const locale of locales){const html=render(template,page,locale,locales,catalog);const target=path.join(output,locale.path,page,'index.html');fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,html);count++;}}
 const homeTemplate=fs.readFileSync(path.join(root,'index.html'),'utf8');
-for(const locale of locales){const html=renderHome(homeTemplate,locale,locales,homeCatalog,catalog);const target=path.join(output,locale.path,'index.html');fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,html);count++;}
+for(const locale of locales){const html=renderHome(homeTemplate,locale,locales,homeCatalog,catalog,productLocales);const target=path.join(output,locale.path,'index.html');fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,html);count++;}
+for(const page of productPages){for(const locale of productLocales){const source=path.join(root,page,locale.code==='ar'?'index.html':'en/index.html');const html=renderProduct(fs.readFileSync(source,'utf8'),page,locale,productLocales,productCatalog,catalog);const target=path.join(output,locale.path,page,'index.html');fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,html);count++;}}
 fs.cpSync(path.join(root,'assets'),path.join(output,'assets'),{recursive:true});
+fs.cpSync(path.join(root,'css'),path.join(output,'css'),{recursive:true});
 fs.writeFileSync(path.join(output,'index.html'),'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>HRLX localization preview</title><main><a href="./en/">English</a> · <a href="./ar/" lang="ar">العربية</a></main></html>');
 fs.writeFileSync(path.join(output,'robots.txt'),'User-agent: *\nDisallow: /\n');
 console.log(JSON.stringify({locales:locales.length,pages:count,status:'preview-only'},null,2));
