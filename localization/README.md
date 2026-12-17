@@ -43,3 +43,7 @@ Both published app detail pages now have Russian, Ukrainian and Polish drafts. P
 ## Phase 5f — Nordic product locales
 
 Both published app detail pages now have Swedish, Norwegian Bokmål, Danish and Finnish drafts. Product locale coverage: 21 of 44. Expected preview count: 218 locale pages, excluding landing. No production changes.
+
+## Phase 5g — Czech, Slovak, Hungarian and Romanian product locales
+
+Both published app detail pages now have Czech, Slovak, Hungarian and Romanian drafts. Product locale coverage: 25 of 44. Expected preview count: 226 locale pages, excluding landing. No production changes.
