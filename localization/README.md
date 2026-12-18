@@ -55,3 +55,7 @@ Both published app detail pages now have Greek, Bulgarian, Croatian and Serbian 
 ## Phase 5i — Persian, Turkish and Urdu product locales
 
 Both published app detail pages now have Persian, Turkish and Urdu drafts. Persian and Urdu document direction is RTL; visual and bidirectional text QA remain pending. Product locale coverage: 33 of 44. Expected preview count: 242 locale pages, excluding landing. No production changes.
+
+## Phase 5j — Hindi, Bengali, Tamil and Thai product locales
+
+Both published app detail pages now have Hindi, Bengali, Tamil and Thai drafts, including accessibility and SVG illustration labels. Product locale coverage: 37 of 44. The actual Node CLI preview build generated 250 locale pages, excluding the landing page; HTML validation of all 250 pages reported no missing local href/src references, metadata errors or incorrect locale menus. Seven product locales remain: vi, ms, sw, am, af, id and fil. Visual and native-language QA and underlying guide/legal translations remain outstanding. No production changes.
