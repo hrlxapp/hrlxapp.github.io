@@ -1,0 +1,616 @@
+{
+  "phase": "5k",
+  "base": "9bb501424ad4f10619315f2cd50badef76d14178",
+  "newLocales": [
+    "vi",
+    "id",
+    "ms",
+    "fil",
+    "af",
+    "sw",
+    "am"
+  ],
+  "newTranslationValues": 1400,
+  "productTranslationValues": 8400,
+  "totalCatalogValues": 10424,
+  "productLocales": [
+    "ar",
+    "en",
+    "fi",
+    "el",
+    "hu",
+    "bg",
+    "hr",
+    "sr",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant",
+    "vi",
+    "th",
+    "hi",
+    "ur",
+    "bn",
+    "ta",
+    "ms",
+    "sw",
+    "am",
+    "af",
+    "fa",
+    "tr",
+    "fr",
+    "de",
+    "es-ES",
+    "es-419",
+    "pt-PT",
+    "pt-BR",
+    "it",
+    "nl",
+    "pl",
+    "ru",
+    "uk",
+    "sv",
+    "nb",
+    "da",
+    "cs",
+    "sk",
+    "ro",
+    "sr-Latn",
+    "id",
+    "fil"
+  ],
+  "productPreviewsRendered": [
+    {
+      "page": "photo-care",
+      "locale": "ar",
+      "keys": 0,
+      "dir": "rtl"
+    },
+    {
+      "page": "photo-care",
+      "locale": "en",
+      "keys": 0,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "fi",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "el",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "hu",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "bg",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "hr",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "sr",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "ja",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "ko",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "zh-Hans",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "zh-Hant",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "vi",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "th",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "hi",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "ur",
+      "keys": 98,
+      "dir": "rtl"
+    },
+    {
+      "page": "photo-care",
+      "locale": "bn",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "ta",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "ms",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "sw",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "am",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "af",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "fa",
+      "keys": 98,
+      "dir": "rtl"
+    },
+    {
+      "page": "photo-care",
+      "locale": "tr",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "fr",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "de",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "es-ES",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "es-419",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "pt-PT",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "pt-BR",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "it",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "nl",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "pl",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "ru",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "uk",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "sv",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "nb",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "da",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "cs",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "sk",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "ro",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "sr-Latn",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "id",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "photo-care",
+      "locale": "fil",
+      "keys": 98,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "ar",
+      "keys": 0,
+      "dir": "rtl"
+    },
+    {
+      "page": "media-converter",
+      "locale": "en",
+      "keys": 0,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "fi",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "el",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "hu",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "bg",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "hr",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "sr",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "ja",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "ko",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "zh-Hans",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "zh-Hant",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "vi",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "th",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "hi",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "ur",
+      "keys": 102,
+      "dir": "rtl"
+    },
+    {
+      "page": "media-converter",
+      "locale": "bn",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "ta",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "ms",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "sw",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "am",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "af",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "fa",
+      "keys": 102,
+      "dir": "rtl"
+    },
+    {
+      "page": "media-converter",
+      "locale": "tr",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "fr",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "de",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "es-ES",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "es-419",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "pt-PT",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "pt-BR",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "it",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "nl",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "pl",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "ru",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "uk",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "sv",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "nb",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "da",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "cs",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "sk",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "ro",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "sr-Latn",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "id",
+      "keys": 102,
+      "dir": "ltr"
+    },
+    {
+      "page": "media-converter",
+      "locale": "fil",
+      "keys": 102,
+      "dir": "ltr"
+    }
+  ],
+  "actualTotalPreviewPages": 264,
+  "previewPageCounts": {
+    "home": 44,
+    "support": 44,
+    "privacy": 44,
+    "terms": 44,
+    "photo-care": 44,
+    "media-converter": 44
+  },
+  "localReferencesChecked": 13684,
+  "validationIssues": 0,
+  "checks": [
+    "All 44 requested product locales present; original ar and en reused",
+    "Exact catalog keys and nonempty values for all 42 translated product locale pairs",
+    "All previous product entries unchanged",
+    "Actual Node CLI build from retrieved unchanged branch source files and assets passed",
+    "All 264 generated locale pages parsed for metadata, direction, exact 44-locale menus, noindex and relative href/src targets"
+  ],
+  "limitations": [
+    "Visual, native-speaker and accessibility QA pending; Chromium executable unavailable in build environment, so browser test could not start",
+    "Underlying practical guides and actual legal documents unchanged, and remain in their original languages",
+    "No deployment, public routes and SEO remain unchanged"
+  ],
+  "remainingProductLocales": []
+}

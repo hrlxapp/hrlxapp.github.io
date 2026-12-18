@@ -59,3 +59,7 @@ Both published app detail pages now have Persian, Turkish and Urdu drafts. Persi
 ## Phase 5j — Hindi, Bengali, Tamil and Thai product locales
 
 Both published app detail pages now have Hindi, Bengali, Tamil and Thai drafts, including accessibility and SVG illustration labels. Product locale coverage: 37 of 44. The actual Node CLI preview build generated 250 locale pages, excluding the landing page; HTML validation of all 250 pages reported no missing local href/src references, metadata errors or incorrect locale menus. Seven product locales remain: vi, ms, sw, am, af, id and fil. Visual and native-language QA and underlying guide/legal translations remain outstanding. No production changes.
+
+## Phase 5k — final seven product locales
+
+Vietnamese, Indonesian, Malay, Filipino, Afrikaans, Swahili and Amharic product drafts complete the requested 44-locale scope for both existing product detail pages. The original Arabic and English detail templates are reused and the remaining 42 locales have full exact-key catalogs. The actual Node CLI preview build generated 264 locale pages (44 each across home, support, privacy, terms and the two product detail routes), excluding the preview landing page. All 264 pages passed HTML metadata, locale-menu and local-link/asset-reference checks (13,684 references). No production changes. Native-language review, visual/accessibility QA (local browser binary unavailable), guide and underlying legal document localization and final route/SEO approval remain open.
