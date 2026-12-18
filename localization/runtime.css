@@ -1,0 +1,5 @@
+.hrlx-language-picker{position:relative;display:inline-flex;align-items:center;min-width:0;flex-shrink:1;background:var(--surface,#131418);border:1px solid var(--border,rgba(255,255,255,.08));border-radius:100px;padding:3px;color:var(--text,#f2f2f0);font:inherit;box-sizing:border-box}
+.hrlx-language-picker select{display:block;width:100%;max-width:min(34vw,180px);min-width:44px;min-height:44px;box-sizing:border-box;padding:4px 8px;border:0;border-radius:100px;background:transparent;color:inherit;font:inherit;font-size:13px;font-weight:600;text-overflow:ellipsis;cursor:pointer;color-scheme:dark}
+.hrlx-language-picker select:focus-visible{outline:2px solid var(--brand,var(--accent,#8b7cfa));outline-offset:-2px}
+.hrlx-language-picker select option{background:#131418;color:#f2f2f0}
+@media(max-width:420px){.hrlx-language-picker select{max-width:30vw;font-size:12px}}
