@@ -126,6 +126,26 @@
       } catch (_) {}
     });
   }
+  async function formatFlow050(code) {
+    if (page !== "media-converter") return;
+    const els = [...document.querySelectorAll("[data-ff-key]")];
+    if (!els.length) return;
+    const catalog = await json("formatflow-050.json");
+    const entry = catalog[code];
+    if (!entry || els.some(el => typeof entry[el.dataset.ffKey] !== "string"))
+      throw new Error("Incomplete FormatFlow 0.5.0 localization");
+    els.forEach(el => { el.textContent = entry[el.dataset.ffKey]; });
+    if (!isNative(code)) document.title = "FormatFlow | " + entry.headline;
+    const legalLocale = {"ar":"ar","ru":"ru","es-ES":"es-ES","pt-BR":"pt-BR","fr":"fr-FR","de":"de-DE","tr":"tr","ja":"ja","ko":"ko","zh-Hans":"zh-Hans"}[code];
+    document.querySelectorAll('a[href*="/media-converter-legal/"]').forEach(a => {
+      const url = new URL(a.href, location.href);
+      if (url.origin !== location.origin) return;
+      const match = url.pathname.match(/\/(support|privacy|terms|data)\.html$/);
+      if (!match) return;
+      url.pathname = "/media-converter-legal/" + (legalLocale ? legalLocale + "/" : "") + match[1] + ".html";
+      a.href = url.href;
+    });
+  }
   function picker(locales, selected, label) {
     const original=document.querySelector(page==="home"?".lang-switch":productMatch?".lang-switch":".lang");
     if(!original)return;
@@ -170,6 +190,7 @@
       label=data.hub.language;
       persist(chosen.code);
       rewriteLinks(chosen.code);
+      try { await formatFlow050(chosen.code); } catch (error) { console.error("[FormatFlow 0.5.0]",error); }
       // The original canonical URLs and sitemap are retained. Query-language variants
       // remain out of search until linguistic and visual review is complete.
       if(query.has("lang")&&!isNative(chosen.code)){
