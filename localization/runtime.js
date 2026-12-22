@@ -2,6 +2,7 @@
 (() => {
   "use strict";
   const BASE = "/localization/";
+  const VERSION = "20261222-01";
   const KEY = "hrlx-global-lang";
   const root = document.documentElement;
   const normalize = pathname => pathname.replace(/\/index\.html$/, "/").replace(/\/+/g, "/");
@@ -13,7 +14,7 @@
   const getStorage = key => { try { return localStorage.getItem(key); } catch (_) { return null; } };
   const setStorage = (key, value) => { try { localStorage.setItem(key, value); } catch (_) {} };
   const json = async file => {
-    const response = await fetch(BASE + file, {credentials: "same-origin"});
+    const response = await fetch(BASE + file + "?v=" + VERSION, {credentials: "same-origin"});
     if (!response.ok) throw new Error("Localization resource unavailable: " + response.status);
     return response.json();
   };
@@ -126,11 +127,11 @@
       } catch (_) {}
     });
   }
-  async function formatFlow050(code) {
+  async function formatFlow050(code, catalog) {
     if (page !== "media-converter") return;
     const els = [...document.querySelectorAll("[data-ff-key]")];
     if (!els.length) return;
-    const catalog = await json("formatflow-050.json");
+
     const entry = catalog[code];
     if (!entry || els.some(el => typeof entry[el.dataset.ffKey] !== "string"))
       throw new Error("Incomplete FormatFlow 0.5.0 localization");
@@ -179,6 +180,8 @@
     try {
       const data=await json("messages/"+chosen.path+".json");
       if(data.code!==chosen.code)throw new Error("Locale resource mismatch");
+      const ffCatalog = page === "media-converter" && document.querySelector("[data-ff-key]") ? await json("formatflow-050.json") : null;
+      if (ffCatalog && [...document.querySelectorAll("[data-ff-key]")].some(el => typeof ffCatalog[chosen.code]?.[el.dataset.ffKey] !== "string")) throw new Error("Incomplete FormatFlow 0.5.0 localization");
       if(!isNative(chosen.code)){
         if(productMatch)productTranslation(data.products[page]);
         else if(page==="home")homeTranslation(data.home,data.hub);
@@ -190,7 +193,7 @@
       label=data.hub.language;
       persist(chosen.code);
       rewriteLinks(chosen.code);
-      try { await formatFlow050(chosen.code); } catch (error) { console.error("[FormatFlow 0.5.0]",error); }
+      await formatFlow050(chosen.code, ffCatalog);
       // The original canonical URLs and sitemap are retained. Query-language variants
       // remain out of search until linguistic and visual review is complete.
       if(query.has("lang")&&!isNative(chosen.code)){
