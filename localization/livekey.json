@@ -1,0 +1,442 @@
+{
+  "ar": {
+    "tag": "لوحة مفاتيح ذكية",
+    "desc": "اكتب بلغات متعددة، وترجم النصوص، وخصّص لوحة مفاتيحك بطريقتك.",
+    "soon": "قريبًا",
+    "typing": "اقتراحات الكتابة المحلية",
+    "translation": "الترجمة باستخدام Apple Translation",
+    "themes": "مظاهر وألوان وأصوات قابلة للتخصيص",
+    "tools": "الحافظة والاختصارات",
+    "privacy": "الكتابة الأساسية لا تتطلب الوصول الكامل."
+  },
+  "en": {
+    "tag": "Smart keyboard",
+    "desc": "Type in multiple languages, translate text and make your keyboard your own.",
+    "soon": "Coming soon",
+    "typing": "Local typing suggestions",
+    "translation": "Translation with Apple Translation",
+    "themes": "Custom themes, colours and sounds",
+    "tools": "Clipboard and shortcuts",
+    "privacy": "Basic typing does not require Full Access."
+  },
+  "fi": {
+    "tag": "Älynäppäimistö",
+    "desc": "Kirjoita useilla kielillä, käännä tekstiä ja mukauta näppäimistöäsi.",
+    "soon": "Tulossa pian",
+    "typing": "Paikalliset kirjoitusehdotukset",
+    "translation": "Käännökset Apple Translationilla",
+    "themes": "Mukautettavat teemat, värit ja äänet",
+    "tools": "Leikepöytä ja pikakomennot",
+    "privacy": "Peruskirjoittaminen ei vaadi täyttä käyttöoikeutta."
+  },
+  "el": {
+    "tag": "Έξυπνο πληκτρολόγιο",
+    "desc": "Γράψτε σε πολλές γλώσσες, μεταφράστε κείμενο και προσαρμόστε το πληκτρολόγιό σας.",
+    "soon": "Σύντομα",
+    "typing": "Τοπικές προτάσεις πληκτρολόγησης",
+    "translation": "Μετάφραση με Apple Translation",
+    "themes": "Προσαρμόσιμα θέματα, χρώματα και ήχοι",
+    "tools": "Πρόχειρο και συντομεύσεις",
+    "privacy": "Η βασική πληκτρολόγηση δεν απαιτεί πλήρη πρόσβαση."
+  },
+  "hu": {
+    "tag": "Intelligens billentyűzet",
+    "desc": "Írjon több nyelven, fordítson szöveget és szabja testre billentyűzetét.",
+    "soon": "Hamarosan",
+    "typing": "Helyi gépelési javaslatok",
+    "translation": "Fordítás az Apple Translation segítségével",
+    "themes": "Testreszabható témák, színek és hangok",
+    "tools": "Vágólap és gyorsparancsok",
+    "privacy": "Az alapvető gépeléshez nem szükséges teljes hozzáférés."
+  },
+  "bg": {
+    "tag": "Интелигентна клавиатура",
+    "desc": "Пишете на различни езици, превеждайте текст и персонализирайте клавиатурата си.",
+    "soon": "Очаквайте скоро",
+    "typing": "Локални предложения при писане",
+    "translation": "Превод с Apple Translation",
+    "themes": "Теми, цветове и звуци по ваш избор",
+    "tools": "Клипборд и преки пътища",
+    "privacy": "Основното писане не изисква пълен достъп."
+  },
+  "hr": {
+    "tag": "Pametna tipkovnica",
+    "desc": "Pišite na više jezika, prevodite tekst i prilagodite tipkovnicu.",
+    "soon": "Uskoro",
+    "typing": "Lokalni prijedlozi pri pisanju",
+    "translation": "Prijevod uz Apple Translation",
+    "themes": "Prilagodljive teme, boje i zvukovi",
+    "tools": "Međuspremnik i prečaci",
+    "privacy": "Osnovno tipkanje ne zahtijeva potpuni pristup."
+  },
+  "sr": {
+    "tag": "Паметна тастатура",
+    "desc": "Пишите на више језика, преводите текст и прилагодите тастатуру.",
+    "soon": "Ускоро",
+    "typing": "Локални предлози при куцању",
+    "translation": "Превођење уз Apple Translation",
+    "themes": "Прилагодљиве теме, боје и звукови",
+    "tools": "Међуспремник и пречице",
+    "privacy": "Основно куцање не захтева потпун приступ."
+  },
+  "ja": {
+    "tag": "スマートキーボード",
+    "desc": "複数の言語で入力し、テキストを翻訳して、自分好みのキーボードに。",
+    "soon": "近日公開",
+    "typing": "端末内の入力候補",
+    "translation": "Apple Translation による翻訳",
+    "themes": "テーマ・色・サウンドのカスタマイズ",
+    "tools": "クリップボードとショートカット",
+    "privacy": "基本的な入力にフルアクセスは不要です。"
+  },
+  "ko": {
+    "tag": "스마트 키보드",
+    "desc": "여러 언어로 입력하고 텍스트를 번역하며 나만의 키보드를 만들어 보세요.",
+    "soon": "출시 예정",
+    "typing": "기기 내 입력 제안",
+    "translation": "Apple Translation을 통한 번역",
+    "themes": "테마, 색상 및 소리 맞춤 설정",
+    "tools": "클립보드 및 단축어",
+    "privacy": "기본 입력에는 전체 접근 권한이 필요하지 않습니다."
+  },
+  "zh-Hans": {
+    "tag": "智能键盘",
+    "desc": "使用多种语言输入、翻译文本，并打造专属键盘。",
+    "soon": "即将推出",
+    "typing": "本地输入建议",
+    "translation": "通过 Apple Translation 翻译",
+    "themes": "自定义主题、颜色和声音",
+    "tools": "剪贴板与快捷短语",
+    "privacy": "基本输入无需完全访问权限。"
+  },
+  "zh-Hant": {
+    "tag": "智慧鍵盤",
+    "desc": "使用多種語言輸入、翻譯文字，打造專屬鍵盤。",
+    "soon": "即將推出",
+    "typing": "本機輸入建議",
+    "translation": "透過 Apple Translation 翻譯",
+    "themes": "自訂主題、色彩與音效",
+    "tools": "剪貼簿與快速鍵",
+    "privacy": "基本輸入無須完整取用權限。"
+  },
+  "vi": {
+    "tag": "Bàn phím thông minh",
+    "desc": "Nhập bằng nhiều ngôn ngữ, dịch văn bản và tùy chỉnh bàn phím theo ý bạn.",
+    "soon": "Sắp ra mắt",
+    "typing": "Gợi ý nhập liệu trên thiết bị",
+    "translation": "Dịch với Apple Translation",
+    "themes": "Tùy chỉnh chủ đề, màu sắc và âm thanh",
+    "tools": "Bảng nhớ tạm và phím tắt",
+    "privacy": "Nhập liệu cơ bản không cần toàn quyền truy cập."
+  },
+  "th": {
+    "tag": "แป้นพิมพ์อัจฉริยะ",
+    "desc": "พิมพ์ได้หลายภาษา แปลข้อความ และปรับแต่งแป้นพิมพ์ในแบบของคุณ",
+    "soon": "เร็ว ๆ นี้",
+    "typing": "คำแนะนำการพิมพ์บนอุปกรณ์",
+    "translation": "แปลด้วย Apple Translation",
+    "themes": "ปรับแต่งธีม สี และเสียง",
+    "tools": "คลิปบอร์ดและคำสั่งลัด",
+    "privacy": "การพิมพ์พื้นฐานไม่ต้องใช้สิทธิ์เข้าถึงแบบเต็ม"
+  },
+  "hi": {
+    "tag": "स्मार्ट कीबोर्ड",
+    "desc": "कई भाषाओं में लिखें, टेक्स्ट का अनुवाद करें और अपने कीबोर्ड को मनचाहा बनाएँ।",
+    "soon": "जल्द आ रहा है",
+    "typing": "डिवाइस पर टाइपिंग सुझाव",
+    "translation": "Apple Translation से अनुवाद",
+    "themes": "अनुकूलन योग्य थीम, रंग और ध्वनियाँ",
+    "tools": "क्लिपबोर्ड और शॉर्टकट",
+    "privacy": "सामान्य टाइपिंग के लिए पूर्ण पहुँच आवश्यक नहीं है।"
+  },
+  "ur": {
+    "tag": "سمارٹ کی بورڈ",
+    "desc": "متعدد زبانوں میں لکھیں، متن کا ترجمہ کریں اور کی بورڈ کو اپنی پسند کے مطابق بنائیں۔",
+    "soon": "جلد دستیاب",
+    "typing": "آلے پر تحریری تجاویز",
+    "translation": "Apple Translation کے ذریعے ترجمہ",
+    "themes": "حسبِ پسند تھیمز، رنگ اور آوازیں",
+    "tools": "کلپ بورڈ اور شارٹ کٹس",
+    "privacy": "عام ٹائپنگ کے لیے مکمل رسائی ضروری نہیں۔"
+  },
+  "bn": {
+    "tag": "স্মার্ট কীবোর্ড",
+    "desc": "একাধিক ভাষায় লিখুন, লেখা অনুবাদ করুন এবং কীবোর্ড নিজের মতো সাজান।",
+    "soon": "শীঘ্রই আসছে",
+    "typing": "ডিভাইসে টাইপিং পরামর্শ",
+    "translation": "Apple Translation দিয়ে অনুবাদ",
+    "themes": "নিজের মতো থিম, রং ও শব্দ",
+    "tools": "ক্লিপবোর্ড ও শর্টকাট",
+    "privacy": "সাধারণ টাইপিংয়ের জন্য পূর্ণ অ্যাক্সেসের প্রয়োজন নেই।"
+  },
+  "ta": {
+    "tag": "ஸ்மார்ட் விசைப்பலகை",
+    "desc": "பல மொழிகளில் தட்டச்சு செய்யுங்கள், உரையை மொழிபெயர்த்து விசைப்பலகையைத் தனிப்பயனாக்குங்கள்.",
+    "soon": "விரைவில்",
+    "typing": "சாதனத்திலேயே தட்டச்சுப் பரிந்துரைகள்",
+    "translation": "Apple Translation மூலம் மொழிபெயர்ப்பு",
+    "themes": "தனிப்பயன் தீம்கள், வண்ணங்கள் மற்றும் ஒலிகள்",
+    "tools": "கிளிப்போர்டு மற்றும் குறுக்குவழிகள்",
+    "privacy": "அடிப்படைத் தட்டச்சுக்கு முழு அணுகல் தேவையில்லை."
+  },
+  "ms": {
+    "tag": "Papan kekunci pintar",
+    "desc": "Taip dalam pelbagai bahasa, terjemah teks dan sesuaikan papan kekunci anda.",
+    "soon": "Akan datang",
+    "typing": "Cadangan taip pada peranti",
+    "translation": "Terjemahan dengan Apple Translation",
+    "themes": "Tema, warna dan bunyi tersuai",
+    "tools": "Papan klip dan pintasan",
+    "privacy": "Penaipan asas tidak memerlukan akses penuh."
+  },
+  "sw": {
+    "tag": "Kibodi mahiri",
+    "desc": "Andika kwa lugha mbalimbali, tafsiri maandishi na ubinafsishe kibodi yako.",
+    "soon": "Inakuja hivi karibuni",
+    "typing": "Mapendekezo ya kuandika kwenye kifaa",
+    "translation": "Tafsiri kwa Apple Translation",
+    "themes": "Mandhari, rangi na sauti zinazobinafsishwa",
+    "tools": "Ubao wa kunakili na njia za mkato",
+    "privacy": "Kuandika kwa kawaida hakuhitaji ufikiaji kamili."
+  },
+  "am": {
+    "tag": "ዘመናዊ ቁልፍ ሰሌዳ",
+    "desc": "በብዙ ቋንቋዎች ይጻፉ፣ ጽሑፍ ይተርጉሙ እና ቁልፍ ሰሌዳዎን ያበጁ።",
+    "soon": "በቅርቡ",
+    "typing": "በመሣሪያው ላይ የትየባ ጥቆማዎች",
+    "translation": "ትርጉም በ Apple Translation",
+    "themes": "ሊበጁ የሚችሉ ገጽታዎች፣ ቀለሞች እና ድምፆች",
+    "tools": "ቅንጥብ ሰሌዳ እና አቋራጮች",
+    "privacy": "መሠረታዊ ትየባ ሙሉ መዳረሻ አይፈልግም።"
+  },
+  "af": {
+    "tag": "Slim sleutelbord",
+    "desc": "Tik in verskeie tale, vertaal teks en pas jou sleutelbord aan.",
+    "soon": "Binnekort",
+    "typing": "Plaaslike tikvoorstelle",
+    "translation": "Vertaling met Apple Translation",
+    "themes": "Aanpasbare temas, kleure en klanke",
+    "tools": "Knipbord en kortpaaie",
+    "privacy": "Basiese tikwerk vereis nie volle toegang nie."
+  },
+  "fa": {
+    "tag": "صفحه‌کلید هوشمند",
+    "desc": "به چند زبان بنویسید، متن را ترجمه کنید و صفحه‌کلیدتان را شخصی‌سازی کنید.",
+    "soon": "به‌زودی",
+    "typing": "پیشنهادهای تایپ روی دستگاه",
+    "translation": "ترجمه با Apple Translation",
+    "themes": "تم‌ها، رنگ‌ها و صداهای قابل تنظیم",
+    "tools": "حافظه موقت و میان‌برها",
+    "privacy": "تایپ معمولی به دسترسی کامل نیاز ندارد."
+  },
+  "tr": {
+    "tag": "Akıllı klavye",
+    "desc": "Birden fazla dilde yazın, metinleri çevirin ve klavyenizi kişiselleştirin.",
+    "soon": "Çok yakında",
+    "typing": "Cihaz içi yazma önerileri",
+    "translation": "Apple Translation ile çeviri",
+    "themes": "Özelleştirilebilir temalar, renkler ve sesler",
+    "tools": "Pano ve kısayollar",
+    "privacy": "Temel yazma için tam erişim gerekmez."
+  },
+  "fr": {
+    "tag": "Clavier intelligent",
+    "desc": "Écrivez en plusieurs langues, traduisez vos textes et personnalisez votre clavier.",
+    "soon": "Bientôt disponible",
+    "typing": "Suggestions de saisie locales",
+    "translation": "Traduction avec Apple Translation",
+    "themes": "Thèmes, couleurs et sons personnalisables",
+    "tools": "Presse-papiers et raccourcis",
+    "privacy": "La saisie de base ne nécessite pas l’accès complet."
+  },
+  "de": {
+    "tag": "Intelligente Tastatur",
+    "desc": "Schreiben Sie in mehreren Sprachen, übersetzen Sie Texte und gestalten Sie Ihre Tastatur.",
+    "soon": "Demnächst",
+    "typing": "Lokale Tippvorschläge",
+    "translation": "Übersetzung mit Apple Translation",
+    "themes": "Anpassbare Designs, Farben und Klänge",
+    "tools": "Zwischenablage und Kurzbefehle",
+    "privacy": "Für die grundlegende Eingabe ist kein Vollzugriff erforderlich."
+  },
+  "es-ES": {
+    "tag": "Teclado inteligente",
+    "desc": "Escribe en varios idiomas, traduce textos y personaliza tu teclado.",
+    "soon": "Próximamente",
+    "typing": "Sugerencias de escritura locales",
+    "translation": "Traducción con Apple Translation",
+    "themes": "Temas, colores y sonidos personalizables",
+    "tools": "Portapapeles y atajos",
+    "privacy": "La escritura básica no requiere acceso total."
+  },
+  "es-419": {
+    "tag": "Teclado inteligente",
+    "desc": "Escribe en varios idiomas, traduce textos y personaliza tu teclado.",
+    "soon": "Próximamente",
+    "typing": "Sugerencias de escritura locales",
+    "translation": "Traducción con Apple Translation",
+    "themes": "Temas, colores y sonidos personalizables",
+    "tools": "Portapapeles y atajos",
+    "privacy": "La escritura básica no requiere acceso total."
+  },
+  "pt-PT": {
+    "tag": "Teclado inteligente",
+    "desc": "Escreva em vários idiomas, traduza textos e personalize o teclado.",
+    "soon": "Em breve",
+    "typing": "Sugestões de escrita locais",
+    "translation": "Tradução com Apple Translation",
+    "themes": "Temas, cores e sons personalizáveis",
+    "tools": "Área de transferência e atalhos",
+    "privacy": "A escrita básica não requer acesso total."
+  },
+  "pt-BR": {
+    "tag": "Teclado inteligente",
+    "desc": "Digite em vários idiomas, traduza textos e personalize seu teclado.",
+    "soon": "Em breve",
+    "typing": "Sugestões de digitação locais",
+    "translation": "Tradução com Apple Translation",
+    "themes": "Temas, cores e sons personalizáveis",
+    "tools": "Área de transferência e atalhos",
+    "privacy": "A digitação básica não exige acesso total."
+  },
+  "it": {
+    "tag": "Tastiera intelligente",
+    "desc": "Scrivi in più lingue, traduci testi e personalizza la tastiera.",
+    "soon": "In arrivo",
+    "typing": "Suggerimenti di digitazione locali",
+    "translation": "Traduzione con Apple Translation",
+    "themes": "Temi, colori e suoni personalizzabili",
+    "tools": "Appunti e abbreviazioni",
+    "privacy": "La digitazione di base non richiede l’accesso completo."
+  },
+  "nl": {
+    "tag": "Slim toetsenbord",
+    "desc": "Typ in meerdere talen, vertaal tekst en personaliseer je toetsenbord.",
+    "soon": "Binnenkort",
+    "typing": "Lokale typesuggesties",
+    "translation": "Vertalen met Apple Translation",
+    "themes": "Aanpasbare thema’s, kleuren en geluiden",
+    "tools": "Klembord en snelkoppelingen",
+    "privacy": "Basisinvoer vereist geen volledige toegang."
+  },
+  "pl": {
+    "tag": "Inteligentna klawiatura",
+    "desc": "Pisz w wielu językach, tłumacz tekst i dostosuj klawiaturę do siebie.",
+    "soon": "Już wkrótce",
+    "typing": "Lokalne sugestie pisania",
+    "translation": "Tłumaczenie z Apple Translation",
+    "themes": "Motywy, kolory i dźwięki do dostosowania",
+    "tools": "Schowek i skróty",
+    "privacy": "Podstawowe pisanie nie wymaga pełnego dostępu."
+  },
+  "ru": {
+    "tag": "Умная клавиатура",
+    "desc": "Пишите на разных языках, переводите текст и настраивайте клавиатуру под себя.",
+    "soon": "Скоро",
+    "typing": "Локальные подсказки при вводе",
+    "translation": "Перевод с Apple Translation",
+    "themes": "Настраиваемые темы, цвета и звуки",
+    "tools": "Буфер обмена и сокращения",
+    "privacy": "Для обычного ввода полный доступ не требуется."
+  },
+  "uk": {
+    "tag": "Розумна клавіатура",
+    "desc": "Пишіть різними мовами, перекладайте текст і налаштовуйте клавіатуру під себе.",
+    "soon": "Незабаром",
+    "typing": "Локальні підказки під час введення",
+    "translation": "Переклад з Apple Translation",
+    "themes": "Теми, кольори та звуки на ваш вибір",
+    "tools": "Буфер обміну та скорочення",
+    "privacy": "Для звичайного введення повний доступ не потрібен."
+  },
+  "sv": {
+    "tag": "Smart tangentbord",
+    "desc": "Skriv på flera språk, översätt text och anpassa ditt tangentbord.",
+    "soon": "Kommer snart",
+    "typing": "Lokala skrivförslag",
+    "translation": "Översättning med Apple Translation",
+    "themes": "Anpassningsbara teman, färger och ljud",
+    "tools": "Urklipp och genvägar",
+    "privacy": "Grundläggande skrivning kräver inte full åtkomst."
+  },
+  "nb": {
+    "tag": "Smart tastatur",
+    "desc": "Skriv på flere språk, oversett tekst og tilpass tastaturet ditt.",
+    "soon": "Kommer snart",
+    "typing": "Lokale skriveforslag",
+    "translation": "Oversettelse med Apple Translation",
+    "themes": "Tilpassbare temaer, farger og lyder",
+    "tools": "Utklippstavle og snarveier",
+    "privacy": "Vanlig skriving krever ikke full tilgang."
+  },
+  "da": {
+    "tag": "Smart tastatur",
+    "desc": "Skriv på flere sprog, oversæt tekst, og tilpas dit tastatur.",
+    "soon": "Kommer snart",
+    "typing": "Lokale skriveforslag",
+    "translation": "Oversættelse med Apple Translation",
+    "themes": "Temaer, farver og lyde, der kan tilpasses",
+    "tools": "Udklipsholder og genveje",
+    "privacy": "Almindelig indtastning kræver ikke fuld adgang."
+  },
+  "cs": {
+    "tag": "Chytrá klávesnice",
+    "desc": "Pište ve více jazycích, překládejte text a přizpůsobte si klávesnici.",
+    "soon": "Již brzy",
+    "typing": "Místní návrhy při psaní",
+    "translation": "Překlad s Apple Translation",
+    "themes": "Přizpůsobitelná témata, barvy a zvuky",
+    "tools": "Schránka a zkratky",
+    "privacy": "Základní psaní nevyžaduje plný přístup."
+  },
+  "sk": {
+    "tag": "Inteligentná klávesnica",
+    "desc": "Píšte vo viacerých jazykoch, prekladajte text a prispôsobte si klávesnicu.",
+    "soon": "Už čoskoro",
+    "typing": "Lokálne návrhy pri písaní",
+    "translation": "Preklad s Apple Translation",
+    "themes": "Prispôsobiteľné motívy, farby a zvuky",
+    "tools": "Schránka a skratky",
+    "privacy": "Základné písanie nevyžaduje úplný prístup."
+  },
+  "ro": {
+    "tag": "Tastatură inteligentă",
+    "desc": "Scrie în mai multe limbi, traduce texte și personalizează tastatura.",
+    "soon": "În curând",
+    "typing": "Sugestii de tastare locale",
+    "translation": "Traducere cu Apple Translation",
+    "themes": "Teme, culori și sunete personalizabile",
+    "tools": "Clipboard și scurtături",
+    "privacy": "Tastarea de bază nu necesită acces complet."
+  },
+  "sr-Latn": {
+    "tag": "Pametna tastatura",
+    "desc": "Pišite na više jezika, prevodite tekst i prilagodite tastaturu.",
+    "soon": "Uskoro",
+    "typing": "Lokalni predlozi pri kucanju",
+    "translation": "Prevođenje uz Apple Translation",
+    "themes": "Prilagodljive teme, boje i zvukovi",
+    "tools": "Međuspremnik i prečice",
+    "privacy": "Osnovno kucanje ne zahteva potpun pristup."
+  },
+  "id": {
+    "tag": "Keyboard pintar",
+    "desc": "Ketik dalam berbagai bahasa, terjemahkan teks, dan sesuaikan keyboard Anda.",
+    "soon": "Segera hadir",
+    "typing": "Saran pengetikan di perangkat",
+    "translation": "Terjemahan dengan Apple Translation",
+    "themes": "Tema, warna, dan suara yang dapat disesuaikan",
+    "tools": "Papan klip dan pintasan",
+    "privacy": "Pengetikan dasar tidak memerlukan akses penuh."
+  },
+  "fil": {
+    "tag": "Smart na keyboard",
+    "desc": "Mag-type sa iba't ibang wika, magsalin ng teksto at i-customize ang iyong keyboard.",
+    "soon": "Malapit na",
+    "typing": "Mga lokal na mungkahi sa pagta-type",
+    "translation": "Pagsasalin gamit ang Apple Translation",
+    "themes": "Nako-customize na tema, kulay at tunog",
+    "tools": "Clipboard at mga shortcut",
+    "privacy": "Hindi kailangan ang ganap na access para sa karaniwang pagta-type."
+  }
+}
