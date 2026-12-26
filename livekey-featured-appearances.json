@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "app": "com.hrlx.livekey",
+  "expiresAt": "2027-03-31T23:59:59Z",
+  "weekly": [
+    [
+      "animeSakuraDreams",
+      "kawaiiMoonPrincess",
+      "luxAmethyst",
+      "animeCrimsonSamurai"
+    ],
+    [
+      "liveKeyPhoto02",
+      "luxBlackGold",
+      "viceOceanNeon",
+      "kawaiiLavenderWitch"
+    ],
+    [
+      "animeRainyEvening",
+      "kawaiiBunnyGarden",
+      "zenSilentMoon",
+      "luxImperialLeather"
+    ],
+    [
+      "liveKeyPhoto04",
+      "luxChampagneSilk",
+      "animeSpiritForest",
+      "viceMidnight"
+    ]
+  ],
+  "campaigns": []
+}
