@@ -189,7 +189,7 @@
       }
       if(page==="home" || page==="livekey"){
         try {
-          const response=await fetch(BASE+"livekey.json?v=20261227-livekey",{credentials:"same-origin"});
+          const response=await fetch(BASE+"livekey.json?v=20261227-identity",{credentials:"same-origin"});
           if(!response.ok)throw new Error("Missing LiveKey catalog");
           const entry=(await response.json())[chosen.code];
           const elements=[...document.querySelectorAll("[data-lk-key]")];
@@ -198,6 +198,8 @@
           if(page==="livekey"){
             document.querySelectorAll("[data-lk-hub]").forEach(el=>{el.textContent=data.hub[el.dataset.lkHub]||el.textContent;});
             document.title="LiveKey | "+entry.tag+" · HRLX";
+            document.getElementById("menuBtn")?.setAttribute("aria-label",entry.menu);
+            document.getElementById("menuClose")?.setAttribute("aria-label",entry.close);
           }
         } catch(error) {
           if(page==="livekey")throw error;
