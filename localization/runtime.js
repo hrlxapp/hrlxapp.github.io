@@ -189,7 +189,7 @@
       }
       if(page==="home" || page==="livekey"){
         try {
-          const response=await fetch(BASE+"livekey.json?v=20261227-identity",{credentials:"same-origin"});
+          const response=await fetch(BASE+"livekey.json?v=20261227-benefits",{credentials:"same-origin"});
           if(!response.ok)throw new Error("Missing LiveKey catalog");
           const entry=(await response.json())[chosen.code];
           const elements=[...document.querySelectorAll("[data-lk-key]")];
